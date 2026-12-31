@@ -1,0 +1,15 @@
+#steps .row{padding:8px 12px;margin:6px 0;border-inline-start:3px solid var(--acc);background:var(--bg2);border-radius:8px;animation:in .5s}
+#steps .row small{display:block;color:var(--mut);font-family:Tajawal,sans-serif;font-size:.85rem}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+#num .r,#eu .r{padding:2px 0}
+
+.reel{position:relative;background:#000;border-radius:0;border:0;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:14px;padding:10px}
+.rl{color:#fff;text-align:center;direction:ltr;width:100%;font-size:clamp(1.05rem,3.6vw,2.3rem);text-shadow:0 0 12px rgba(255,255,255,.75),0 0 30px rgba(255,255,255,.3)}
+.rl .ln{opacity:0;transition:opacity .4s;margin:.25em 0;white-space:nowrap;overflow:visible}
+.rl .ln.on{opacity:1}
+.rl .ink{transform-origin:center}
+.rl .katex{font-size:1em;color:#fff}
+.rl .katex-display{margin:0}
+.rl .boxed{border:2px solid #fff}
+.rbtn{position:absolute;left:8px;bottom:8px;font-size:.75rem;opacity:.6;background:#000;color:#fff;border-color:#333}
+.math.tx .katex,.tx .katex{font-size:1.1em}

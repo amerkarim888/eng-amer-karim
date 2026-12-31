@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bow Game | Eng Amer Karim</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#232426;font-family:'Segoe UI',Tahoma,sans-serif}
+canvas{position:fixed;inset:0;touch-action:none;cursor:crosshair}
+.brand{position:fixed;left:16px;top:12px;font-size:11px;letter-spacing:3px;color:#6a6a6a;z-index:5}
+.hint{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);font-size:12px;color:#7b7b7b;z-index:5}
+.word{position:fixed;left:50%;top:26%;transform:translate(-50%,-50%) scale(.6);font-weight:900;letter-spacing:2px;opacity:0;pointer-events:none;z-index:4;white-space:nowrap}
+.word.show{animation:pop .9s ease forwards}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5) rotate(-4deg)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(2deg)}70%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.04)}}
+</style><meta name="description" content="Drag back from the bow and release to shoot an arrow."><link rel="canonical" href="https://eng-amer-karim.vercel.app/05-bow-game.html"><meta name="author" content="Eng. Amer Karim"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bow Game | Eng Amer Karim","url":"https://eng-amer-karim.vercel.app/05-bow-game.html","description":"Drag back from the bow and release to shoot an arrow.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","author":{"@id":"https://eng-amer-karim.vercel.app/#person"},"isPartOf":{"@id":"https://eng-amer-karim.vercel.app/#website"}}</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": {
+    "@type": "Country",
+    "name": "Egypt"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Qalyubia",
+    "addressCountry": "EG"
+  },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="brand">ENG AMER KARIM</div>
+<div class="word" id="word"></div>
+<div class="hint">drag back from the bow and release to shoot</div>
+<canvas id="c"></canvas>
+<script>
+var cv=document.getElementById('c'),g=cv.getContext('2d'),W,H,dpr;
+function rs(){dpr=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);}
+rs();addEventListener('resize',rs);
+var drag=null,arrows=[],targets=[],t=0,score=0,best=0;
+function mkTarget(){return {x:W*0.62+Math.random()*W*0.24,y:H*0.22+Math.random()*H*0.52,r:36,ph:Math.random()*6};}
+for(var i=0;i<3;i++)targets.push(mkTarget());
+var bx=function(){return {x:Math.max(110,W*0.13),y:H*0.56}};
+addEventListener('pointerdown',function(e){drag={x:e.clientX,y:e.clientY,cx:e.clientX,cy:e.clientY}});
+addEventListener('pointermove',function(e){if(drag){drag.cx=e.clientX;drag.cy=e.clientY}});
+addEventListener('pointerup',function(e){
+  if(!drag)return;
+  var b=bx(),dx=drag.x-e.clientX,dy=drag.y-e.clientY,p=Math.min(170,Math.hypot(dx,dy));
+  if(p>18){var a=Math.atan2(dy,dx);arrows.push({x:b.x,y:b.y,vx:Math.cos(a)*p*0.13,vy:Math.sin(a)*p*0.13,a:a,trail:[]});}
+  drag=null;
+});
+function say(text,color,size){
+  var w=document.getElementById('word');
+  w.textContent=text;w.style.color=color;w.style.fontSize=size+'px';w.style.fontFamily='"Impact","Arial Black",sans-serif';
+  w.classList.remove('show');void w.offsetWidth;w.classList.add('show');
+}
+function frame(){
+  t+=0.016;
+  g.fillStyle='#232426';g.fillRect(0,0,W,H);
+  // targets
+  targets.forEach(function(T){
+    T.y+=Math.sin(t*0.9+T.ph)*0.9;
+    for(var i=4;i>=0;i--){
+      g.beginPath();g.arc(T.x,T.y,T.r*(i+1)/5,0,7);
+      g.fillStyle=(i%2===0)?'#ffffff':'#e33b2e';g.fill();
+    }
+  });
+  var b=bx(),ang=0,pull=0;
+  if(drag&&drag.cx!=null){var dx=drag.x-drag.cx,dy=drag.y-drag.cy;ang=Math.atan2(dy,dx);pull=Math.min(60,Math.hypot(dx,dy)*0.35);}
+  // bow
+  g.save();g.translate(b.x,b.y);g.rotate(ang);
+  // limbs
+  g.strokeStyle='#b6e354';g.lineWidth=5;g.lineCap='round';
+  g.beginPath();g.moveTo(0,-78);g.quadraticCurveTo(46,-40,0,0);g.stroke();
+  g.beginPath();g.moveTo(0,78);g.quadraticCurveTo(46,40,0,0);g.stroke();
+  // grip
+  g.strokeStyle='#8fae3f';g.lineWidth=7;g.beginPath();g.moveTo(-6,0);g.lineTo(10,0);g.stroke();
+  // string
+  g.strokeStyle='rgba(235,235,235,.85)';g.lineWidth=1.4;
+  g.beginPath();g.moveTo(0,-78);g.lineTo(-pull,0);g.lineTo(0,78);g.stroke();
+  // nocked arrow
+  g.strokeStyle='#f2f2f2';g.lineWidth=2.2;
+  g.beginPath();g.moveTo(-pull,0);g.lineTo(52,0);g.stroke();
+  g.fillStyle='#d9d9d9';g.beginPath();g.moveTo(60,0);g.lineTo(50,-5);g.lineTo(50,5);g.fill();
+  g.restore();
+  // arrows
+  arrows.forEach(function(a){
+    a.vy+=0.11;a.x+=a.vx;a.y+=a.vy;a.a=Math.atan2(a.vy,a.vx);
+    a.trail.push([a.x,a.y]);if(a.trail.length>10)a.trail.shift();
+    g.strokeStyle='rgba(255,255,255,.25)';g.lineWidth=1;g.beginPath();
+    a.trail.forEach(function(p,i){i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])});g.stroke();
+    g.save();g.translate(a.x,a.y);g.rotate(a.a);
+    g.strokeStyle='#eeeeee';g.lineWidth=2;g.beginPath();g.moveTo(-28,0);g.lineTo(0,0);g.stroke();
+    g.fillStyle='#b6e354';g.beginPath();g.moveTo(6,0);g.lineTo(-4,-4);g.lineTo(-4,4);g.fill();
+    g.restore();
+    targets.forEach(function(T){
+      if(a.dead)return;
+      var d=Math.hypot(a.x-T.x,a.y-T.y);
+      if(d<T.r){
+        a.dead=1;
+        var inner=d<T.r*0.4;
+        if(inner){say('HIT?','#ffd93b',96);score+=3;}
+        else {say('HIT?','#ffd93b',96);score+=1;}
+        T.x=W*0.72+Math.random()*W*0.2;T.y=H*0.25+Math.random()*H*0.5;
+      }
+    });
+    if(!a.dead&&(a.x>W+60||a.y>H+80||a.y<-200)){
+      a.dead=1;
+      if(!a.scoredMiss){a.scoredMiss=1;say('MISS You!','#e8e8e8',84);}
+    }
+  });
+  arrows=arrows.filter(function(a){return !a.dead});
+  g.fillStyle='#7a7a7a';g.font='13px "Segoe UI",sans-serif';g.textAlign='right';
+  g.fillText('score '+score,W-18,26);
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
+
+<style>html{scrollbar-width:none}html::-webkit-scrollbar{width:0;height:0}html,body{overflow-y:auto!important}.project-about{position:absolute;top:100vh;left:0;right:0;margin:0 auto;max-width:760px;padding:56px 24px 80px;background:#0b0f17;color:#e8ecf4;line-height:1.65;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;z-index:10}.project-about h2{font-size:1.4rem;margin:0 0 16px;letter-spacing:.2px}.project-about p{margin:0 0 14px;font-size:1rem;opacity:1}.about-amer{margin-top:30px;padding-top:22px;border-top:1px solid rgba(232,236,244,.18)}.about-amer h3{font-size:1.12rem;margin:0 0 10px;letter-spacing:.2px}.about-amer p{margin:0 0 10px;font-size:.98rem;opacity:1}.about-amer a{color:#8fb6ff;text-decoration:underline}</style>
+<section class="project-about">
+<h2>About Bow Game</h2>
+<p>A bow on a canvas: drag back from it and an arrow follows the pull, then release to shoot. The further you pull, the stronger the shot.</p>
+<p>The drag sets both the direction and the power, which are read from the distance and angle between where you pressed and where you are holding. On release the arrow travels along that vector and slows as it goes, so aiming is a matter of judging the pull rather than clicking a target.</p>
+<p>It is a small physics toy: one gesture, one projectile, and a result you can see immediately.</p>
+<div class="about-amer" dir="rtl" lang="ar">
+<h3>عن عامر كريم</h3>
+<p class="ak-mark">Eng Amer Karim</p>
+<p>بشمهندس عامر كريم — ببني مشاريع ويب بالعربي: ألعاب، أدوات، وتجارب تفاعلية.</p>
+<p>كل المشاريع والشرح على الموقع الأساسي: <a href="https://eng-amer-karim.vercel.app/">eng-amer-karim.vercel.app</a></p>
+</div>
+</section>
+</body></html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixelated Bat Animation | Eng Amer Karim</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#ffffff;display:flex;align-items:center;justify-content:center;font-family:'Segoe UI',Tahoma,sans-serif}
+canvas{width:160px;height:160px;image-rendering:pixelated}
+.brand{position:fixed;left:16px;bottom:12px;font-size:11px;letter-spacing:3px;color:#c9c9c9}
+</style><meta name="description" content="A pixel-art bat animation."><link rel="canonical" href="https://eng-amer-karim.vercel.app/11-pixel-bat.html"><meta name="author" content="Eng. Amer Karim"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pixelated Bat Animation | Eng Amer Karim","url":"https://eng-amer-karim.vercel.app/11-pixel-bat.html","description":"A pixel-art bat animation.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","author":{"@id":"https://eng-amer-karim.vercel.app/#person"},"isPartOf":{"@id":"https://eng-amer-karim.vercel.app/#website"}}</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": {
+    "@type": "Country",
+    "name": "Egypt"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Qalyubia",
+    "addressCountry": "EG"
+  },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+</head>
+<body>
+<canvas id="bat" width="32" height="32"></canvas>
+<div class="brand">ENG AMER KARIM</div>
+<script>
+var cv=document.getElementById('bat'),g=cv.getContext('2d');
+function px(x,y){if(x>=0&&x<32&&y>=0&&y<32)g.fillRect(x,y,1,1);}
+function noise(x,y,s){var v=Math.sin(x*12.9898+y*78.233+s*37.719)*43758.5453;return v-Math.floor(v);}
+var PHASES=[-6,-3.6,-1.2,1.2,3.6,6];
+function drawBat(f){
+  g.clearRect(0,0,32,32);g.fillStyle='#1c1c1c';
+  var lift=PHASES[f];
+  // body
+  for(var y=12;y<=22;y++){px(15,y);px(16,y);}
+  // head
+  for(var y=9;y<=12;y++){px(14,y);px(15,y);px(16,y);px(17,y);}
+  // ears
+  px(13,7);px(13,8);px(14,8);px(18,7);px(18,8);px(17,8);
+  // feet
+  px(14,23);px(17,23);
+  // wings
+  for(var side=-1;side<=1;side+=2){
+    var shoulderY=12;
+    for(var i=1;i<=12;i++){
+      var x=15+side*i;
+      var frac=i/12;
+      var tipY=shoulderY+lift*frac*1.6;
+      var top=Math.round(shoulderY+ (tipY-shoulderY)*frac - (1-frac)*1.2);
+      var thick=Math.round(1+(7*(1-frac)) + (i%3===0?1:0));
+      for(var yy=top; yy<=top+thick; yy++){
+        if(noise(x,yy,f)>0.10) px(x,yy);
+      }
+    }
+    // wing tip claw
+    px(15+side*13, Math.round(shoulderY+lift*1.5));
+  }
+}
+var frame=0,last=0;
+function loop(t){ if(t-last>66){last=t;frame=(frame+1)%6;drawBat(frame);} requestAnimationFrame(loop); }
+drawBat(0);requestAnimationFrame(loop);
+</script>
+
+<style>html{scrollbar-width:none}html::-webkit-scrollbar{width:0;height:0}html,body{overflow-y:auto!important}.project-about{position:absolute;top:100vh;left:0;right:0;margin:0 auto;max-width:760px;padding:56px 24px 80px;background:#ffffff;color:#14181f;line-height:1.65;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;z-index:10}.project-about h2{font-size:1.4rem;margin:0 0 16px;letter-spacing:.2px}.project-about p{margin:0 0 14px;font-size:1rem;opacity:1}.about-amer{margin-top:30px;padding-top:22px;border-top:1px solid rgba(232,236,244,.18)}.about-amer h3{font-size:1.12rem;margin:0 0 10px;letter-spacing:.2px}.about-amer p{margin:0 0 10px;font-size:.98rem;opacity:1}.about-amer a{color:#8fb6ff;text-decoration:underline}</style>
+<section class="project-about">
+<h2>About Pixel Bat</h2>
+<p>A pixel-art bat flying on a small canvas, drawn as a grid of square pixels rather than as a smooth vector shape.</p>
+<p>The animation moves the sprite frame by frame, and the pixels stay aligned to the grid so the edges stay crisp at any zoom. The palette is deliberately small, which is what gives pixel art its look: a few colours doing the work of many.</p>
+<p>It is one of the small pixel pieces on the site, made to show how much movement a handful of frames can carry.</p>
+<div class="about-amer" dir="rtl" lang="ar">
+<h3>عن عامر كريم</h3>
+<p class="ak-mark">Eng Amer Karim</p>
+<p>بشمهندس عامر كريم — ببني مشاريع ويب بالعربي: ألعاب، أدوات، وتجارب تفاعلية.</p>
+<p>كل المشاريع والشرح على الموقع الأساسي: <a href="https://eng-amer-karim.vercel.app/">eng-amer-karim.vercel.app</a></p>
+</div>
+</section>
+</body></html>

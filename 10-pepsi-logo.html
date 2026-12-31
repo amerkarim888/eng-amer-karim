@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pepsi Logo Animation | Eng Amer Karim</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#0b0f14;display:flex;align-items:center;justify-content:center;font-family:'Segoe UI',Tahoma,sans-serif;overflow:hidden}
+.card{position:relative;width:340px;height:340px;border-radius:50%;background:#10151b;display:grid;place-items:center;
+  box-shadow:0 0 0 3px #1a6dff,0 0 40px 8px rgba(26,109,255,.35),inset 0 0 60px rgba(26,109,255,.12);transition:all .5s ease-in-out;overflow:hidden}
+.card:hover{width:640px;height:340px;border-radius:20px;background:#1a6dff;box-shadow:0 0 60px 12px rgba(26,109,255,.45)}
+.face{position:absolute;inset:0;display:grid;place-items:center;transition:.35s}
+.logo{display:flex;align-items:center;gap:12px;transition:.4s}
+.card:hover .logo{opacity:0;transform:scale(.7)}
+.ring{position:absolute;inset:0;border-radius:inherit;border:1px solid rgba(120,180,255,.25);animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.copy{position:absolute;left:44px;top:0;bottom:0;width:330px;opacity:0;transform:translateX(-14px);transition:.45s .25s;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.card:hover .copy{opacity:1;transform:none}
+.copy h1{margin:0;color:#fff;font-size:26px;letter-spacing:2px}
+.copy p{margin:0;color:rgba(255,255,255,.92);font-size:12.5px;line-height:1.55;max-width:250px}
+.shop{align-self:flex-start;background:#e3292f;color:#fff;border:none;border-radius:6px;padding:9px 18px;font-size:12px;cursor:pointer}
+.shop:hover{background:#c81f25}
+.bottle{position:absolute;right:38px;top:50%;transform:translate(0,-50%) scale(0) rotate(315deg);transition:.55s ease-in-out .35s;width:150px}
+.card:hover .bottle{transform:translate(0,-50%) scale(1) rotate(0deg)}
+.hint{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);color:#3d4a5a;font-size:12px}
+.brand{position:fixed;left:16px;bottom:12px;font-size:11px;letter-spacing:3px;color:#2c3745}
+</style><meta name="description" content="An animated Pepsi logo with the brand&#x27;s tagline."><link rel="canonical" href="https://eng-amer-karim.vercel.app/10-pepsi-logo.html"><meta name="author" content="Eng. Amer Karim"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pepsi Logo Animation | Eng Amer Karim","url":"https://eng-amer-karim.vercel.app/10-pepsi-logo.html","description":"An animated Pepsi logo with the brand's tagline.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","author":{"@id":"https://eng-amer-karim.vercel.app/#person"},"isPartOf":{"@id":"https://eng-amer-karim.vercel.app/#website"}}</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": {
+    "@type": "Country",
+    "name": "Egypt"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Qalyubia",
+    "addressCountry": "EG"
+  },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="card">
+  <div class="ring"></div>
+  <div class="face"><div class="logo">
+    <svg width="72" height="72" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="48" fill="#fff"/>
+      <path d="M2 50 A48 48 0 0 1 50 2 L50 50 Z" fill="#e3292f"/>
+      <path d="M50 50 L98 50 A48 48 0 0 0 50 2 Z" fill="#e3292f"/>
+      <path d="M50 50 L2 50 A48 48 0 0 0 50 98 Z" fill="#1a6dff"/>
+      <path d="M50 50 L98 50 A48 48 0 0 1 50 98 Z" fill="#1a6dff"/>
+      <rect x="-6" y="46" width="112" height="9" fill="#fff" transform="rotate(-8 50 50)"/>
+    </svg>
+    <span style="color:#8fa4bb;font-size:32px;font-weight:600;letter-spacing:1px">pepsi</span>
+  </div></div>
+  <div class="copy">
+    <h1>PEPSI</h1>
+    <p>Pepsi is a cool, refreshing drink that satisfies your thirst and delights your taste buds. Our secret blend of flavors.</p>
+    <button class="shop">Shop Now</button>
+  </div>
+  <div class="bottle">
+    <svg viewBox="0 0 100 260" width="150">
+      <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#6b2410"/><stop offset=".35" stop-color="#3a1206"/><stop offset=".6" stop-color="#7a2c12"/><stop offset="1" stop-color="#2a0d04"/></linearGradient></defs>
+      <rect x="42" y="0" width="16" height="22" rx="3" fill="#1a6dff"/>
+      <path d="M40 20h20l4 22c0 6 10 10 10 24v150c0 14-10 20-24 20s-24-6-24-20V66c0-14 10-18 10-24z" fill="url(#gl)"/>
+      <path d="M38 120h44v44H38z" fill="#f2f4f7" opacity=".92"/>
+      <circle cx="60" cy="142" r="15" fill="#fff"/><path d="M60 142 L75 142 A15 15 0 0 0 60 127 Z" fill="#e3292f"/><path d="M60 142 L45 142 A15 15 0 0 1 60 127 Z" fill="#e3292f"/><path d="M60 142 L75 142 A15 15 0 0 1 60 157 Z" fill="#1a6dff"/><path d="M60 142 L45 142 A15 15 0 0 0 60 157 Z" fill="#1a6dff"/>
+      <text x="60" y="176" font-size="10" text-anchor="middle" fill="#3a3a3a" font-family="Segoe UI">pepsi</text>
+    </svg>
+  </div>
+</div>
+<div class="hint">hover the logo</div>
+<div class="brand">ENG AMER KARIM</div>
+
+<style>html{scrollbar-width:none}html::-webkit-scrollbar{width:0;height:0}html,body{overflow-y:auto!important}.project-about{position:absolute;top:100vh;left:0;right:0;margin:0 auto;max-width:760px;padding:56px 24px 80px;background:#0b0f17;color:#e8ecf4;line-height:1.65;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;z-index:10}.project-about h2{font-size:1.4rem;margin:0 0 16px;letter-spacing:.2px}.project-about p{margin:0 0 14px;font-size:1rem;opacity:1}.about-amer{margin-top:30px;padding-top:22px;border-top:1px solid rgba(232,236,244,.18)}.about-amer h3{font-size:1.12rem;margin:0 0 10px;letter-spacing:.2px}.about-amer p{margin:0 0 10px;font-size:.98rem;opacity:1}.about-amer a{color:#8fb6ff;text-decoration:underline}</style>
+<section class="project-about">
+<h2>About Pepsi Logo Animation</h2>
+<p>An animation of the Pepsi logo: the circle with its red, white and blue bands rotates into place and the tagline follows.</p>
+<p>The shapes are drawn as CSS and SVG rather than loaded as an image, so the logo scales cleanly and the motion is a transform on the parts instead of a sprite sheet. The colours and proportions follow the logo's published design.</p>
+<p>This is a fan recreation made to study the motion, not an official page, and it is not connected to the brand.</p>
+<div class="about-amer" dir="rtl" lang="ar">
+<h3>عن عامر كريم</h3>
+<p class="ak-mark">Eng Amer Karim</p>
+<p>بشمهندس عامر كريم — ببني مشاريع ويب بالعربي: ألعاب، أدوات، وتجارب تفاعلية.</p>
+<p>كل المشاريع والشرح على الموقع الأساسي: <a href="https://eng-amer-karim.vercel.app/">eng-amer-karim.vercel.app</a></p>
+</div>
+</section>
+</body></html>

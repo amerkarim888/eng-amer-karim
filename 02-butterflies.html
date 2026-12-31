@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Butterflies | Eng Amer Karim</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:linear-gradient(#8ecdf5,#a9ddfb 55%,#c6ecff);font-family:'Segoe UI',Tahoma,sans-serif}
+.fly{position:absolute;left:0;top:0;will-change:transform;user-select:none;pointer-events:none;line-height:1}
+.fly>i{display:inline-block;font-style:normal;animation:flap .28s steps(2,end) infinite}
+@keyframes flap{0%{transform:scaleX(1)}100%{transform:scaleX(.45)}}
+.center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;z-index:10}
+.center img{width:34px;height:34px}
+.center .title{font-size:15px;font-weight:600;color:#1b3a4b;margin-top:6px;background:rgba(255,255,255,.75);padding:4px 12px;border-radius:6px}
+.center .sub{font-size:11px;color:#1b3a4b;opacity:.65;margin-top:6px}
+.butterfly{background-color:rgba(0,0,0,.4);border:none;color:rgba(255,255,255,.9);padding:10px 18px;text-align:center;text-decoration:none;display:inline-block;font-size:16px;margin:12px 2px;cursor:pointer;border-radius:5px}
+.brand{position:fixed;left:16px;bottom:12px;font-size:11px;letter-spacing:3px;color:rgba(0,0,0,.35);z-index:10}
+</style><meta name="description" content="Butterflies drift across the screen and each click lets more of them out."><link rel="canonical" href="https://eng-amer-karim.vercel.app/02-butterflies.html"><meta name="author" content="Eng. Amer Karim"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Butterflies | Eng Amer Karim","url":"https://eng-amer-karim.vercel.app/02-butterflies.html","description":"Butterflies drift across the screen and each click lets more of them out.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","author":{"@id":"https://eng-amer-karim.vercel.app/#person"},"isPartOf":{"@id":"https://eng-amer-karim.vercel.app/#website"}}</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": {
+    "@type": "Country",
+    "name": "Egypt"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Qalyubia",
+    "addressCountry": "EG"
+  },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="center">
+  <div id="hero" style="font-size:40px;line-height:1"></div>
+  <div class="title">Butterflies</div>
+  <div class="sub">click to let more of them out</div>
+  <button class="butterfly" id="more">Butterflies</button>
+</div>
+<div class="brand">ENG AMER KARIM</div>
+<script>
+var sky=document.body, list=[];
+var PALETTE=[['#e8622c','#f5a623'],['#2f6fdb','#57a0f0'],['#7b3fa0','#b06fd0'],['#1f9d55','#5fd08a'],['#c0392b','#e8746a'],['#2c3e50','#5d7891']];
+function butterflySVG(){
+  var c=PALETTE[Math.floor(Math.random()*PALETTE.length)];
+  return '<svg viewBox="0 0 24 24" width="1em" height="1em"><g fill="'+c[0]+'"><path d="M11 12C6 4 1 3 1.6 8.4 2.2 13.4 7 15.2 11 12Z"/><path d="M13 12C18 4 23 3 22.4 8.4 21.8 13.4 17 15.2 13 12Z"/></g><g fill="'+c[1]+'"><path d="M11 13.4C6.4 20 2 20.4 2.4 15.6 2.8 11.4 7 10.6 11 13.4Z"/><path d="M13 13.4C17.6 20 22 20.4 21.6 15.6 21.2 11.4 17 10.6 13 13.4Z"/></g><rect x="11.4" y="6" width="1.2" height="11" rx=".6" fill="#2b2b2b"/></svg>';
+}
+function spawn(n){
+  for(var i=0;i<n;i++){
+    var el=document.createElement('div');
+    el.className='fly';
+    el.innerHTML='<i>'+butterflySVG()+'</i>';
+    var size=10+Math.random()*26;
+    el.style.fontSize=size+'px';
+    el.style.filter='hue-rotate('+(Math.random()*360)+'deg) saturate('+(0.7+Math.random()*0.6)+')';
+    var x=Math.random()*innerWidth, y=Math.random()*innerHeight;
+    el.style.left='0';el.style.top='0';
+    sky.appendChild(el);
+    var o={el:el,x:x,y:y,vx:(Math.random()-.5)*1.6,vy:(Math.random()-.5)*1.2,t:Math.random()*100};
+    list.push(o);
+  }
+}
+function frame(){
+  for(var i=0;i<list.length;i++){
+    var o=list[i];
+    o.t+=0.02;
+    o.vx+=(Math.random()-.5)*0.12; o.vy+=(Math.random()-.5)*0.12;
+    o.vx=Math.max(-2,Math.min(2,o.vx)); o.vy=Math.max(-1.6,Math.min(1.6,o.vy));
+    o.x+=o.vx; o.y+=o.vy+Math.sin(o.t)*0.4;
+    if(o.x<-40)o.x=innerWidth+30; if(o.x>innerWidth+40)o.x=-30;
+    if(o.y<-40)o.y=innerHeight+30; if(o.y>innerHeight+40)o.y=-30;
+    o.el.style.transform='translate('+o.x+'px,'+o.y+'px) rotate('+(o.vx*12)+'deg)';
+  }
+  requestAnimationFrame(frame);
+}
+document.getElementById('hero').innerHTML=butterflySVG();
+spawn(105);
+frame();
+document.getElementById('more').addEventListener('click',function(){spawn(18)});
+</script>
+
+<style>html{scrollbar-width:none}html::-webkit-scrollbar{width:0;height:0}html,body{overflow-y:auto!important}.project-about{position:absolute;top:100vh;left:0;right:0;margin:0 auto;max-width:760px;padding:56px 24px 80px;background:#ffffff;color:#14181f;line-height:1.65;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;z-index:10}.project-about h2{font-size:1.4rem;margin:0 0 16px;letter-spacing:.2px}.project-about p{margin:0 0 14px;font-size:1rem;opacity:1}.about-amer{margin-top:30px;padding-top:22px;border-top:1px solid rgba(232,236,244,.18)}.about-amer h3{font-size:1.12rem;margin:0 0 10px;letter-spacing:.2px}.about-amer p{margin:0 0 10px;font-size:.98rem;opacity:1}.about-amer a{color:#8fb6ff;text-decoration:underline}</style>
+<section class="project-about">
+<h2>About Butterflies</h2>
+<p>Butterflies drift across the page on their own paths, and each click adds more of them to the scene, so the screen slowly fills the longer you stay.</p>
+<p>Every butterfly carries its own position, speed and wing phase, which keeps the group from moving like one sheet. The wings flap by scaling the shape horizontally each frame, which is cheap enough to run many of them at once without the animation stuttering.</p>
+<p>It is an ambient page with one interaction: the visitor decides how busy it gets, and then watches.</p>
+<div class="about-amer" dir="rtl" lang="ar">
+<h3>عن عامر كريم</h3>
+<p class="ak-mark">Eng Amer Karim</p>
+<p>بشمهندس عامر كريم — ببني مشاريع ويب بالعربي: ألعاب، أدوات، وتجارب تفاعلية.</p>
+<p>كل المشاريع والشرح على الموقع الأساسي: <a href="https://eng-amer-karim.vercel.app/">eng-amer-karim.vercel.app</a></p>
+</div>
+</section>
+</body></html>
