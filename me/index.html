@@ -22,15 +22,15 @@
 .pgrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
 .pgrid figure:hover img{transform:scale(1.05)}
 .pgrid figcaption{position:absolute;inset-inline:0;bottom:0;padding:12px 14px;font-size:13.5px;line-height:1.5;color:#F3E9DA;background:linear-gradient(180deg,rgba(23,16,15,0),rgba(23,16,15,.86))}
-.pgrid .feat{grid-column:span 2;grid-row:span 2}
-.pgrid .wide{grid-column:span 2}
+.pgrid .feat{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.pgrid .wide{grid-column:span 2;aspect-ratio:2/1}
 .mecerts{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .mecerts figure{margin:0;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:12px;text-align:center}
 .mecerts img{width:100%;height:auto;display:block;border-radius:10px}
 .mecerts figcaption{margin-top:10px;color:var(--mut);font-size:14px}
 .menote{color:var(--mut);font-size:15px;margin:18px 0 0}
 .melinks{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
-@media(max-width:860px){.pgrid{grid-template-columns:1fr 1fr}.pgrid .feat{grid-column:span 2;grid-row:auto}.mecerts{grid-template-columns:1fr}}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr 1fr}.pgrid .feat{grid-column:span 2;grid-row:auto;aspect-ratio:1}.pgrid .wide{aspect-ratio:2/1}.mecerts{grid-template-columns:1fr}}
 @media(max-width:520px){.pgrid{grid-template-columns:1fr}.pgrid .feat,.pgrid .wide{grid-column:span 1}}
 </style>
 </head>
@@ -54,12 +54,12 @@
 <h2 id="phh">صوري</h2>
 <p class="sub">ثمان صور — كل واحدة مرة واحدة.</p>
 <div class="pgrid">
-<figure class="feat"><img src="../assets/cover-amer-2026.webp" alt="عامر كريم بنظارة سوداء وهودي Off-White أسود في النهار" width="800" height="800" decoding="async"><figcaption>هودي Off-White ونظارة سوداء — في النهار</figcaption></figure>
+<figure><img src="../assets/cover-amer-2026.webp" alt="عامر كريم بنظارة سوداء وهودي Off-White أسود في النهار" width="800" height="800" decoding="async"><figcaption>هودي Off-White ونظارة سوداء — في النهار</figcaption></figure>
 <figure><img src="./img/striped-shirt-night.webp" alt="عامر كريم بقميص مخطط وتيشيرت أبيض في ليلة هادية" width="1100" height="1100" loading="lazy" decoding="async"><figcaption>قميص مخطط — بالليل</figcaption></figure>
 <figure><img src="../assets/opt/moments-night-jacket.webp" alt="عامر كريم بجاكيت جلد أسود في ليلة احتفال" width="900" height="900" loading="lazy" decoding="async"><figcaption>جاكيت جلد — ليلة احتفال</figcaption></figure>
 <figure><img src="../assets/moments-night-white-hoodie.webp" alt="عامر كريم بهودي أبيض في ليلة هادية" width="900" height="900" loading="lazy" decoding="async"><figcaption>هودي أبيض — ليلة هادية</figcaption></figure>
 <figure><img src="../assets/moments-day-sea-black.webp" alt="عامر كريم على البحر بتيشيرت أسود" width="900" height="900" loading="lazy" decoding="async"><figcaption>على البحر — تيشيرت أسود</figcaption></figure>
-<figure class="wide"><img src="../assets/opt/moments-with-elders.webp" alt="عامر كريم مع شخص عزيز" width="900" height="900" loading="lazy" decoding="async"><figcaption>مع شخص عزيز</figcaption></figure>
+<figure><img src="../assets/opt/moments-with-elders.webp" alt="عامر كريم مع شخص عزيز" width="900" height="900" loading="lazy" decoding="async"><figcaption>مع شخص عزيز</figcaption></figure>
 <figure><img src="./img/orange-hoodie-sea.webp" alt="عامر كريم بهودي برتقالي على البحر وقت الغروب" width="640" height="640" loading="lazy" decoding="async"><figcaption>هودي برتقالي — على البحر</figcaption></figure>
 <figure><img src="../assets/opt/81-friend.webp" alt="عامر كريم مع صاحبه في الشارع" width="840" height="1120" loading="lazy" decoding="async"><figcaption>مع صاحبي</figcaption></figure>
 </div>
@@ -71,7 +71,7 @@
 <ul class="mecerts">
 <li><figure><img src="../assets/opt/certs-kenzy-1-appreciation-gold.webp" alt="شهادة تقدير من Kenzy Series في اللغة الإنجليزية — عامر كريم أحمد" width="1100" height="825" loading="lazy" decoding="async"><figcaption>Certificate of Appreciation — English</figcaption></figure></li>
 <li><figure><img src="../assets/opt/certs-kenzy-2-excellence-blue.webp" alt="شهادة تميّز من Kenzy Series في اللغة الإنجليزية — عامر كريم أحمد" width="1100" height="825" loading="lazy" decoding="async"><figcaption>Certificate of Excellence — English</figcaption></figure></li>
-<li><figure><img src="../assets/opt/certs-kenzy-3-appreciation-purple.webp" alt="شهادة تقدير ثانية من Kenzy Series في اللغة الإنجليزية — عامر كريم أحمد" width="1100" height="825" loading="lazy" decoding="async"><figcaption>Certificate of Appreciation — English (٢)</figcaption></figure></li>
+<li><figure><img src="../assets/opt/certs-kenzy-3-appreciation-purple.webp" alt="شهادة تقدير ثانية من Kenzy Series في اللغة الإنجليزية — عامر كريم أحمد" width="1100" height="825" loading="lazy" decoding="async"><figcaption>Certificate of Appreciation 2 — English</figcaption></figure></li>
 </ul>
 <p class="menote">وعندي شهادات تانية كتير على الموقع نفسه.</p>
 <div class="melinks">
