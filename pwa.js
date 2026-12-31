@@ -3,7 +3,7 @@
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
 var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 if(standalone)return;
-var APK='downloads/amer-karim-0.2.0-debug-f1008792.apk';
+var APK='downloads/eng-amer-karim-1.0.0.apk';
 var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
 var cta=document.querySelector('.hero .cta')||document.querySelector('.cta');
 var b=document.createElement('a');b.id='pwa-install';b.className='btn';
