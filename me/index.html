@@ -24,14 +24,18 @@
 .pgrid figcaption{position:absolute;inset-inline:0;bottom:0;padding:12px 14px;font-size:13.5px;line-height:1.5;color:#F3E9DA;background:linear-gradient(180deg,rgba(23,16,15,0),rgba(23,16,15,.86))}
 .pgrid .feat{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
 .pgrid .wide{grid-column:span 2;aspect-ratio:2/1}
+.gal-h{font-size:19px;color:var(--gold);margin:30px 0 0;font-weight:700}
+.g5{grid-template-columns:repeat(5,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
 .mecerts{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .mecerts figure{margin:0;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:12px;text-align:center}
 .mecerts img{width:100%;height:auto;display:block;border-radius:10px}
 .mecerts figcaption{margin-top:10px;color:var(--mut);font-size:14px}
 .menote{color:var(--mut);font-size:15px;margin:18px 0 0}
 .melinks{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
-@media(max-width:860px){.pgrid{grid-template-columns:1fr 1fr}.pgrid .feat{grid-column:span 2;grid-row:auto;aspect-ratio:1}.pgrid .wide{aspect-ratio:2/1}.mecerts{grid-template-columns:1fr}}
-@media(max-width:520px){.pgrid{grid-template-columns:1fr}.pgrid .feat,.pgrid .wide{grid-column:span 1}}
+@media(max-width:860px){.pgrid,.g5,.g3,.g2{grid-template-columns:1fr 1fr}.pgrid .feat{grid-column:span 2;grid-row:auto;aspect-ratio:1}.pgrid .wide{aspect-ratio:2/1}.mecerts{grid-template-columns:1fr}}
+@media(max-width:520px){.pgrid,.g5,.g3,.g2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -52,16 +56,30 @@
 
 <section class="sec" aria-labelledby="phh">
 <h2 id="phh">صوري</h2>
-<p class="sub">ثمان صور — كل واحدة مرة واحدة.</p>
-<div class="pgrid">
-<figure><img src="../assets/cover-amer-2026.webp" alt="عامر كريم في النهار" width="800" height="800" decoding="async"><figcaption>في النهار</figcaption></figure>
-<figure><img src="./img/striped-shirt-night.webp" alt="عامر كريم بالليل" width="1100" height="1100" loading="lazy" decoding="async"><figcaption>بالليل</figcaption></figure>
-<figure><img src="../assets/opt/moments-night-jacket.webp" alt="عامر كريم في ليلة احتفال" width="900" height="900" loading="lazy" decoding="async"><figcaption>ليلة احتفال</figcaption></figure>
-<figure><img src="../assets/moments-night-white-hoodie.webp" alt="عامر كريم في ليلة هادية" width="900" height="900" loading="lazy" decoding="async"><figcaption>ليلة هادية</figcaption></figure>
-<figure><img src="../assets/moments-day-sea-black.webp" alt="عامر كريم على البحر" width="900" height="900" loading="lazy" decoding="async"><figcaption>على البحر</figcaption></figure>
+<p class="sub">اثنتا عشرة صورة، كل واحدة مرة واحدة بس — مرتبة: لوحدي، وبعدين وأنا صغير، وبعدين مع الناس، وفي الآخر في مكان.</p>
+<h3 class="gal-h">لوحدي</h3>
+<div class="pgrid g5">
+<figure><img src="../assets/cover-amer-2026.webp" alt="عامر كريم" width="800" height="800" loading="lazy" decoding="async"><figcaption>في النهار</figcaption></figure>
+<figure><img src="../assets/8-04-teenage-portrait.webp" alt="عامر كريم" width="572" height="570" loading="lazy" decoding="async"><figcaption>صورة شخصية</figcaption></figure>
+<figure><img src="./img/striped-shirt-night.webp" alt="عامر كريم" width="1100" height="1100" loading="lazy" decoding="async"><figcaption>بالليل</figcaption></figure>
+<figure><img src="../assets/opt/moments-night-jacket.webp" alt="عامر كريم" width="900" height="900" loading="lazy" decoding="async"><figcaption>ليلة احتفال</figcaption></figure>
+<figure><img src="../assets/moments-night-white-hoodie.webp" alt="عامر كريم" width="900" height="900" loading="lazy" decoding="async"><figcaption>ليلة هادية</figcaption></figure>
+</div>
+<h3 class="gal-h">وأنا صغير</h3>
+<div class="pgrid g3">
+<figure><img src="../assets/5-01-early-childhood.webp" alt="عامر كريم طفلًا" width="640" height="640" loading="lazy" decoding="async"><figcaption>في الماء</figcaption></figure>
+<figure><img src="../assets/6-02-childhood.webp" alt="عامر كريم طفلًا" width="640" height="640" loading="lazy" decoding="async"><figcaption>في الحديقة</figcaption></figure>
+<figure><img src="../assets/7-03-teenage-years.webp" alt="عامر كريم مراهقًا" width="640" height="640" loading="lazy" decoding="async"><figcaption>سنوات المراهقة</figcaption></figure>
+</div>
+<h3 class="gal-h">مع الناس</h3>
+<div class="pgrid g2">
 <figure><img src="../assets/opt/moments-with-elders.webp" alt="عامر كريم مع شخص عزيز" width="900" height="900" loading="lazy" decoding="async"><figcaption>مع شخص عزيز</figcaption></figure>
+<figure><img src="../assets/opt/81-friend.webp" alt="عامر كريم مع صاحبه" width="840" height="1120" loading="lazy" decoding="async"><figcaption>مع صاحبي</figcaption></figure>
+</div>
+<h3 class="gal-h">في مكان</h3>
+<div class="pgrid g2">
+<figure><img src="../assets/moments-day-sea-black.webp" alt="عامر كريم على البحر" width="900" height="900" loading="lazy" decoding="async"><figcaption>على البحر</figcaption></figure>
 <figure><img src="./img/orange-hoodie-sea.webp" alt="عامر كريم على البحر وقت الغروب" width="640" height="640" loading="lazy" decoding="async"><figcaption>وقت الغروب</figcaption></figure>
-<figure><img src="../assets/opt/81-friend.webp" alt="عامر كريم مع صاحبه في الشارع" width="840" height="1120" loading="lazy" decoding="async"><figcaption>مع صاحبي</figcaption></figure>
 </div>
 </section>
 
