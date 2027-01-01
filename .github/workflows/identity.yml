@@ -1,0 +1,98 @@
+name: identity bar and coral palette
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply palette and identity bar
+        run: |
+          cat > /tmp/apply.py <<'PYEOF'
+          import glob, os, re
+
+          PAIRS = [
+              ("--gold:#fca311;--rose:#e5677e;--r:18px}", "--gold:#FF5C6E;--grad:linear-gradient(135deg,#FF5C6E,#FF8A5B);--bordeaux:#4A0E1E;--rose:#e5677e;--r:18px}"),
+              ("--bg2:#221816;--card:#2C211D;", "--bg2:#25131A;--card:#33171F;"),
+              ("--mut:#6B5A4B;--gold:#a85a00;--rose:#b8324f}", "--mut:#6B5A4B;--gold:#B3253E;--grad:linear-gradient(135deg,#D93A54,#F0703F);--bordeaux:#6E1428;--rose:#b8324f}"),
+              (".btn.pri{background:var(--gold);color:#1a1200}", ".btn.pri{background:var(--grad);color:#fff}"),
+              (".filters button[aria-selected=true]{background:var(--gold);color:#1a1200;border-color:var(--gold);font-weight:700}", ".filters button[aria-selected=true]{background:var(--grad);color:#fff;border-color:transparent;font-weight:700}"),
+              (".stepper button[aria-selected=true]{background:var(--gold);color:#1a1200;border-color:var(--gold)}", ".stepper button[aria-selected=true]{background:var(--grad);color:#fff;border-color:transparent}"),
+              (".stepper button[aria-selected=true] i{color:#1a1200}", ".stepper button[aria-selected=true] i{color:#fff}"),
+              (".ctabs button[aria-selected=true]{background:var(--gold);color:#1a1200;border-color:var(--gold);font-weight:700}", ".ctabs button[aria-selected=true]{background:var(--grad);color:#fff;border-color:transparent;font-weight:700}"),
+              ("linear-gradient(135deg,var(--card),#3A2A23)", "linear-gradient(135deg,var(--card),var(--bordeaux))"),
+              (".cl a:hover{background:var(--gold);color:#1a1200}", ".cl a:hover{background:var(--grad);color:#fff}"),
+              ("align-self:flex-start;background:var(--gold);color:#1a1200;border-color:transparent", "align-self:flex-start;background:var(--grad);color:#fff;border-color:transparent"),
+              (".chips .btn.on{background:var(--gold);color:#1a1200", ".chips .btn.on{background:var(--grad);color:#fff"),
+          ]
+
+          BAR = ('<a id="ak-idbar" href="https://eng-amer-karim.pages.dev" dir="rtl" '
+                 'style="display:flex;align-items:center;gap:10px;padding:7px 14px;background:#17100F;'
+                 'color:#F3E9DA;text-decoration:none;font-family:Tajawal,system-ui,-apple-system,Segoe UI,sans-serif;'
+                 'font-size:14px;line-height:1.2;border-bottom:1px solid rgba(255,92,110,.35)">'
+                 '<img src="/assets/9-amer-264.webp" alt="\u0639\u0627\u0645\u0631 \u0643\u0631\u064a\u0645" width="28" height="28" '
+                 'style="width:28px;height:28px;border-radius:50%;border:1.5px solid #FF5C6E;object-fit:cover;display:block">'
+                 '<span style="font-weight:700">\u0639\u0627\u0645\u0631 \u0643\u0631\u064a\u0645</span>'
+                 '<span style="margin-inline-start:auto;color:#FF5C6E;font-weight:700">'
+                 '\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0631\u0626\u064a\u0633\u064a \u2190</span></a>')
+
+          SKIP = {"about-amer", "all-projects", "coding-lab", "experience", "gallery", "masahati",
+                  "nurverse", "portrait", "projects", "study", "docs", "downloads", "api", "tests",
+                  "assets", "certs", "badges", "audio", "archive", "me", "designs", "shots", "eco"}
+
+          def patch_css():
+              p = "style.css"
+              s = open(p, encoding="utf-8").read()
+              o = s
+              for a, b in PAIRS:
+                  if a in s:
+                      s = s.replace(a, b)
+                  else:
+                      print("css miss:", a[:50])
+              s = s.replace("rgba(252,163,17", "rgba(255,92,110").replace("#fca311", "#FF5C6E")
+              if s != o:
+                  open(p, "w", encoding="utf-8").write(s)
+                  print("style.css patched")
+
+          def patch_index():
+              p = "index.html"
+              t = open(p, encoding="utf-8").read()
+              o = t
+              t = t.replace("rgba(252,163,17", "rgba(255,92,110").replace("#fca311", "#FF5C6E")
+              t = t.replace("linear-gradient(135deg,#221816,#2C211D)", "linear-gradient(135deg,#25131A,#33171F)")
+              t = t.replace("background:var(--gold);border-color:var(--gold);color:#1a1200;font-weight:800",
+                            "background:var(--grad);border-color:transparent;color:#fff;font-weight:800")
+              if t != o:
+                  open(p, "w", encoding="utf-8").write(t)
+                  print("index.html patched")
+
+          def add_bars():
+              added = 0
+              for f in sorted(glob.glob("*/index.html")):
+                  d = f.split("/")[0]
+                  if d in SKIP:
+                      continue
+                  h = open(f, encoding="utf-8").read()
+                  if "ak-idbar" in h:
+                      continue
+                  m = re.search(r"<body[^>]*>", h, re.I)
+                  if not m:
+                      print("no body:", f)
+                      continue
+                  h = h[:m.end()] + BAR + h[m.end():]
+                  open(f, "w", encoding="utf-8").write(h)
+                  added += 1
+              print("identity bars added:", added)
+
+          patch_css()
+          patch_index()
+          add_bars()
+          PYEOF
+          python3 /tmp/apply.py
+          git config user.name "amerkarim114-hab"
+          git config user.email "amerkarim114-hab@users.noreply.github.com"
+          git add -A
+          git commit -m "Identity bar on every project page; coral to bordeaux palette, no gold" || echo "nothing to commit"
+          git push
