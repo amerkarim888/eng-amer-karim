@@ -1,0 +1,19 @@
+name: rehost to pages.dev
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rehost:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point every internal reference at eng-amer-karim.pages.dev
+        run: |
+          set -e
+          git grep -lIz 'eng-amer-karim\.vercel\.app' -- . ':!.github' | xargs -0 -r sed -i 's/eng-amer-karim\.vercel\.app/eng-amer-karim.pages.dev/g'
+          git config user.name "amerkarim114-hab"
+          git config user.email "amerkarim114-hab@users.noreply.github.com"
+          git add -A
+          git commit -m "Rehost: canonical, og, JSON-LD, sitemap, robots and project links now use eng-amer-karim.pages.dev" || echo "nothing to commit"
+          git push
