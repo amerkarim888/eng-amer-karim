@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:54:30.125Z",
+ "updated": "2027-01-01T19:58:15.396Z",
  "total": 1266,
  "needs": 767,
  "done": [
@@ -64,11 +64,16 @@
   "amer-space-game",
   "AMER-Engineering-Intelligence",
   "amer-karim-algebra-project",
+  "Amer-Karim-Blendshape-Studio",
   "amer-karim-calculus-project",
   "amer-karim-english",
+  "Amer-Karim-Expression-Sampler",
+  "Amer-Karim-Head-Lab",
+  "Amer-Karim-Identity-Sampler",
   "amer-karim-kinematics-solver",
   "amer-karim-maths-lab",
   "Amer-Karim-Memory-Lab",
+  "Amer-Karim-Photo-to-Head",
   "amer-karim-space-geometry-project",
   "amer-karim-study-planner",
   "Amer-Karim-Study-Team",
@@ -366,6 +371,7 @@
   "Amer-Karim-Solvent-Extraction-and-Partition",
   "Amer-Karim-Sound-and-Waves",
   "Amer-Karim-Sound-Levels",
+  "Amer-Karim-Space",
   "Amer-Karim-Spaced-Repetition",
   "Amer-Karim-Spearman-Rank-Correlation",
   "Amer-Karim-Specific-Charge",
@@ -461,6 +467,7 @@
   "calculus-workshop",
   "chem-lab",
   "chem-quiz-lab",
+  "city-drive-gules",
   "Codewithayansh-Rebuilds",
   "csv-lens",
   "CSV-Lens-2",
@@ -732,6 +739,7 @@
   "mo3eedak-ak",
   "Moon-Phase-Anniversary",
   "Morse-Heartbeat",
+  "orange-skies-study",
   "particle-text-lab",
   "physics-lab",
   "Pisano-Love-Loop",
@@ -763,16 +771,7 @@
   "amer-dafaa-100",
   "amer-math-video-upload"
  ],
- "left": [
-  "Amer-Karim-Blendshape-Studio",
-  "Amer-Karim-Expression-Sampler",
-  "Amer-Karim-Head-Lab",
-  "Amer-Karim-Identity-Sampler",
-  "Amer-Karim-Photo-to-Head",
-  "Amer-Karim-Space",
-  "city-drive-gules",
-  "orange-skies-study"
- ],
+ "left": [],
  "jobs": [
   {
    "slug": "AC-Lab",

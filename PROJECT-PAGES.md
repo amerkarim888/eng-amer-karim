@@ -1,24 +1,17 @@
 # صفحات المشاريع — Project pages manifest
 
-آخر تحديث: 2027-01-01 19:54 UTC
+آخر تحديث: 2027-01-01 19:58 UTC
 
 - إجمالي المشاريع في القائمة: **1266**
 - مشاريع لينكها كان بره الموقع (محتاجة صفحة): **767**
-- صفحات خلصت واتنشرت: **759**
-- فاضل: **8**
+- صفحات خلصت واتنشرت: **767**
+- فاضل: **0**
 
 الوصف في كل صفحة مأخوذ من مصدر المشروع نفسه (README أو وصف الريبو أو نص الصفحة)، والصورة من تشغيل المشروع.
-توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 297 · readme: 236 · html_desc: 176 · page_title: 2 · html_p: 48
+توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 298 · readme: 236 · html_desc: 182 · page_title: 2 · html_p: 49
 
-## المتبقي (8)
-- Amer Karim Blendshape Studio — `https://amerkarim2.github.io/Amer-Karim-Blendshape-Studio/`
-- Amer Karim Expression Sampler — `https://amerkarim2.github.io/Amer-Karim-Expression-Sampler/`
-- Amer Karim Head Lab — `https://amerkarim2.github.io/Amer-Karim-Head-Lab/`
-- Amer Karim Identity Sampler — `https://amerkarim2.github.io/Amer-Karim-Identity-Sampler/`
-- Amer Karim Photo to Head — `https://amerkarim2.github.io/Amer-Karim-Photo-to-Head/`
-- Amer-Karim-Space — `https://amerkarim114-hab.github.io/Amer-Karim-Space/`
-- City Drive — `https://city-drive-gules.vercel.app/`
-- orange-skies-study — `https://amerkarim114-hab.github.io/orange-skies-study/`
+## المتبقي (0)
+مفيش.
 
 ## كل المشاريع
 | # | المشروع | التصنيف | الصفحة | الحالة |
@@ -84,16 +77,16 @@
 | 59 | AMER // SPACE | أدوات | [صفحة](/projects/amer-space-game/) | خلص |
 | 60 | AMER Engineering Intelligence | أدوات | [صفحة](/projects/AMER-Engineering-Intelligence/) | خلص |
 | 61 | Amer Karim Algebra Project / مشروع الجبر - عامر كريم | أدوات | [صفحة](/projects/amer-karim-algebra-project/) | خلص |
-| 62 | Amer Karim Blendshape Studio | أدوات | — | فاضل |
+| 62 | Amer Karim Blendshape Studio | أدوات | [صفحة](/projects/Amer-Karim-Blendshape-Studio/) | خلص |
 | 63 | Amer Karim Calculus Project / مشروع التفاضل - عامر كريم | أدوات | [صفحة](/projects/amer-karim-calculus-project/) | خلص |
 | 64 | amer karim english | أدوات | [صفحة](/projects/amer-karim-english/) | خلص |
-| 65 | Amer Karim Expression Sampler | أدوات | — | فاضل |
-| 66 | Amer Karim Head Lab | أدوات | — | فاضل |
-| 67 | Amer Karim Identity Sampler | أدوات | — | فاضل |
+| 65 | Amer Karim Expression Sampler | أدوات | [صفحة](/projects/Amer-Karim-Expression-Sampler/) | خلص |
+| 66 | Amer Karim Head Lab | أدوات | [صفحة](/projects/Amer-Karim-Head-Lab/) | خلص |
+| 67 | Amer Karim Identity Sampler | أدوات | [صفحة](/projects/Amer-Karim-Identity-Sampler/) | خلص |
 | 68 | Amer Karim Kinematics Solver | أدوات | [صفحة](/projects/amer-karim-kinematics-solver/) | خلص |
 | 69 | Amer Karim Maths Lab / معمل الرياضيات - عامر كريم | علوم ومحاكاة | [صفحة](/projects/amer-karim-maths-lab/) | خلص |
 | 70 | Amer Karim Memory Lab | أدوات | [صفحة](/projects/Amer-Karim-Memory-Lab/) | خلص |
-| 71 | Amer Karim Photo to Head | أدوات | — | فاضل |
+| 71 | Amer Karim Photo to Head | أدوات | [صفحة](/projects/Amer-Karim-Photo-to-Head/) | خلص |
 | 72 | Amer Karim Space Geometry Project / مشروع الهندسة الفراغية - عامر كريم | علوم ومحاكاة | [صفحة](/projects/amer-karim-space-geometry-project/) | خلص |
 | 73 | Amer Karim Study Planner / Thanawiya exam schedule | أدوات | [صفحة](/projects/amer-karim-study-planner/) | خلص |
 | 74 | Amer Karim Study Team | أدوات | [صفحة](/projects/Amer-Karim-Study-Team/) | خلص |
@@ -391,7 +384,7 @@
 | 366 | Amer-Karim-Solvent-Extraction-and-Partition | أدوات | [صفحة](/projects/Amer-Karim-Solvent-Extraction-and-Partition/) | خلص |
 | 367 | Amer-Karim-Sound-and-Waves | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Sound-and-Waves/) | خلص |
 | 368 | Amer-Karim-Sound-Levels | أدوات | [صفحة](/projects/Amer-Karim-Sound-Levels/) | خلص |
-| 369 | Amer-Karim-Space | أدوات | — | فاضل |
+| 369 | Amer-Karim-Space | أدوات | [صفحة](/projects/Amer-Karim-Space/) | خلص |
 | 370 | Amer-Karim-Spaced-Repetition | أدوات | [صفحة](/projects/Amer-Karim-Spaced-Repetition/) | خلص |
 | 371 | Amer-Karim-Spearman-Rank-Correlation | أدوات | [صفحة](/projects/Amer-Karim-Spearman-Rank-Correlation/) | خلص |
 | 372 | Amer-Karim-Specific-Charge | أدوات | [صفحة](/projects/Amer-Karim-Specific-Charge/) | خلص |
@@ -487,7 +480,7 @@
 | 462 | calculus workshop | أدوات | [صفحة](/projects/calculus-workshop/) | خلص |
 | 463 | chem lab | علوم ومحاكاة | [صفحة](/projects/chem-lab/) | خلص |
 | 464 | chem-quiz-lab | ألعاب | [صفحة](/projects/chem-quiz-lab/) | خلص |
-| 465 | City Drive | أدوات | — | فاضل |
+| 465 | City Drive | أدوات | [صفحة](/projects/city-drive-gules/) | خلص |
 | 466 | Codewithayansh-Rebuilds | واجهات | [صفحة](/projects/Codewithayansh-Rebuilds/) | خلص |
 | 467 | CSV Lens / Eng Amer Karim | علوم ومحاكاة | [صفحة](/projects/csv-lens/) | خلص |
 | 468 | CSV-Lens | علوم ومحاكاة | [صفحة](/projects/CSV-Lens-2/) | خلص |
@@ -759,7 +752,7 @@
 | 734 | mo3eedak ak | أدوات | [صفحة](/projects/mo3eedak-ak/) | خلص |
 | 735 | Moon-Phase-Anniversary | أدوات | [صفحة](/projects/Moon-Phase-Anniversary/) | خلص |
 | 736 | Morse-Heartbeat | قلوب وحب | [صفحة](/projects/Morse-Heartbeat/) | خلص |
-| 737 | orange-skies-study | أدوات | — | فاضل |
+| 737 | orange-skies-study | أدوات | [صفحة](/projects/orange-skies-study/) | خلص |
 | 738 | particle-text-lab | فن وحركة | [صفحة](/projects/particle-text-lab/) | خلص |
 | 739 | physics lab | علوم ومحاكاة | [صفحة](/projects/physics-lab/) | خلص |
 | 740 | Pisano-Love-Loop | قلوب وحب | [صفحة](/projects/Pisano-Love-Loop/) | خلص |
