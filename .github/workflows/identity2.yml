@@ -1,0 +1,53 @@
+name: fix identity bar placement
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the identity bar a fixed full-width strip
+        run: |
+          cat > /tmp/fixbar.py <<'PYEOF'
+          import glob, re
+
+          STYLE = ('<style id="ak-idbar-css">html{padding-top:38px!important}'
+                   '#ak-idbar{position:fixed;top:0;left:0;right:0;height:38px;box-sizing:border-box;display:flex;'
+                   'align-items:center;gap:10px;padding:0 14px;background:#17100F;color:#F3E9DA;text-decoration:none;'
+                   'font:700 14px/1 Tajawal,system-ui,-apple-system,Segoe UI,sans-serif;direction:rtl;'
+                   'z-index:2147483000;border-bottom:1px solid rgba(255,92,110,.4)}'
+                   '#ak-idbar img{width:28px;height:28px;border-radius:50%;border:1.5px solid #FF5C6E;object-fit:cover;display:block}'
+                   '#ak-idbar .akl{margin-inline-start:auto;color:#FF5C6E}'
+                   '#ak-idbar span{color:#F3E9DA}</style>')
+
+          BAR = ('<a id="ak-idbar" href="https://eng-amer-karim.pages.dev" dir="rtl">'
+                 '<img src="/assets/9-amer-264.webp" alt="\u0639\u0627\u0645\u0631 \u0643\u0631\u064a\u0645" width="28" height="28">'
+                 '<span>\u0639\u0627\u0645\u0631 \u0643\u0631\u064a\u0645</span>'
+                 '<span class="akl">\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0631\u0626\u064a\u0633\u064a \u2190</span></a>')
+
+          ANCHOR = re.compile(r'<a id="ak-idbar".*?</a>', re.S)
+          fixed = 0
+          for f in sorted(glob.glob("*/index.html")):
+              h = open(f, encoding="utf-8").read()
+              if "ak-idbar" not in h:
+                  continue
+              h2 = re.sub(r'<style id="ak-idbar-css">.*?</style>', "", h, flags=re.S)
+              h2 = ANCHOR.sub("", h2)
+              m = re.search(r"<body[^>]*>", h2, re.I)
+              if not m:
+                  print("no body:", f)
+                  continue
+              h2 = h2[:m.end()] + STYLE + BAR + h2[m.end():]
+              if h2 != h:
+                  open(f, "w", encoding="utf-8").write(h2)
+                  fixed += 1
+          print("pages fixed:", fixed)
+          PYEOF
+          python3 /tmp/fixbar.py
+          git config user.name "amerkarim114-hab"
+          git config user.email "amerkarim114-hab@users.noreply.github.com"
+          git add -A
+          git commit -m "Identity bar: fixed full-width strip at the top so demo layouts cannot push it around" || echo "nothing to commit"
+          git push
