@@ -10,14 +10,13 @@
 <link rel="canonical" href="https://eng-amer-karim.pages.dev/contributions">
 <link rel="icon" href="favicon.ico" sizes="any">
 <style>
-:root{--bg:#17100F;--card:#2C211D;--tx:#F3E9DA;--mut:#C3B096;--gold:#fca311;--ln:#3a2c26;--ok:#4ec98b;--wait:#f0b429;--off:#8a7a6c;--rose:#e2557b}
+:root{--bg:#17100F;--card:#2C211D;--tx:#F3E9DA;--mut:#C3B096;--gold:#FF5C6E;--coral-2:#FF8A5B;--bordeaux:#C2263F;--ln:#3a2c26;--ok:#4ec98b;--wait:#FF8A5B;--off:#8a7a6c;--rose:#FF5C6E}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(90% 60% at 50% 0%,rgba(252,163,17,.10),transparent 60%),var(--bg);color:var(--tx);font:16px/1.7 system-ui,'Segoe UI',Tahoma,sans-serif;padding:26px 16px 70px}
+body{margin:0;background:radial-gradient(90% 60% at 50% 0%,rgba(255,92,110,.12),transparent 60%),var(--bg);color:var(--tx);font:16px/1.7 system-ui,'Segoe UI',Tahoma,sans-serif;padding:26px 16px 70px}
 .wrap{max-width:1180px;margin:auto}
 a{color:var(--gold);text-decoration:none}
 a:hover{text-decoration:underline}
-.back{display:inline-block;margin-bottom:16px;font-size:14px;color:var(--mut)}
 h1{font-size:clamp(24px,4vw,34px);margin:0 0 8px;line-height:1.3}
 h1 .en{color:var(--gold);font-size:.6em;display:block;margin-top:4px;letter-spacing:.4px}
 .lead{color:var(--mut);margin:0 0 22px;max-width:70ch}
@@ -35,7 +34,7 @@ input:focus,select:focus{outline:none;border-color:var(--gold)}
 .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
 button{cursor:pointer;font:inherit;font-size:14px;border-radius:999px;padding:8px 16px;border:1px solid var(--ln);background:var(--bg);color:var(--tx)}
 button:hover{border-color:var(--gold)}
-button.pri{background:var(--gold);border-color:var(--gold);color:#1a1108;font-weight:700}
+button.pri{background:linear-gradient(140deg,var(--coral-2),var(--gold) 55%,#F0395A);border-color:var(--gold);color:#fff;font-weight:700}
 button.ghost{color:var(--mut)}
 .note{font-size:13px;color:var(--mut);margin:12px 0 0}
 .note b{color:var(--tx)}
@@ -44,7 +43,7 @@ table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:820px}
 th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--ln);vertical-align:top}
 th{font-size:12.5px;color:var(--mut);font-weight:600;background:rgba(255,255,255,.02);white-space:nowrap;position:sticky;top:0}
 tbody tr:last-child td{border-bottom:none}
-tbody tr:hover{background:rgba(252,163,17,.05)}
+tbody tr:hover{background:rgba(255,92,110,.06)}
 td.date{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut)}
 td.title{min-width:220px}
 td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -52,8 +51,8 @@ td.link a{font-size:13px;border:1px solid var(--ln);border-radius:999px;padding:
 td.link .none{color:var(--off);font-size:13px}
 .tag{display:inline-block;font-size:12px;border-radius:999px;padding:2px 9px;border:1px solid var(--ln);color:var(--mut);white-space:nowrap}
 .tag.s-pub{color:var(--ok);border-color:rgba(78,201,139,.4)}
-.tag.s-ready{color:var(--gold);border-color:rgba(252,163,17,.45)}
-.tag.s-plan{color:var(--wait);border-color:rgba(240,180,41,.4)}
+.tag.s-ready{color:var(--gold);border-color:rgba(255,92,110,.5)}
+.tag.s-plan{color:var(--coral-2);border-color:rgba(255,138,91,.45)}
 .tag.s-draft{color:var(--off)}
 .del{background:none;border:none;color:var(--off);font-size:16px;padding:2px 6px;cursor:pointer;line-height:1}
 .del:hover{color:var(--rose)}
@@ -64,14 +63,25 @@ td.link .none{color:var(--off);font-size:13px}
 .goals .g-h b{color:var(--tx);font-weight:600}
 .goals .g-h span{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
 .bar{height:7px;background:var(--bg);border-radius:999px;overflow:hidden;border:1px solid var(--ln)}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#ffc45c);width:0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--coral-2));width:0}
+.id{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--ln);border-radius:16px;background:linear-gradient(140deg,rgba(194,38,63,.18),rgba(255,92,110,.05));margin-bottom:20px}
+.id-photo img{width:52px;height:52px;border-radius:50%;display:block;border:2px solid var(--bordeaux);object-fit:cover}
+.id-t{min-width:0}
+.id-n{display:block;color:var(--tx);font-weight:700;font-size:16.5px;line-height:1.35}
+.id-s{display:block;color:var(--mut);font-size:12.5px;line-height:1.5}
+.id-home{margin-inline-start:auto;font-size:13px;color:var(--coral-2);border:1px solid var(--ln);border-radius:999px;padding:6px 13px;white-space:nowrap}
+.id-home:hover{border-color:var(--gold);text-decoration:none}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--ln);font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:560px){body{padding:20px 12px 60px}.panel{padding:14px}}
 </style>
 
 <div class="wrap">
-<a class="back" href="index.html">→ رجوع للرئيسية</a>
+<header class="id">
+<a class="id-photo" href="index.html" aria-label="عامر كريم، الموقع الرئيسي"><img src="assets/9-amer-264.webp" alt="عامر كريم" width="52" height="52" loading="lazy" decoding="async"></a>
+<div class="id-t"><a class="id-n" href="index.html">عامر كريم</a><span class="id-s">Eng. Amer Karim · طالب هندسة، بيبني أدوات ويب وإضافات VS Code، من مصر</span></div>
+<a class="id-home" href="index.html">الموقع الرئيسي →</a>
+</header>
 <h1>سجل المساهمات <span class="en">Contributions log · 2027</span></h1>
 <p class="lead">كل مساهمة أعملها في الـ12 شهر الجاية، بتاريخها ولينكها ومشاهداتها. الصفحة دي هي الملف اللي هتترشح بيه لـ Microsoft MVP آخر السنة، فكل صف هنا لازم يكون حقيقي وليه لينك يفتح.</p>
 
@@ -224,7 +234,7 @@ function render() {
     body.innerHTML = list.map(function (row) {
       var url = safeUrl(row.link);
       var linkCell = url
-        ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">افتح</a>'
+        ? '<a href="' + esc(url) + '" rel="noopener">افتح</a>'
         : '<span class="none">—</span>';
       var local = row._i >= SEED.length;
       var del = local
