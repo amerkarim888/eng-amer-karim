@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سجل المساهمات · Eng. Amer Karim</title>
+<meta name="description" content="سجل مساهمات بشمهندس عامر كريم: كل مقال وفيديو وجلسة وإجابة ومساهمة كود، بتاريخها ولينكها ومشاهداتها، خلال 12 شهر.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#17100F">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://eng-amer-karim.pages.dev/contributions.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+:root{--bg:#17100F;--card:#2C211D;--tx:#F3E9DA;--mut:#C3B096;--gold:#fca311;--ln:#3a2c26;--ok:#4ec98b;--wait:#f0b429;--off:#8a7a6c;--rose:#e2557b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(90% 60% at 50% 0%,rgba(252,163,17,.10),transparent 60%),var(--bg);color:var(--tx);font:16px/1.7 system-ui,'Segoe UI',Tahoma,sans-serif;padding:26px 16px 70px}
+.wrap{max-width:1180px;margin:auto}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:16px;font-size:14px;color:var(--mut)}
+h1{font-size:clamp(24px,4vw,34px);margin:0 0 8px;line-height:1.3}
+h1 .en{color:var(--gold);font-size:.6em;display:block;margin-top:4px;letter-spacing:.4px}
+.lead{color:var(--mut);margin:0 0 22px;max-width:70ch}
+h2{font-size:19px;margin:34px 0 12px;border-bottom:1px solid var(--ln);padding-bottom:8px}
+h2 small{color:var(--mut);font-size:12.5px;font-weight:400;margin-inline-start:8px}
+.stats{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;padding:0;margin:0 0 6px}
+.stats li{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px}
+.stats b{display:block;font-size:24px;color:var(--gold);line-height:1.2;font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:5px}
+input,select{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:9px;padding:9px 11px;font:inherit;font-size:14.5px}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+button{cursor:pointer;font:inherit;font-size:14px;border-radius:999px;padding:8px 16px;border:1px solid var(--ln);background:var(--bg);color:var(--tx)}
+button:hover{border-color:var(--gold)}
+button.pri{background:var(--gold);border-color:var(--gold);color:#1a1108;font-weight:700}
+button.ghost{color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+.note b{color:var(--tx)}
+.tablewrap{overflow-x:auto;border:1px solid var(--ln);border-radius:14px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:820px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--ln);vertical-align:top}
+th{font-size:12.5px;color:var(--mut);font-weight:600;background:rgba(255,255,255,.02);white-space:nowrap;position:sticky;top:0}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:rgba(252,163,17,.05)}
+td.date{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut)}
+td.title{min-width:220px}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.link a{font-size:13px;border:1px solid var(--ln);border-radius:999px;padding:2px 10px;display:inline-block}
+td.link .none{color:var(--off);font-size:13px}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:2px 9px;border:1px solid var(--ln);color:var(--mut);white-space:nowrap}
+.tag.s-pub{color:var(--ok);border-color:rgba(78,201,139,.4)}
+.tag.s-ready{color:var(--gold);border-color:rgba(252,163,17,.45)}
+.tag.s-plan{color:var(--wait);border-color:rgba(240,180,41,.4)}
+.tag.s-draft{color:var(--off)}
+.del{background:none;border:none;color:var(--off);font-size:16px;padding:2px 6px;cursor:pointer;line-height:1}
+.del:hover{color:var(--rose)}
+.empty{padding:26px;text-align:center;color:var(--mut)}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;padding:0;margin:0;list-style:none}
+.goals li{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px}
+.goals .g-h{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:8px}
+.goals .g-h b{color:var(--tx);font-weight:600}
+.goals .g-h span{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:7px;background:var(--bg);border-radius:999px;overflow:hidden;border:1px solid var(--ln)}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#ffc45c);width:0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--ln);font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:560px){body{padding:20px 12px 60px}.panel{padding:14px}}
+</style>
+
+<div class="wrap">
+<a class="back" href="index.html">→ رجوع للرئيسية</a>
+<h1>سجل المساهمات <span class="en">Contributions log · 2027</span></h1>
+<p class="lead">كل مساهمة أعملها في الـ12 شهر الجاية، بتاريخها ولينكها ومشاهداتها. الصفحة دي هي الملف اللي هتترشح بيه لـ Microsoft MVP آخر السنة، فكل صف هنا لازم يكون حقيقي وليه لينك يفتح.</p>
+
+<ul class="stats" aria-label="أرقام السجل">
+<li><b id="s-total">0</b><span>مساهمة مسجلة</span></li>
+<li><b id="s-pub">0</b><span>منشورة فعلاً</span></li>
+<li><b id="s-views">0</b><span>إجمالي المشاهدات</span></li>
+<li><b id="s-months">0</b><span>شهور فيها نشاط</span></li>
+</ul>
+
+<h2>أضف مساهمة <small>بتتسجل في المتصفح ده، وبعدين تنزلها في الملف</small></h2>
+<div class="panel">
+<form id="f" autocomplete="off">
+<div class="grid">
+<div><label for="d">التاريخ</label><input id="d" type="date" required></div>
+<div style="grid-column:span 2;min-width:200px"><label for="t">العنوان</label><input id="t" type="text" placeholder="اسم المقال أو الفيديو أو الجلسة" required></div>
+<div><label for="k">النوع</label><select id="k">
+<option>مقال DEV</option>
+<option>بوست Tech Community</option>
+<option>إجابة Microsoft Q&amp;A</option>
+<option>مساهمة GitHub</option>
+<option>فيديو يوتيوب</option>
+<option>جلسة / محاضرة</option>
+<option>شهادة</option>
+<option>إصدار إضافة</option>
+</select></div>
+<div><label for="l">اللينك</label><input id="l" type="url" placeholder="https://..." inputmode="url"></div>
+<div><label for="v">المشاهدات</label><input id="v" type="number" min="0" step="1" placeholder="0"></div>
+<div><label for="s">الحالة</label><select id="s">
+<option>منشور</option>
+<option>جاهز للنشر</option>
+<option>مجدول</option>
+<option>مسودة</option>
+<option>مرسل</option>
+</select></div>
+</div>
+<div class="actions">
+<button class="pri" type="submit">أضف المساهمة</button>
+<button type="button" id="copy">انسخ JSON</button>
+<button type="button" id="download">نزّل JSON</button>
+<button type="button" class="ghost" id="reset">مسح الإضافات المحلية</button>
+</div>
+<p class="note">المشاهدات بتتكتب بإيدك من عدّاد المنصة (DEV، يوتيوب، Q&amp;A). الصفوف اللي بتضيفها هنا محفوظة في المتصفح ده بس، عشان تبقى على الموقع لكل الناس اضغط <b>انسخ JSON</b> وحط الناتج في مصفوفة <b>SEED</b> جوه الملف.</p>
+</form>
+</div>
+
+<h2>السجل <small>الأحدث الأول</small></h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>التاريخ</th><th>العنوان</th><th>النوع</th><th>المشاهدات</th><th>الحالة</th><th>اللينك</th><th><span class="sr">حذف</span></th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<p class="note" id="count"></p>
+
+<h2>أهداف السنة <small>من الخطة، والعداد بيتحسب من السجل</small></h2>
+<ul class="goals" id="goals"></ul>
+
+<footer>
+<span>Eng. Amer Karim · سجل المساهمات</span>
+<span><a href="index.html">الرئيسية</a> · <a href="projects.html">كل المشاريع</a></span>
+</footer>
+</div>
+
+<script>
+/* الصفوف الأساسية: عدّل هنا عشان تضيف مساهمة تظهر لكل الزوار. */
+var SEED = [
+  {
+    "date": "2027-01-01",
+    "title": "Why Arabic breaks in a code editor, and the VS Code extension I built about it",
+    "type": "مقال DEV",
+    "link": "",
+    "views": 0,
+    "status": "جاهز للنشر"
+  }
+];
+
+var TARGETS = [
+  { label: "مقالات (DEV + Tech Community)", types: ["مقال DEV", "بوست Tech Community"], target: 12 },
+  { label: "فيديوهات يوتيوب", types: ["فيديو يوتيوب"], target: 6 },
+  { label: "جلسات ومحاضرات", types: ["جلسة / محاضرة"], target: 4 },
+  { label: "إجابات Q&A والمجتمع", types: ["إجابة Microsoft Q&A"], target: 100 },
+  { label: "مساهمات في مستودعات مايكروسوفت", types: ["مساهمة GitHub"], target: 3 },
+  { label: "شهادات", types: ["شهادة"], target: 2 }
+];
+
+var KEY = "ak-contributions-v1";
+
+function loadLocal() {
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (!raw) return [];
+    var parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (e) { return []; }
+}
+
+function saveLocal(list) {
+  try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {}
+}
+
+function all() {
+  return SEED.concat(loadLocal());
+}
+
+function fmtDate(iso) {
+  if (!iso) return "";
+  var parts = String(iso).split("-");
+  if (parts.length !== 3) return iso;
+  return parts[0] + "/" + parts[1] + "/" + parts[2];
+}
+
+function fmtNum(n) {
+  var v = Number(n) || 0;
+  return v.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+function statusClass(s) {
+  if (s === "منشور") return "s-pub";
+  if (s === "جاهز للنشر") return "s-ready";
+  if (s === "مجدول" || s === "مرسل") return "s-plan";
+  return "s-draft";
+}
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function safeUrl(u) {
+  var s = String(u || "").trim();
+  if (!s) return "";
+  if (/^https?:\/\//i.test(s)) return s;
+  return "";
+}
+
+function render() {
+  var list = all();
+  list.forEach(function (row, i) { row._i = i; });
+  list.sort(function (a, b) {
+    if (a.date === b.date) return b._i - a._i;
+    return a.date < b.date ? 1 : -1;
+  });
+
+  var body = document.getElementById("rows");
+  if (!list.length) {
+    body.innerHTML = '<tr><td colspan="7" class="empty">مفيش مساهمات مسجلة لسه. ابدأ بأول مقال.</td></tr>';
+  } else {
+    body.innerHTML = list.map(function (row) {
+      var url = safeUrl(row.link);
+      var linkCell = url
+        ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">افتح</a>'
+        : '<span class="none">—</span>';
+      var local = row._i >= SEED.length;
+      var del = local
+        ? '<button class="del" type="button" data-del="' + (row._i - SEED.length) + '" title="احذف" aria-label="احذف">×</button>'
+        : "";
+      return "<tr>"
+        + '<td class="date">' + esc(fmtDate(row.date)) + "</td>"
+        + '<td class="title">' + esc(row.title) + "</td>"
+        + '<td><span class="tag">' + esc(row.type) + "</span></td>"
+        + '<td class="num">' + (Number(row.views) ? fmtNum(row.views) : "—") + "</td>"
+        + '<td><span class="tag ' + statusClass(row.status) + '">' + esc(row.status) + "</span></td>"
+        + '<td class="link">' + linkCell + "</td>"
+        + "<td>" + del + "</td>"
+        + "</tr>";
+    }).join("");
+  }
+
+  var published = list.filter(function (r) { return r.status === "منشور"; });
+  var views = list.reduce(function (sum, r) { return sum + (Number(r.views) || 0); }, 0);
+  var months = {};
+  list.forEach(function (r) { if (r.date) months[String(r.date).slice(0, 7)] = 1; });
+
+  document.getElementById("s-total").textContent = fmtNum(list.length);
+  document.getElementById("s-pub").textContent = fmtNum(published.length);
+  document.getElementById("s-views").textContent = fmtNum(views);
+  document.getElementById("s-months").textContent = fmtNum(Object.keys(months).length);
+  document.getElementById("count").textContent = list.length + " صف في السجل · " + (list.length - SEED.length) + " منهم مضاف من المتصفح ده";
+
+  var goals = document.getElementById("goals");
+  goals.innerHTML = TARGETS.map(function (g) {
+    var done = list.filter(function (r) { return g.types.indexOf(r.type) !== -1; }).length;
+    var pct = Math.min(100, Math.round((done / g.target) * 100));
+    return "<li><div class=\"g-h\"><b>" + esc(g.label) + "</b><span>" + done + " / " + g.target + "</span></div>"
+      + '<div class="bar"><i style="width:' + pct + '%"></i></div></li>';
+  }).join("");
+}
+
+document.getElementById("f").addEventListener("submit", function (event) {
+  event.preventDefault();
+  var row = {
+    date: document.getElementById("d").value || new Date().toISOString().slice(0, 10),
+    title: document.getElementById("t").value.trim(),
+    type: document.getElementById("k").value,
+    link: document.getElementById("l").value.trim(),
+    views: Number(document.getElementById("v").value) || 0,
+    status: document.getElementById("s").value
+  };
+  if (!row.title) return;
+  var local = loadLocal();
+  local.push(row);
+  saveLocal(local);
+  document.getElementById("f").reset();
+  document.getElementById("d").value = new Date().toISOString().slice(0, 10);
+  render();
+});
+
+document.getElementById("rows").addEventListener("click", function (event) {
+  var button = event.target.closest("button[data-del]");
+  if (!button) return;
+  var index = Number(button.getAttribute("data-del"));
+  var local = loadLocal();
+  local.splice(index, 1);
+  saveLocal(local);
+  render();
+});
+
+document.getElementById("copy").addEventListener("click", function () {
+  var text = JSON.stringify(all(), null, 2);
+  var done = function () { document.getElementById("copy").textContent = "اتنسخ ✓"; setTimeout(function () { document.getElementById("copy").textContent = "انسخ JSON"; }, 1800); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, function () { window.prompt("انسخ النص ده:", text); });
+  } else {
+    window.prompt("انسخ النص ده:", text);
+  }
+});
+
+document.getElementById("download").addEventListener("click", function () {
+  var blob = new Blob([JSON.stringify(all(), null, 2)], { type: "application/json" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "contributions.json";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+});
+
+document.getElementById("reset").addEventListener("click", function () {
+  if (!window.confirm("هتمسح الصفوف اللي ضفتها من المتصفح ده. الصفوف الأساسية مش بتتمسح. أكمل؟")) return;
+  saveLocal([]);
+  render();
+});
+
+document.getElementById("d").value = new Date().toISOString().slice(0, 10);
+render();
+</script>
+</html>
