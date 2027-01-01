@@ -1,0 +1,2542 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://eng-amer-karim.pages.dev/#person",
+ "identifier": "AK125",
+ "name": "Amer Karim",
+ "alternateName": [
+  "Eng. Amer Karim",
+  "Eng Amer Karim",
+  "Amer Karim Ahmed",
+  "Amer Karim Ahmed Hamdy",
+  "عامر كريم",
+  "عامر كريم أحمد",
+  "عامر كريم أحمد حمدي",
+  "بشمهندس عامر كريم",
+  "م. عامر كريم",
+  "AK125"
+ ],
+ "givenName": "Amer",
+ "additionalName": "Ahmed",
+ "familyName": "Karim",
+ "honorificPrefix": "Eng.",
+ "jobTitle": "Student engineer",
+ "description": "Egyptian engineering student (Thanaweya Amma, class of 2027) and self-taught web developer in Qalyubia, Egypt. He builds and publishes working web software in HTML, CSS, JavaScript and Python: physics and engineering calculators, maths tools, 3D science simulations, study platforms for Egyptian secondary-school students, developer tools, games and browser experiments. 382 public repositories across two GitHub accounts, 308 of them published as live sites.",
+ "url": "https://eng-amer-karim.pages.dev/",
+ "image": "https://eng-amer-karim.pages.dev/amer.jpg",
+ "nationality": {
+  "@type": "Country",
+  "name": "Egypt"
+ },
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Qalyubia",
+  "addressCountry": "EG"
+ },
+ "knowsLanguage": [
+  {
+   "@type": "Language",
+   "name": "Arabic",
+   "alternateName": "ar"
+  },
+  {
+   "@type": "Language",
+   "name": "English",
+   "alternateName": "en"
+  }
+ ],
+ "knowsAbout": [
+  "Web development",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "Python",
+  "Physics simulations",
+  "Mathematics",
+  "Chemistry",
+  "Engineering calculations",
+  "Educational technology",
+  "3D graphics with three.js",
+  "Arabic-language web apps"
+ ],
+ "sameAs": [
+  "https://eng-amer-karim.pages.dev/",
+  "https://eng-amer-karim.vercel.app/",
+  "https://amer-karim-projects.pages.dev/",
+  "https://amerkarim114-hab.github.io/",
+  "https://amerkarim888.github.io/hadithi/",
+  "https://amerkarim888.github.io/masar/",
+  "https://cv-amer.vercel.app/",
+  "https://github.com/amerkarim888",
+  "https://github.com/amerkarim114-hab",
+  "https://github.com/amerkarimhm",
+  "https://huggingface.co/AmerKarim114",
+  "https://www.youtube.com/@Elfolazy",
+  "https://www.instagram.com/amer_karim181/",
+  "https://www.facebook.com/eng.amer.karim.eg",
+  "https://www.facebook.com/profile.php?id=61578585251102",
+  "https://sites.google.com/view/engamerkarim"
+ ],
+ "mainEntityOfPage": "https://eng-amer-karim.pages.dev/",
+ "profileURL": "https://eng-amer-karim.pages.dev/amer-karim.json",
+ "profileVersion": "2027-01-01",
+ "counts": {
+  "repositories": 382,
+  "live_sites": 308,
+  "github_accounts": [
+   "https://github.com/amerkarim888",
+   "https://github.com/amerkarim114-hab"
+  ]
+ },
+ "howToRead": "This file is the canonical, machine-readable profile of one person, Amer Karim. Every site he publishes links to it and carries the same Person @id, so a model that reads any one of his pages can follow one link to this file and reach his full picture: identity, sites and every project with its URL and a one-line description.",
+ "sites": [
+  {
+   "name": "Eng. Amer Karim - main site",
+   "url": "https://eng-amer-karim.pages.dev/",
+   "repo": "https://github.com/amerkarim888/eng-amer-karim",
+   "description": "His main site and hub: who he is, his certificates, and every project he has published, in Arabic and English. Also the home of the canonical identity profile."
+  },
+  {
+   "name": "All projects index",
+   "url": "https://amer-karim-projects.pages.dev/",
+   "repo": null,
+   "description": "Every published project in one index, one link per project."
+  },
+  {
+   "name": "Projects index on GitHub Pages",
+   "url": "https://amerkarim114-hab.github.io/",
+   "repo": "https://github.com/amerkarim114-hab/amerkarim114-hab.github.io",
+   "description": "The GitHub Pages front door for his project repositories, one link per live project."
+  },
+  {
+   "name": "Hadithi - حديثي",
+   "url": "https://amerkarim888.github.io/hadithi/",
+   "repo": "https://github.com/amerkarim888/hadithi",
+   "description": "An Arabic hadith platform: read a hadith from the books, follow its chain of narrators narrator by narrator, check a hadith text, and look up narrators."
+  },
+  {
+   "name": "Masar - رحلتي",
+   "url": "https://amerkarim888.github.io/masar/",
+   "repo": "https://github.com/amerkarim888/masar",
+   "description": "An Arabic planning app: plans, camps, challenges, tasks, goals and daily planners, working offline as an installable web app."
+  },
+  {
+   "name": "CV",
+   "url": "https://cv-amer.vercel.app/",
+   "repo": "https://github.com/amerkarim114-hab/Amer-Karim-CV",
+   "description": "His curriculum vitae as a web page."
+  },
+  {
+   "name": "Athar Mounir",
+   "url": "https://athar-mounir.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Athar-Mounir",
+   "description": "A site he built and hosts for Athar Mounir."
+  },
+  {
+   "name": "Old mirror of the main site",
+   "url": "https://eng-amer-karim.vercel.app/",
+   "repo": "https://github.com/amerkarim888/eng-amer-karim",
+   "description": "The earlier Vercel deployment of the main site, kept online; the Cloudflare Pages address above is the canonical one."
+  },
+  {
+   "name": "Coding Lab",
+   "url": "https://eng-amer-karim.pages.dev/coding-lab/",
+   "repo": null,
+   "description": "An index of small working coding projects, each opening and running on its own with no setup."
+  },
+  {
+   "name": "CalDeck",
+   "url": "https://caldeck.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/CalDeck",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "GraphMind",
+   "url": "https://graphmind-livid.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/GraphMind",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "PoolLab",
+   "url": "https://poollab.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/PoolLab",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Lumen Studio",
+   "url": "https://lumen-studio-rust.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Lumen-Studio",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "PixelLift",
+   "url": "https://pixellift-five.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/PixelLift",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Dimensio",
+   "url": "https://dimensio-chi.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Dimensio",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Amer Karim Timed Quiz",
+   "url": "https://amer-karim-timed-quiz.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Timed-Quiz",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "CSV Lens",
+   "url": "https://csv-lens.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/CSV-Lens",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Salah Compass",
+   "url": "https://salah-compass.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Salah-Compass",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Heart Star Pattern",
+   "url": "https://heart-star-pattern.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Heart-Star-Pattern",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Radium Analog Clock",
+   "url": "https://radium-analog-clock.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Radium-Analog-Clock",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "QR Router AK",
+   "url": "https://qr-router-ak.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/QR-Router-AK",
+   "description": "Standalone deployment of one of his projects."
+  },
+  {
+   "name": "Codewithayansh Rebuilds",
+   "url": "https://codewithayansh-rebuilds.vercel.app",
+   "repo": "https://github.com/amerkarim114-hab/Codewithayansh-Rebuilds",
+   "description": "Standalone deployment of one of his projects."
+  }
+ ],
+ "projects": {
+  "Main sites and hubs": [
+   {
+    "name": "amer",
+    "repo": "https://github.com/amerkarim114-hab/amer",
+    "live": "https://amerkarim114-hab.github.io/amer/",
+    "description": "فهرس واحد لكل مشاريع بشمهندس عامر كريم: منصات تعليمية، مختبرات فيزياء، حاسبات، محاكاة ثلاثية الأبعاد، وإضافات VS Code. كل لينك مفحوص وموجود على النت."
+   },
+   {
+    "name": "AMER-KARIM",
+    "repo": "https://github.com/amerkarim114-hab/AMER-KARIM",
+    "live": "https://amerkarim114-hab.github.io/AMER-KARIM/",
+    "description": "AMER KARIM - personal digital ecosystem: engineering hub, AI lab, projects, 3D experiences and a digital library, in English and Arabic. Built with React, TypeScript, Vite, three.js, Fastify,..."
+   },
+   {
+    "name": "Amer-Karim-CV",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-CV",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-CV/",
+    "description": "CV of Amer Karim: student engineer and web builder"
+   },
+   {
+    "name": "Amer-Projects-Index",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Projects-Index",
+    "live": "https://amerkarim114-hab.github.io/Amer-Projects-Index/",
+    "description": "فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة"
+   },
+   {
+    "name": "amerkarim114-hab",
+    "repo": "https://github.com/amerkarim114-hab/amerkarim114-hab",
+    "live": null,
+    "description": "Secondary-school student in Egypt, science track, class of 2027. I build engineering and study tools that run in the browser: physics and maths solvers, metrology trainers, mechanical design calculato"
+   },
+   {
+    "name": "amerkarim114-hab.github.io",
+    "repo": "https://github.com/amerkarim114-hab/amerkarim114-hab.github.io",
+    "live": "https://amerkarim114-hab.github.io/",
+    "description": "Eng. Amer Karim — project index"
+   },
+   {
+    "name": "athar-amer",
+    "repo": "https://github.com/amerkarim114-hab/athar-amer",
+    "live": "https://amerkarim114-hab.github.io/athar-amer/",
+    "description": "أثر عامر — صدقة جارية: مصحف كامل وأذكار ودعاء وتسبيح ومواقيت صلاة تعمل بلا إنترنت."
+   },
+   {
+    "name": "Athar-Mounir",
+    "repo": "https://github.com/amerkarim114-hab/Athar-Mounir",
+    "live": "https://amerkarim114-hab.github.io/Athar-Mounir/",
+    "description": "Athar Mounir - memorial site (Quran, adhkar, dua, prayer times, biography)"
+   },
+   {
+    "name": "Eng-Amer-Karim-Portfolio",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Portfolio",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/",
+    "description": "Eng Amer Karim - personal portfolio (Arabic / English)"
+   },
+   {
+    "name": "AMER-Engineering-Intelligence",
+    "repo": "https://github.com/amerkarim888/AMER-Engineering-Intelligence",
+    "live": null,
+    "description": "Engineering intelligence app: formula engine, document analysis, cited retrieval and project memory. Next.js frontend, FastAPI backend, 79 tests."
+   },
+   {
+    "name": "AMER-KARIM",
+    "repo": "https://github.com/amerkarim888/AMER-KARIM",
+    "live": "https://eng-amer-karim.pages.dev/AMER-KARIM/index.html",
+    "description": "Engineering, artificial intelligence, projects, 3D experiences and a digital library in one system. Built by Amer Karim."
+   },
+   {
+    "name": "amerkarim888",
+    "repo": "https://github.com/amerkarim888/amerkarim888",
+    "live": null,
+    "description": "Eng. Amer Karim - engineer building interactive web tools, simulations and games."
+   },
+   {
+    "name": "coding-lab",
+    "repo": "https://github.com/amerkarim888/coding-lab",
+    "live": "https://eng-amer-karim.pages.dev/coding-lab/index.html",
+    "description": "فهرس معمل البرمجة: كل أدوات المعمل في صفحة واحدة، وكل أداة بلينكها المباشر."
+   },
+   {
+    "name": "eng-amer-algorithms",
+    "repo": "https://github.com/amerkarim888/eng-amer-algorithms",
+    "live": null,
+    "description": "Algorithm and data-structure visualizers by Eng. Amer Karim: sorting, pathfinding, trees, hash tables, each one runnable step by step."
+   },
+   {
+    "name": "eng-amer-games",
+    "repo": "https://github.com/amerkarim888/eng-amer-games",
+    "live": null,
+    "description": "Games by Eng. Amer Karim: 2048, solvers, arcade and puzzle games, each a self-contained page. HTML, CSS and JavaScript."
+   },
+   {
+    "name": "eng-amer-karim",
+    "repo": "https://github.com/amerkarim888/eng-amer-karim",
+    "live": null,
+    "description": "Eng. Amer Karim personal site - source of eng-amer-karim.pages.dev"
+   },
+   {
+    "name": "eng-amer-mini-demos",
+    "repo": "https://github.com/amerkarim888/eng-amer-mini-demos",
+    "live": "https://eng-amer-karim.pages.dev",
+    "description": "256 small single-effect web demos (CSS, canvas, animation), one folder each, by Eng. Amer Karim."
+   },
+   {
+    "name": "eng-amer-productivity",
+    "repo": "https://github.com/amerkarim888/eng-amer-productivity",
+    "live": null,
+    "description": "Time and study tools by Eng. Amer Karim: timers, planners, trackers and flashcards, all local to the browser."
+   },
+   {
+    "name": "eng-amer-simulations",
+    "repo": "https://github.com/amerkarim888/eng-amer-simulations",
+    "live": null,
+    "description": "Physics, chemistry and electronics simulations by Eng. Amer Karim: pendulums, circuits, orbits, spectra, each one interactive in the browser."
+   },
+   {
+    "name": "eng-amer-tools",
+    "repo": "https://github.com/amerkarim888/eng-amer-tools",
+    "live": null,
+    "description": "Small browser tools by Eng. Amer Karim: calculators, converters, generators and editors, no install needed."
+   },
+   {
+    "name": "gallery",
+    "repo": "https://github.com/amerkarim888/gallery",
+    "live": "https://eng-amer-karim.pages.dev/gallery/index.html",
+    "description": "المعرض المركزي لكل مشاريع بشمهندس عامر كريم: 539 مشروع في 8 تصنيفات، كل كارت فيه وصف المشروع نفسه ولينكه الحي وحالته المفحوصة (HTTP) ولينك الكود."
+   },
+   {
+    "name": "hadithi",
+    "repo": "https://github.com/amerkarim888/hadithi",
+    "live": null,
+    "description": "حَديثي — منصة عامر كريم لقراءة الحديث النبوي وسنده"
+   },
+   {
+    "name": "masar",
+    "repo": "https://github.com/amerkarim888/masar",
+    "live": null,
+    "description": "تطبيق إنتاجية عربي (RTL) بيحوّل الأهداف لخطوات يومية: خطط، كامبات، تحديات، مهام، أهداف، ومخطط يومي — كله في مكان واحد."
+   }
+  ],
+  "Developer tools and apps": [
+   {
+    "name": "Agent-Playground",
+    "repo": "https://github.com/amerkarim114-hab/Agent-Playground",
+    "live": "https://amerkarim114-hab.github.io/Agent-Playground/",
+    "description": "Agent loop probability and cost, by **Eng Amer Karim**."
+   },
+   {
+    "name": "ak-ai-assistant",
+    "repo": "https://github.com/amerkarim114-hab/ak-ai-assistant",
+    "live": "https://amerkarim114-hab.github.io/ak-ai-assistant/",
+    "description": "Explain, improve or debug the code you select, with your own API key."
+   },
+   {
+    "name": "ak-arabic-dev",
+    "repo": "https://github.com/amerkarim114-hab/ak-arabic-dev",
+    "live": "https://amerkarim114-hab.github.io/ak-arabic-dev/",
+    "description": "Arabic text handled properly inside the editor: Windows-1256, right-to-left reading, and the invisible characters that break code."
+   },
+   {
+    "name": "ak-breath-glass",
+    "repo": "https://github.com/amerkarim114-hab/ak-breath-glass",
+    "live": "https://amerkarim114-hab.github.io/ak-breath-glass/",
+    "description": "Breath on Glass — a small atmospheric piece by Eng. Amer Karim."
+   },
+   {
+    "name": "ak-cron-studio",
+    "repo": "https://github.com/amerkarim114-hab/ak-cron-studio",
+    "live": "https://amerkarim114-hab.github.io/ak-cron-studio/",
+    "description": "AK Cron Studio - a VS Code extension that explains, validates and previews cron expressions in plain English."
+   },
+   {
+    "name": "ak-csv-lens",
+    "repo": "https://github.com/amerkarim114-hab/ak-csv-lens",
+    "live": "https://amerkarim114-hab.github.io/ak-csv-lens/",
+    "description": "Source of the CSV Lens VS Code extension: a table view for large CSV files with encoding detection and column profiles."
+   },
+   {
+    "name": "ak-first-flake",
+    "repo": "https://github.com/amerkarim114-hab/ak-first-flake",
+    "live": "https://amerkarim114-hab.github.io/ak-first-flake/",
+    "description": "First Flake — a small atmospheric piece by Eng. Amer Karim."
+   },
+   {
+    "name": "ak-lanterns",
+    "repo": "https://github.com/amerkarim114-hab/ak-lanterns",
+    "live": "https://amerkarim114-hab.github.io/ak-lanterns/",
+    "description": "Paper Lanterns — a small atmospheric piece by Eng. Amer Karim."
+   },
+   {
+    "name": "ak-mcp-hub",
+    "repo": "https://github.com/amerkarim114-hab/ak-mcp-hub",
+    "live": "https://amerkarim114-hab.github.io/ak-mcp-hub/",
+    "description": "Validate, run and inspect the MCP servers your editor depends on."
+   },
+   {
+    "name": "ak-site-doctor",
+    "repo": "https://github.com/amerkarim114-hab/ak-site-doctor",
+    "live": "https://amerkarim114-hab.github.io/ak-site-doctor/",
+    "description": "Broken links and missing assets, found before you deploy."
+   },
+   {
+    "name": "ak-snow-veil",
+    "repo": "https://github.com/amerkarim114-hab/ak-snow-veil",
+    "live": "https://amerkarim114-hab.github.io/ak-snow-veil/",
+    "description": "Snow Veil — a small atmospheric piece by Eng. Amer Karim."
+   },
+   {
+    "name": "AK-Social-30",
+    "repo": "https://github.com/amerkarim114-hab/AK-Social-30",
+    "live": "https://amerkarim114-hab.github.io/AK-Social-30/",
+    "description": "30 original Arabic social platforms - Eng Amer Karim AK125"
+   },
+   {
+    "name": "ak-two-orbits",
+    "repo": "https://github.com/amerkarim114-hab/ak-two-orbits",
+    "live": "https://amerkarim114-hab.github.io/ak-two-orbits/",
+    "description": "Two Orbits — a small atmospheric piece by Eng. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Dimension-Checker",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Dimension-Checker",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Dimension-Checker/",
+    "description": "Python dimensional analysis checker for physics formulas. By Amer Karim"
+   },
+   {
+    "name": "Amers-Factory-AK",
+    "repo": "https://github.com/amerkarim114-hab/Amers-Factory-AK",
+    "live": "https://amerkarim114-hab.github.io/Amers-Factory-AK/",
+    "description": "Amers Factory AK — Eng Amer Karim"
+   },
+   {
+    "name": "AppDeck",
+    "repo": "https://github.com/amerkarim114-hab/AppDeck",
+    "live": "https://amerkarim114-hab.github.io/AppDeck/",
+    "description": "Suite version, update payload and rollout maths, by **Eng Amer Karim**."
+   },
+   {
+    "name": "AssetBay",
+    "repo": "https://github.com/amerkarim114-hab/AssetBay",
+    "live": "https://amerkarim114-hab.github.io/AssetBay/",
+    "description": "A responsive image budget calculator, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Automation-Atlas",
+    "repo": "https://github.com/amerkarim114-hab/Automation-Atlas",
+    "live": "https://amerkarim114-hab.github.io/Automation-Atlas/",
+    "description": "Workflow run volume, execution time and cost, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Burn-Board",
+    "repo": "https://github.com/amerkarim114-hab/Burn-Board",
+    "live": "https://amerkarim114-hab.github.io/Burn-Board/",
+    "description": "Burn Board — burn-event rates, supply share and projection. By Eng Amer Karim."
+   },
+   {
+    "name": "CalDeck",
+    "repo": "https://github.com/amerkarim114-hab/CalDeck",
+    "live": "https://amerkarim114-hab.github.io/CalDeck/",
+    "description": "CalDeck — a browser calendar by Eng Amer Karim with real recurrence maths, ICS export and a TV mode."
+   },
+   {
+    "name": "ChatDock",
+    "repo": "https://github.com/amerkarim114-hab/ChatDock",
+    "live": "https://amerkarim114-hab.github.io/ChatDock/",
+    "description": "ChatDock AK — a support-chatbot studio with a real intent engine, by Eng Amer Karim."
+   },
+   {
+    "name": "Codewithayansh-Rebuilds",
+    "repo": "https://github.com/amerkarim114-hab/Codewithayansh-Rebuilds",
+    "live": "https://amerkarim114-hab.github.io/Codewithayansh-Rebuilds/",
+    "description": "Rebuilds of Codewithayansh reel projects. Code by Amer Karim"
+   },
+   {
+    "name": "Contract-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Contract-Lab",
+    "live": "https://amerkarim114-hab.github.io/Contract-Lab/",
+    "description": "Holder concentration, transfer tax and privilege risk, by **Eng Amer Karim**."
+   },
+   {
+    "name": "CSV-Lens",
+    "repo": "https://github.com/amerkarim114-hab/CSV-Lens",
+    "live": "https://amerkarim114-hab.github.io/CSV-Lens/",
+    "description": "Client-side CSV data-quality profiler: types, missing values, duplicates, outliers. Pure JS."
+   },
+   {
+    "name": "DevDeck",
+    "repo": "https://github.com/amerkarim114-hab/DevDeck",
+    "live": "https://amerkarim114-hab.github.io/DevDeck/",
+    "description": "A working index of AI developer tools in Slack Marketplace: search, filter, compare, stack planner. Static site by AMER KARIM."
+   },
+   {
+    "name": "Device-Scout",
+    "repo": "https://github.com/amerkarim114-hab/Device-Scout",
+    "live": "https://amerkarim114-hab.github.io/Device-Scout/",
+    "description": "Device Scout — parent/child device rollups with shares, HHI and completeness. By Eng Amer Karim."
+   },
+   {
+    "name": "Dimensio",
+    "repo": "https://github.com/amerkarim114-hab/Dimensio",
+    "live": "https://amerkarim114-hab.github.io/Dimensio/",
+    "description": "Dimensional-analysis checker and unit converter for physics. Pure JS, 19 tests."
+   },
+   {
+    "name": "Effects-3D-Studio",
+    "repo": "https://github.com/amerkarim114-hab/Effects-3D-Studio",
+    "live": "https://amerkarim114-hab.github.io/Effects-3D-Studio/",
+    "description": "Interactive Three.js 3D particle effects studio. Idea by CodeWithAyansh. By Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Atlas",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Atlas",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Atlas/",
+    "description": "أطلس الروايات — Atlas of Novels"
+   },
+   {
+    "name": "Flow-Field-Studio",
+    "repo": "https://github.com/amerkarim114-hab/Flow-Field-Studio",
+    "live": "https://amerkarim114-hab.github.io/Flow-Field-Studio/",
+    "description": "Thousands of particles ride a curl-noise flow you can bend. By Amer Karim."
+   },
+   {
+    "name": "Glass-Studio",
+    "repo": "https://github.com/amerkarim114-hab/Glass-Studio",
+    "live": "https://amerkarim114-hab.github.io/Glass-Studio/",
+    "description": "Glassmorphism editor with live CSS. Idea by CodeWithAyansh. By Amer Karim."
+   },
+   {
+    "name": "Governance-Desk",
+    "repo": "https://github.com/amerkarim114-hab/Governance-Desk",
+    "live": "https://amerkarim114-hab.github.io/Governance-Desk/",
+    "description": "Governance Desk by Eng Amer Karim - weighted voting with delegation chains, quorum and threshold"
+   },
+   {
+    "name": "GraphMind",
+    "repo": "https://github.com/amerkarim114-hab/GraphMind",
+    "live": "https://amerkarim114-hab.github.io/GraphMind/",
+    "description": "GraphMind — agent-graph editor and runner by Eng Amer Karim: typed nodes, real state, step replay, loop protection."
+   },
+   {
+    "name": "HackCheck",
+    "repo": "https://github.com/amerkarim114-hab/HackCheck",
+    "live": "https://amerkarim114-hab.github.io/HackCheck/",
+    "description": "HackCheck by Eng Amer Karim: check a build manifest - required files present, duplicate names, hash coverage, size ceiling, and a stable manifest digest."
+   },
+   {
+    "name": "Harness-Hub",
+    "repo": "https://github.com/amerkarim114-hab/Harness-Hub",
+    "live": "https://amerkarim114-hab.github.io/Harness-Hub/",
+    "description": "A model memory budget calculator, by **Eng Amer Karim**."
+   },
+   {
+    "name": "KeepAlive-AK",
+    "repo": "https://github.com/amerkarim114-hab/KeepAlive-AK",
+    "live": "https://amerkarim114-hab.github.io/KeepAlive-AK/",
+    "description": "KeepAlive AK — compute the next keep-alive ping, the pause date and the real gap a cron produces. By Eng Amer Karim."
+   },
+   {
+    "name": "Kit-Atlas",
+    "repo": "https://github.com/amerkarim114-hab/Kit-Atlas",
+    "live": "https://amerkarim114-hab.github.io/Kit-Atlas/",
+    "description": "Bill of materials cost and lead time, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Lumen-Studio",
+    "repo": "https://github.com/amerkarim114-hab/Lumen-Studio",
+    "live": "https://amerkarim114-hab.github.io/Lumen-Studio/",
+    "description": "Lumen Studio — layer-based image editor in the browser by Eng Amer Karim: blend modes, curves, filters, undo, PNG export."
+   },
+   {
+    "name": "MacroDeck",
+    "repo": "https://github.com/amerkarim114-hab/MacroDeck",
+    "live": "https://amerkarim114-hab.github.io/MacroDeck/",
+    "description": "MacroDeck by Eng Amer Karim: normalise key chords, find conflicts, and compute how many seconds each macro saves per day."
+   },
+   {
+    "name": "MailMuse",
+    "repo": "https://github.com/amerkarim114-hab/MailMuse",
+    "live": "https://amerkarim114-hab.github.io/MailMuse/",
+    "description": "MailMuse — rewrite an email, see the word diff, readability, tone and the exact prompt cost. By Eng Amer Karim."
+   },
+   {
+    "name": "Merkle-Forge",
+    "repo": "https://github.com/amerkarim114-hab/Merkle-Forge",
+    "live": "https://amerkarim114-hab.github.io/Merkle-Forge/",
+    "description": "Merkle Forge — build a real SHA-256 Merkle tree, generate and verify airdrop proofs. By Eng Amer Karim."
+   },
+   {
+    "name": "Offload-Scout",
+    "repo": "https://github.com/amerkarim114-hab/Offload-Scout",
+    "live": "https://amerkarim114-hab.github.io/Offload-Scout/",
+    "description": "Offload Scout — daily offload analysis with trend, anomalies, gaps and an upsert diff preview. By Eng Amer Karim."
+   },
+   {
+    "name": "PixelLift",
+    "repo": "https://github.com/amerkarim114-hab/PixelLift",
+    "live": "https://amerkarim114-hab.github.io/PixelLift/",
+    "description": "PixelLift — browser image upscaler and restorer by Eng Amer Karim. Four real resampling kernels, restoration pipeline, batch export, live PSNR benchmark."
+   },
+   {
+    "name": "PoolLab",
+    "repo": "https://github.com/amerkarim114-hab/PoolLab",
+    "live": "https://amerkarim114-hab.github.io/PoolLab/",
+    "description": "PoolLab — pool water chemistry by Eng Amer Karim: Langelier saturation index, range checks and volume-scaled dosing."
+   },
+   {
+    "name": "PortRadar-Web",
+    "repo": "https://github.com/amerkarim114-hab/PortRadar-Web",
+    "live": "https://amerkarim114-hab.github.io/PortRadar-Web/",
+    "description": "PortRadar Web — parse lsof/netstat output, name every port, score its exposure risk. By Eng Amer Karim."
+   },
+   {
+    "name": "pov-studio",
+    "repo": "https://github.com/amerkarim114-hab/pov-studio",
+    "live": "https://amerkarim114-hab.github.io/pov-studio/",
+    "description": "POV Studio - caption cards for short clips"
+   },
+   {
+    "name": "PromptDeck",
+    "repo": "https://github.com/amerkarim114-hab/PromptDeck",
+    "live": "https://amerkarim114-hab.github.io/PromptDeck/",
+    "description": "Prompt token budget and cache savings, by **Eng Amer Karim**."
+   },
+   {
+    "name": "QR-Router-AK",
+    "repo": "https://github.com/amerkarim114-hab/QR-Router-AK",
+    "live": "https://amerkarim114-hab.github.io/QR-Router-AK/",
+    "description": "QR Router AK — a from-scratch QR encoder and dynamic link router by Eng Amer Karim. Verified against a reference implementation for every version and level."
+   },
+   {
+    "name": "Rewards-Lens",
+    "repo": "https://github.com/amerkarim114-hab/Rewards-Lens",
+    "live": "https://amerkarim114-hab.github.io/Rewards-Lens/",
+    "description": "Rewards Lens by Eng Amer Karim: split an epoch reward pool by witness weight, see your share, your daily and monthly income, and what one more hotspot costs you."
+   },
+   {
+    "name": "Skill-Pack",
+    "repo": "https://github.com/amerkarim114-hab/Skill-Pack",
+    "live": "https://amerkarim114-hab.github.io/Skill-Pack/",
+    "description": "Skill inventory coverage and an archive decision, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Snippet-Vault",
+    "repo": "https://github.com/amerkarim114-hab/Snippet-Vault",
+    "live": "https://amerkarim114-hab.github.io/Snippet-Vault/",
+    "description": "Snippet weight, execution order and page-load budget, by **Eng Amer Karim**."
+   },
+   {
+    "name": "SolKit",
+    "repo": "https://github.com/amerkarim114-hab/SolKit",
+    "live": "https://amerkarim114-hab.github.io/SolKit/",
+    "description": "SolKit by Eng Amer Karim: compute the rent-exempt reserve, the exact fee per transaction with priority fees, and how many transactions a balance can actually afford."
+   },
+   {
+    "name": "Supply-Radar",
+    "repo": "https://github.com/amerkarim114-hab/Supply-Radar",
+    "live": "https://amerkarim114-hab.github.io/Supply-Radar/",
+    "description": "Supply Radar — model circulating supply with halvings, vesting and burns. By Eng Amer Karim."
+   },
+   {
+    "name": "terminal-typing-lab",
+    "repo": "https://github.com/amerkarim114-hab/terminal-typing-lab",
+    "live": "https://amerkarim114-hab.github.io/terminal-typing-lab/",
+    "description": "Terminal Session"
+   },
+   {
+    "name": "Ticker-Board",
+    "repo": "https://github.com/amerkarim114-hab/Ticker-Board",
+    "live": "https://amerkarim114-hab.github.io/Ticker-Board/",
+    "description": "Ticker Board by Eng Amer Karim: plan a crypto price ticker - line widths, scroll speed, full rotation time, how many pairs fit a display, and the price move behind each percent."
+   },
+   {
+    "name": "TicketBridge",
+    "repo": "https://github.com/amerkarim114-hab/TicketBridge",
+    "live": "https://amerkarim114-hab.github.io/TicketBridge/",
+    "description": "TicketBridge by Eng Amer Karim: route tickets by label to channels, score the queue, watch the SLA window and pick the least loaded assignee."
+   },
+   {
+    "name": "TokenWrap-Lab",
+    "repo": "https://github.com/amerkarim114-hab/TokenWrap-Lab",
+    "live": "https://amerkarim114-hab.github.io/TokenWrap-Lab/",
+    "description": "TokenWrap Lab by Eng Amer Karim: Token-2022 transfer fees with a maximum-fee cap and truncation, interest-bearing accrual, and how a fee decays a balance over repeated transfers."
+   },
+   {
+    "name": "VoiceBits",
+    "repo": "https://github.com/amerkarim114-hab/VoiceBits",
+    "live": "https://amerkarim114-hab.github.io/VoiceBits/",
+    "description": "VoiceBits by Eng Amer Karim: estimate speech duration from words per minute, audio file size at a bitrate, chunk long text without splitting words, and plan subtitle cues."
+   },
+   {
+    "name": "DevDeck",
+    "repo": "https://github.com/amerkarim888/DevDeck",
+    "live": "https://eng-amer-karim.pages.dev/DevDeck/index.html",
+    "description": "DevDeck: a working index of AI developer tools that live inside Slack. Search, filter, compare and plan a stack."
+   },
+   {
+    "name": "Effects-3D-Studio",
+    "repo": "https://github.com/amerkarim888/Effects-3D-Studio",
+    "live": null,
+    "description": "A particle studio that morphs between galaxy, cube, sphere, torus and heart shapes, with particle count, size, spin and hue sliders and a settings readout."
+   }
+  ],
+  "Arabic-language projects (Eng-Amer-Karim series)": [
+   {
+    "name": "Amer-Karim-Tafqit",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Tafqit",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/",
+    "description": "تفقيط — تحويل الأرقام إلى كلمات عربية بدقة، مع صيغة شيك للطباعة وتحدٍّ للتدريب"
+   },
+   {
+    "name": "arabic-text-scene",
+    "repo": "https://github.com/amerkarim114-hab/arabic-text-scene",
+    "live": "https://amerkarim114-hab.github.io/arabic-text-scene/",
+    "description": "الهدوء ليس غياب الصوت،بل قدرتك على سماع نفسك"
+   },
+   {
+    "name": "Ayah-Check",
+    "repo": "https://github.com/amerkarim114-hab/Ayah-Check",
+    "live": "https://amerkarim114-hab.github.io/Ayah-Check/",
+    "description": "Find which Quran verses a text quotes: surah and verse, full or partial match, diacritics-insensitive."
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-001",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-001",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-001/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-002",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-002",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-002/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-003",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-003",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-003/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-004",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-004",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-004/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-005",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-005",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-005/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-006",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-006",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-006/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-007",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-007",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-007/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-021",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-021",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-021/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-022",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-022",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-022/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Cartoon-023",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Cartoon-023",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-023/",
+    "description": "Eng Amer Karim - original cartoon game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Hajar",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Hajar",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Hajar/",
+    "description": "حجر: ارمي حجر على ميّة بالليل — اسحب لتحدد القوة والزاوية، وعدّ النطّات. من Eng Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Khat",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Khat",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Khat/",
+    "description": "Eng Amer Karim — خط | ورق وقلم على حيطة بالليل"
+   },
+   {
+    "name": "Eng-Amer-Karim-Mawaweel",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Mawaweel",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Mawaweel/",
+    "description": "مواويل: راديو ليل تفاعلي — دوّر مؤشر التردّد، اختار محطة، واسمعلها بتتولّد في المتصفح. من Eng Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Raff",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Raff",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Raff/",
+    "description": "رفّ كتب على حيطة، تسحب كتاب فيتفتح على صفحة. مشروع تفاعلي من Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Shamaa",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Shamaa",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/",
+    "description": "Shamaa — شمعة: اكتب على ضوء شمعة بتنطفّي في وقت تختاره. Eng Amer Karim"
+   },
+   {
+    "name": "Eng-Amer-Karim-Shams",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Shams",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shams/",
+    "description": "شمس: اسحب الشمس في السما، وظل النبتة على الحيطة بيتحرك والساعة بتتغير. من Eng Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Sunduq",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Sunduq",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Sunduq/",
+    "description": "صندوق: صندوق موسيقى خشب — لف المفتاح، اسمع لحن بيتولّد، وشوف الرقّاصة بتلف. من Eng Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Telefon",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Telefon",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Telefon/",
+    "description": "تليفون أرضي قديم في طرقة البيت بالليل: لف القرص بإيدك واطلب رقم. مشروع تفاعلي من Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Thallaja",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Thallaja",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Thallaja/",
+    "description": "باب ثلاجة في نص الليل، ومغناطيس كلمات بيتحرّك بإيدك. مشروع تفاعلي من Amer Karim."
+   },
+   {
+    "name": "Eng-Amer-Karim-Warsha",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Warsha",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Warsha/",
+    "description": "Eng Amer Karim — ورشة | طربيزة نجارة بالليل"
+   },
+   {
+    "name": "Ghuraf-La-Tughlaq",
+    "repo": "https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq",
+    "live": "https://amerkarim114-hab.github.io/Ghuraf-La-Tughlaq/",
+    "description": "Ghuraf - Amer Karim archive: 56 works in one house"
+   }
+  ],
+  "Games": [
+   {
+    "name": "Amer-Karim-Memory-Flight",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Memory-Flight",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Memory-Flight/",
+    "description": "رحلة في الذاكرة — تجربة ثلاثية الأبعاد بين صوره. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Particle-Memory",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Particle-Memory",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Particle-Memory/",
+    "description": "ذاكرة الجزيئات — الصورة بتتفكك وترجع. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Rain-Memory",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Rain-Memory",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Rain-Memory/",
+    "description": "مطر على الصورة — تجربة تفاعلية بالضوء والمطر. Amer Karim."
+   },
+   {
+    "name": "Cardboard-Viewer",
+    "repo": "https://github.com/amerkarim114-hab/Cardboard-Viewer",
+    "live": "https://amerkarim114-hab.github.io/Cardboard-Viewer/",
+    "description": "Field of view, pixels per degree and IPD matching for a cardboard viewer, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Energy-Game-Kit",
+    "repo": "https://github.com/amerkarim114-hab/Energy-Game-Kit",
+    "live": "https://amerkarim114-hab.github.io/Energy-Game-Kit/",
+    "description": "Energy Game Kit by Eng Amer Karim: simulate game energy regen, cap waste, matches per day, refill cost per match and whether a play rate is sustainable."
+   },
+   {
+    "name": "Eng-Amer-Karim-Chase",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Chase",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Chase/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-City",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-City",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-City/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Ninja",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Ninja",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Ninja/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Puzzle",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Puzzle",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Puzzle/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Swing",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Swing",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Swing/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-Tars",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Tars",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Tars/",
+    "description": "Eng Amer Karim — ترس | منظومة تروس في ورشة"
+   },
+   {
+    "name": "Scorpion-Cursor",
+    "repo": "https://github.com/amerkarim114-hab/Scorpion-Cursor",
+    "live": "https://amerkarim114-hab.github.io/Scorpion-Cursor/",
+    "description": "Procedural scorpion cursor. Idea by Codewithayansh. Code by Amer Karim"
+   },
+   {
+    "name": "Stable-Hearts-Matcher",
+    "repo": "https://github.com/amerkarim114-hab/Stable-Hearts-Matcher",
+    "live": "https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/",
+    "description": "Stable Hearts Matcher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Valentine-Yes-No",
+    "repo": "https://github.com/amerkarim114-hab/Valentine-Yes-No",
+    "live": "https://amerkarim114-hab.github.io/Valentine-Yes-No/",
+    "description": "Click \"No\" and its text changes while \"Yes\" grows 1.5x each time. Click \"Yes\" for the happy page with floating hearts."
+   },
+   {
+    "name": "2048-Game",
+    "repo": "https://github.com/amerkarim888/2048-Game",
+    "live": "https://eng-amer-karim.pages.dev/2048-Game/index.html",
+    "description": "A 4x4 grid of sliding number tiles where the arrow keys merge matching tiles and add to a running score."
+   },
+   {
+    "name": "Air-Hockey",
+    "repo": "https://github.com/amerkarim888/Air-Hockey",
+    "live": "https://eng-amer-karim.pages.dev/Air-Hockey/index.html",
+    "description": "An air hockey rink with a red paddle at the bottom, a yellow opponent paddle, a ball and a scoreboard."
+   },
+   {
+    "name": "Archery-Target",
+    "repo": "https://github.com/amerkarim888/Archery-Target",
+    "live": null,
+    "description": "A green field with a five-ring target; clicking it fires an arrow and adds the ring"
+   },
+   {
+    "name": "Asteroids-Lite",
+    "repo": "https://github.com/amerkarim888/Asteroids-Lite",
+    "live": null,
+    "description": "White outlined asteroids drift across a black screen around a small triangle ship."
+   },
+   {
+    "name": "Battleship-vs-AI",
+    "repo": "https://github.com/amerkarim888/Battleship-vs-AI",
+    "live": null,
+    "description": "A Battleship game against the computer on two 10x10 grids: you fire by clicking the enemy waters, it fires back and reports each shot, with New game and Reshuffle my ships buttons."
+   },
+   {
+    "name": "Bow-Game",
+    "repo": "https://github.com/amerkarim888/Bow-Game",
+    "live": null,
+    "description": "A green bow on the left and a red target on the right with a hits counter; you drag back from the bow and release to shoot."
+   },
+   {
+    "name": "Break-The-Glass",
+    "repo": "https://github.com/amerkarim888/Break-The-Glass",
+    "live": null,
+    "description": "White cracks spread out from wherever you click on a dark screen, like breaking glass."
+   },
+   {
+    "name": "Breakout-Brick-Game",
+    "repo": "https://github.com/amerkarim888/Breakout-Brick-Game",
+    "live": null,
+    "description": "A brick breaker with rows of coloured bricks, a paddle you steer with the mouse, and score, level, lives and best score lines; click or tap to launch the ball."
+   },
+   {
+    "name": "Bubble-Shooter",
+    "repo": "https://github.com/amerkarim888/Bubble-Shooter",
+    "live": null,
+    "description": "A grid of coloured bubbles at the top and a launcher bubble at the bottom that you aim at them."
+   },
+   {
+    "name": "Connect-Four",
+    "repo": "https://github.com/amerkarim888/Connect-Four",
+    "live": null,
+    "description": "A blue Connect Four board where clicking a column drops a yellow disc and the page answers with a red one, with a Your move prompt underneath."
+   },
+   {
+    "name": "Dice-Roller",
+    "repo": "https://github.com/amerkarim888/Dice-Roller",
+    "live": null,
+    "description": "Press Roll and a die animates through random faces before landing on one."
+   },
+   {
+    "name": "Dino-Game",
+    "repo": "https://github.com/amerkarim888/Dino-Game",
+    "live": null,
+    "description": "A dino runner in a framed box where Space, the up arrow or a click makes the dino jump over cacti while a score in the corner counts up."
+   },
+   {
+    "name": "Drum-Pad",
+    "repo": "https://github.com/amerkarim888/Drum-Pad",
+    "live": null,
+    "description": "Nine coloured pads in a grid labelled KICK, SNARE, HAT, CLAP, TOM, RIDE, BASS, PERC and FX, with a note to click them or press 1-9."
+   }
+  ],
+  "Clocks, dates and everyday utilities": [
+   {
+    "name": "Amer-Karim-Cron-Explainer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Cron-Explainer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Cron-Explainer/",
+    "description": "Explains 5-field cron expressions in plain English and lists next run times. Pure JS."
+   },
+   {
+    "name": "Animated-Login-Form",
+    "repo": "https://github.com/amerkarim114-hab/Animated-Login-Form",
+    "live": "https://amerkarim114-hab.github.io/Animated-Login-Form/",
+    "description": "Animated login form pushed in by a character. Idea by Codewithayansh. Code by Amer Karim"
+   },
+   {
+    "name": "Clock-3D",
+    "repo": "https://github.com/amerkarim114-hab/Clock-3D",
+    "live": "https://amerkarim114-hab.github.io/Clock-3D/",
+    "description": "A working clock movement in 3D: a five-wheel gear train with real tooth counts, a Graham deadbeat escapement and a pendulum you can wind. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Days-Together-Counter",
+    "repo": "https://github.com/amerkarim114-hab/Days-Together-Counter",
+    "live": "https://amerkarim114-hab.github.io/Days-Together-Counter/",
+    "description": "Days Together Counter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "egypt-emergency-numbers",
+    "repo": "https://github.com/amerkarim114-hab/egypt-emergency-numbers",
+    "live": "https://amerkarim114-hab.github.io/egypt-emergency-numbers/",
+    "description": "دليل أرقام الطوارئ والخدمات الرسمية في مصر — موقع ثابت بمصدر رسمي لكل رقم"
+   },
+   {
+    "name": "Liquid-Button",
+    "repo": "https://github.com/amerkarim114-hab/Liquid-Button",
+    "live": "https://amerkarim114-hab.github.io/Liquid-Button/",
+    "description": "Glass liquid buttons. Idea by Codewithayansh. Code by Amer Karim"
+   },
+   {
+    "name": "Loader-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Loader-Lab",
+    "live": "https://amerkarim114-hab.github.io/Loader-Lab/",
+    "description": "12 pure CSS loaders with live controls. Idea by CodeWithAyansh. By Amer Karim."
+   },
+   {
+    "name": "Login-Form-Animation",
+    "repo": "https://github.com/amerkarim114-hab/Login-Form-Animation",
+    "live": "https://amerkarim114-hab.github.io/Login-Form-Animation/",
+    "description": "Login form with walking character. Idea by Codewithayansh. Code by Amer Karim"
+   },
+   {
+    "name": "Profile-Card",
+    "repo": "https://github.com/amerkarim114-hab/Profile-Card",
+    "live": "https://amerkarim114-hab.github.io/Profile-Card/",
+    "description": "Portfolio analysis and pin selection, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Radium-Analog-Clock",
+    "repo": "https://github.com/amerkarim114-hab/Radium-Analog-Clock",
+    "live": "https://amerkarim114-hab.github.io/Radium-Analog-Clock/",
+    "description": "A live analog clock with glowing hands, two sub dials, a digital time and date chip, and a light/dark \"radium\" theme toggle. The card tilts toward your pointer."
+   },
+   {
+    "name": "selfie-frame",
+    "repo": "https://github.com/amerkarim114-hab/selfie-frame",
+    "live": "https://amerkarim114-hab.github.io/selfie-frame/",
+    "description": "Selfie Frame - plan a POV shot before you film it"
+   },
+   {
+    "name": "senior-2027",
+    "repo": "https://github.com/amerkarim114-hab/senior-2027",
+    "live": "https://amerkarim114-hab.github.io/senior-2027/",
+    "description": "Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة (فيزياء ورياضيات): امتحانات بوقت، نتيجة فورية، مراجعة الأخطاء، تقدم وستريك."
+   },
+   {
+    "name": "Time-Capsule-Letter",
+    "repo": "https://github.com/amerkarim114-hab/Time-Capsule-Letter",
+    "live": "https://amerkarim114-hab.github.io/Time-Capsule-Letter/",
+    "description": "Time Capsule Letter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Accordion-Cards-Horizontal",
+    "repo": "https://github.com/amerkarim888/Accordion-Cards-Horizontal",
+    "live": null,
+    "description": "Four tall coloured cards labelled Design, Code, Test and Ship standing side by side on a dark background."
+   },
+   {
+    "name": "Accordion-FAQ",
+    "repo": "https://github.com/amerkarim888/Accordion-FAQ",
+    "live": null,
+    "description": "Four questions with their answers about the site and its code."
+   },
+   {
+    "name": "Age-Calculator",
+    "repo": "https://github.com/amerkarim888/Age-Calculator",
+    "live": "https://eng-amer-karim.pages.dev/Age-Calculator/index.html",
+    "description": "Enter a birth date and read the age back in years, months and days."
+   },
+   {
+    "name": "Analog-Clock",
+    "repo": "https://github.com/amerkarim888/Analog-Clock",
+    "live": null,
+    "description": "A dark clock face with a glowing blue rim, white hour and minute hands and a red second hand showing the live time."
+   },
+   {
+    "name": "Binary-Clock",
+    "repo": "https://github.com/amerkarim888/Binary-Clock",
+    "live": null,
+    "description": "A grid of green and grey dots that spells out the current time in binary, with the digital time underneath."
+   },
+   {
+    "name": "Calendar-Month-View",
+    "repo": "https://github.com/amerkarim888/Calendar-Month-View",
+    "live": null,
+    "description": "Step through the months with the arrows and read each one as a Sunday to Saturday grid."
+   },
+   {
+    "name": "Circular-Clock",
+    "repo": "https://github.com/amerkarim888/Circular-Clock",
+    "live": null,
+    "description": "A clock whose hands turn inside rings of date numbers, month names and weekdays, with today"
+   },
+   {
+    "name": "Clock-3D",
+    "repo": "https://github.com/amerkarim888/Clock-3D",
+    "live": null,
+    "description": "A working clock movement in 3D: a five-wheel gear train, a Graham deadbeat escapement and a pendulum, built to real tooth ratios so the minute hand turns once an hour. Wind it, wat"
+   },
+   {
+    "name": "Countdown-New-Year",
+    "repo": "https://github.com/amerkarim888/Countdown-New-Year",
+    "live": null,
+    "description": "A countdown to 2027 with tiles for days, hours, minutes and seconds ticking down."
+   },
+   {
+    "name": "Cron-Explainer",
+    "repo": "https://github.com/amerkarim888/Cron-Explainer",
+    "live": null,
+    "description": "Type a cron expression and read it in plain English, check each field, and see the next 8 times it will run."
+   },
+   {
+    "name": "Days-Between-Dates",
+    "repo": "https://github.com/amerkarim888/Days-Between-Dates",
+    "live": null,
+    "description": "Pick two dates and read the number of days between them."
+   },
+   {
+    "name": "Days-Together-Counter",
+    "repo": "https://github.com/amerkarim888/Days-Together-Counter",
+    "live": null,
+    "description": "Pick a start date and read the time since it in years, months and days, with the total days."
+   }
+  ],
+  "Study and school tools": [
+   {
+    "name": "Amer-Karim-Exam-Item-Analysis",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Exam-Item-Analysis",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/",
+    "description": "Exam item analysis in TypeScript: difficulty, discrimination, KR-20, distractors. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Study-Log-Analytics",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Study-Log-Analytics",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Log-Analytics/",
+    "description": "SQL/SQLite study log analytics with Saturday-start weeks. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Study-Planner",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Study-Planner",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Planner/",
+    "description": "Amer Karim Study Planner: Thanawiya exam schedule builder"
+   },
+   {
+    "name": "Amer-Karim-Study-Session-Optimizer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Study-Session-Optimizer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Session-Optimizer/",
+    "description": "Study session optimizer in Go: weighted hours per subject, deadlines first, honest shortfall. Built by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Study-Tools-Health-Check",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Study-Tools-Health-Check",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Tools-Health-Check/",
+    "description": "Postman collection and Node check for all Amer Karim study tools. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Team-Streak",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Team-Streak",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Team-Streak/",
+    "description": "Amer Karim Team Streak: daily study log and streaks for study-team students (unofficial)"
+   },
+   {
+    "name": "Amer-Karim-Timed-Quiz",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Timed-Quiz",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Timed-Quiz/",
+    "description": "Amer Karim Timed Quiz: timed single-attempt quiz practice (Arabic UI, unofficial)"
+   },
+   {
+    "name": "cairo-sunrise-study",
+    "repo": "https://github.com/amerkarim114-hab/cairo-sunrise-study",
+    "live": "https://amerkarim114-hab.github.io/cairo-sunrise-study/",
+    "description": "Cairo Sunrise - AI Video Study"
+   },
+   {
+    "name": "chem-quiz-lab",
+    "repo": "https://github.com/amerkarim114-hab/chem-quiz-lab",
+    "live": "https://amerkarim114-hab.github.io/chem-quiz-lab/",
+    "description": "معمل الكيمياء — كويز الثانوية العامة"
+   },
+   {
+    "name": "Eng-Amer-Karim-Academy",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Academy",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Academy/",
+    "description": "منصة Amer Karim التعليمية: شرح مبسط، تدريبات متدرجة، ومتابعة لحد الامتحان. كورسات الثانوية العامة بأسعار واضحة ودفع آمن."
+   },
+   {
+    "name": "Flash-Recall",
+    "repo": "https://github.com/amerkarim114-hab/Flash-Recall",
+    "live": "https://amerkarim114-hab.github.io/Flash-Recall/",
+    "description": "Spaced-repetition flashcards (Leitner boxes). By Amer Karim."
+   },
+   {
+    "name": "Habit-Streak",
+    "repo": "https://github.com/amerkarim114-hab/Habit-Streak",
+    "live": "https://amerkarim114-hab.github.io/Habit-Streak/",
+    "description": "Daily habit tracker with streaks and a 60-day grid. By Amer Karim."
+   },
+   {
+    "name": "Mistake-Notebook",
+    "repo": "https://github.com/amerkarim114-hab/Mistake-Notebook",
+    "live": "https://amerkarim114-hab.github.io/Mistake-Notebook/",
+    "description": "Log study mistakes with the cause, review them with adaptive spaced repetition, see which mistakes repeat. Local only."
+   },
+   {
+    "name": "orange-skies-study",
+    "repo": "https://github.com/amerkarim114-hab/orange-skies-study",
+    "live": "https://amerkarim114-hab.github.io/orange-skies-study/",
+    "description": "Orange Skies - A Generated Sky Study"
+   },
+   {
+    "name": "Quiz-App",
+    "repo": "https://github.com/amerkarim114-hab/Quiz-App",
+    "live": "https://amerkarim114-hab.github.io/Quiz-App/",
+    "description": "Quiz app by Amer Karim - pick a category, answer, get your score. Plain HTML, CSS and JavaScript."
+   },
+   {
+    "name": "Study-Sprint",
+    "repo": "https://github.com/amerkarim114-hab/Study-Sprint",
+    "live": "https://amerkarim114-hab.github.io/Study-Sprint/",
+    "description": "Exam countdown, focus timer and formula flashcards (Arabic)"
+   },
+   {
+    "name": "Thanawiya-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Thanawiya-Lab",
+    "live": "https://amerkarim114-hab.github.io/Thanawiya-Lab/",
+    "description": "Thanawiya Lab - physics and chemistry exam practice for Egyptian Thanaweya Amma students, with worked solutions for every question. Built with HTML, CSS and JavaScript by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Study-Team",
+    "repo": "https://github.com/amerkarim888/Amer-Karim-Study-Team",
+    "live": "https://eng-amer-karim.pages.dev/Amer-Karim-Study-Team/index.html",
+    "description": "موقع عامر كريم: اختار مرحلتك، اعمل حسابك، والعب وذاكر بهدوء."
+   },
+   {
+    "name": "Circular-Skill-Meters",
+    "repo": "https://github.com/amerkarim888/Circular-Skill-Meters",
+    "live": null,
+    "description": "Three cyan rings labelled HTML 90%, CSS 75% and JS 60%, each arc filled to its percentage."
+   }
+  ],
+  "Science simulations": [
+   {
+    "name": "Acid-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Acid-Lab",
+    "live": "https://amerkarim114-hab.github.io/Acid-Lab/",
+    "description": "Virtual acid-base titration lab: pH, indicators, titration curve, step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Gravitation-Orbits-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Gravitation-Orbits-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Gravitation-Orbits-Calculator/",
+    "description": "Gravitation and orbits calculator: Newton's law of gravitation, g at height, weight, orbital speed and period, escape speed, satellite energy and Kepler's third law."
+   },
+   {
+    "name": "Atom-Orbitals",
+    "repo": "https://github.com/amerkarim114-hab/Atom-Orbitals",
+    "live": "https://amerkarim114-hab.github.io/Atom-Orbitals/",
+    "description": "Hydrogen electron orbitals as 3D point clouds sampled from the real wavefunctions: 1s, 2s, 2p, 3s, 3p, 3d and 4f. Built with JavaScript, Three.js and WebGL by Amer Karim."
+   },
+   {
+    "name": "Body-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Body-Lab",
+    "live": "https://amerkarim114-hab.github.io/Body-Lab/",
+    "description": "3D human body lab: male and female skeleton with organs, heart and lung simulation, step-by-step solver and solved problems. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim."
+   },
+   {
+    "name": "Chladni-Plate",
+    "repo": "https://github.com/amerkarim114-hab/Chladni-Plate",
+    "live": "https://amerkarim114-hab.github.io/Chladni-Plate/",
+    "description": "A 3D Chladni plate: sand grains migrate to the nodal lines of a real standing-wave solution as you change the mode. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Cloth-Simulation",
+    "repo": "https://github.com/amerkarim114-hab/Cloth-Simulation",
+    "live": "https://amerkarim114-hab.github.io/Cloth-Simulation/",
+    "description": "A cloth simulation in 3D: verlet particles, structural, shear and bend constraints, wind gusts, a sphere to drape it over, tearing, and live stretch readouts. JavaScript, Three.js, WebGL. By Amer..."
+   },
+   {
+    "name": "DNA-Helix",
+    "repo": "https://github.com/amerkarim114-hab/DNA-Helix",
+    "live": "https://amerkarim114-hab.github.io/DNA-Helix/",
+    "description": "A DNA double helix in 3D at its real B-DNA proportions: 10.5 base pairs per turn, 3.4 A rise, 10 A radius, base pairs coloured by type, a replication fork you can open, and A-, B- and Z-DNA..."
+   },
+   {
+    "name": "Double-Pendulum",
+    "repo": "https://github.com/amerkarim114-hab/Double-Pendulum",
+    "live": "https://amerkarim114-hab.github.io/Double-Pendulum/",
+    "description": "The double pendulum in 3D, integrated live: nine copies released a thousandth of a radian apart, real equations of motion, energy drift and chaos spread readouts, glowing trails. JavaScript,..."
+   },
+   {
+    "name": "Electrochemistry-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Electrochemistry-Lab",
+    "live": "https://amerkarim114-hab.github.io/Electrochemistry-Lab/",
+    "description": "3D electrochemistry lab: galvanic cells with the Nernst equation and electrolysis with Faraday's law, a step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js and Python (Colab). By..."
+   },
+   {
+    "name": "Electronics-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Electronics-Lab",
+    "live": "https://amerkarim114-hab.github.io/Electronics-Lab/",
+    "description": "Electronics lab: PN diode, transistor and logic gates with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim."
+   },
+   {
+    "name": "Gravity-Sandbox",
+    "repo": "https://github.com/amerkarim114-hab/Gravity-Sandbox",
+    "live": "https://amerkarim114-hab.github.io/Gravity-Sandbox/",
+    "description": "A 3D N-body gravity sandbox with velocity Verlet integration: figure-eight three-body orbit, binary stars, disk galaxies and collisions. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Knot-Explorer",
+    "repo": "https://github.com/amerkarim114-hab/Knot-Explorer",
+    "live": "https://amerkarim114-hab.github.io/Knot-Explorer/",
+    "description": "A 3D torus-knot explorer: change the winding numbers and a real tube geometry rebuilds, with tangent colouring and a length readout. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Maze-3D",
+    "repo": "https://github.com/amerkarim114-hab/Maze-3D",
+    "live": "https://amerkarim114-hab.github.io/Maze-3D/",
+    "description": "A perfect maze carved by recursive backtracking and built in 3D: instanced walls, a breadth-first solve drawn as a glowing path, and a walk mode that flies you through the corridors. JavaScript,..."
+   },
+   {
+    "name": "Molecular-Geometry",
+    "repo": "https://github.com/amerkarim114-hab/Molecular-Geometry",
+    "live": "https://amerkarim114-hab.github.io/Molecular-Geometry/",
+    "description": "Six real molecules in 3D, built from measured bond lengths and angles: water, methane, ammonia, carbon dioxide, benzene and sulfur hexafluoride, with every bond angle computed from the..."
+   },
+   {
+    "name": "Murmuration",
+    "repo": "https://github.com/amerkarim114-hab/Murmuration",
+    "live": "https://amerkarim114-hab.github.io/Murmuration/",
+    "description": "A 3D flocking simulation: hundreds of birds steering by separation, alignment and cohesion inside a spatial hash grid, with a hawk you can place and a live order-parameter readout. JavaScript,..."
+   },
+   {
+    "name": "Orbit-Solar-System",
+    "repo": "https://github.com/amerkarim114-hab/Orbit-Solar-System",
+    "live": "https://amerkarim114-hab.github.io/Orbit-Solar-System/",
+    "description": "Orbit - interactive solar system explorer by Amer Karim. Built with HTML, CSS and JavaScript."
+   },
+   {
+    "name": "Orrery-3D",
+    "repo": "https://github.com/amerkarim114-hab/Orrery-3D",
+    "live": "https://amerkarim114-hab.github.io/Orrery-3D/",
+    "description": "A 3D orrery from real J2000 orbital elements: eight planets on their true ellipses, Kepler solved every frame, a date you can scrub. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "particle-text-lab",
+    "repo": "https://github.com/amerkarim114-hab/particle-text-lab",
+    "live": "https://amerkarim114-hab.github.io/particle-text-lab/",
+    "description": "Particle Text Lab"
+   },
+   {
+    "name": "Particle-Text-Morph",
+    "repo": "https://github.com/amerkarim114-hab/Particle-Text-Morph",
+    "live": "https://amerkarim114-hab.github.io/Particle-Text-Morph/",
+    "description": "Three.js + GSAP particles that morph into any text. Idea by Codewithayansh. By Amer Karim."
+   },
+   {
+    "name": "Procedural-Terrain",
+    "repo": "https://github.com/amerkarim114-hab/Procedural-Terrain",
+    "live": "https://amerkarim114-hab.github.io/Procedural-Terrain/",
+    "description": "A 3D procedural landscape generator: value-noise fBm heightfields, ridged mountains, sea level and a fly-around camera, all computed in the browser. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Pulse",
+    "repo": "https://github.com/amerkarim114-hab/Pulse",
+    "live": "https://amerkarim114-hab.github.io/Pulse/",
+    "description": "Health monitor for a personal web ecosystem: HTTP checks, history, outage log, dashboard."
+   },
+   {
+    "name": "World-Explorer",
+    "repo": "https://github.com/amerkarim114-hab/World-Explorer",
+    "live": "https://amerkarim114-hab.github.io/World-Explorer/",
+    "description": "3D world explorer: a globe of every region with country facts, great-circle distances, solar time and a step-by-step solver. Data from Natural Earth. HTML, CSS, JavaScript, Three.js and Python..."
+   },
+   {
+    "name": "Acid-Lab",
+    "repo": "https://github.com/amerkarim888/Acid-Lab",
+    "live": "https://eng-amer-karim.pages.dev/Acid-Lab/index.html",
+    "description": "A 3D virtual chemistry lab: titrate an acid with sodium hydroxide, watch the indicator change colour, read the pH and the titration curve, with two solved probl"
+   },
+   {
+    "name": "Atom-Bohr-Model",
+    "repo": "https://github.com/amerkarim888/Atom-Bohr-Model",
+    "live": null,
+    "description": "A red nucleus with cyan electrons circling it on three rings, with a caption that says click to change the electron count."
+   },
+   {
+    "name": "Atom-Orbitals",
+    "repo": "https://github.com/amerkarim888/Atom-Orbitals",
+    "live": null,
+    "description": "Hydrogen electron orbitals rendered as point clouds sampled from the real wavefunctions: 1s, 2s, 2p, 3s, 3p, 3d and 4f. Built by Amer Karim."
+   },
+   {
+    "name": "Body-Lab",
+    "repo": "https://github.com/amerkarim888/Body-Lab",
+    "live": null,
+    "description": "A 3D human body lab: male and female skeleton with organs, click any part to learn it, two solved physiology problems, a step-by-step solver and a heartbeat and breathing simulatio"
+   },
+   {
+    "name": "Bouncing-Ball-Physics-Sandbox",
+    "repo": "https://github.com/amerkarim888/Bouncing-Ball-Physics-Sandbox",
+    "live": null,
+    "description": "Bouncing Ball Physics Sandbox"
+   },
+   {
+    "name": "Brownian-Motion-Pollen",
+    "repo": "https://github.com/amerkarim888/Brownian-Motion-Pollen",
+    "live": null,
+    "description": "A yellow pollen grain jitters around the centre of a dark screen, leaving a jagged blue trail of its path."
+   },
+   {
+    "name": "Chemical-Equation-Balancer",
+    "repo": "https://github.com/amerkarim888/Chemical-Equation-Balancer",
+    "live": null,
+    "description": "Type an unbalanced equation like Fe + O2 -&gt; Fe2O3."
+   },
+   {
+    "name": "Chladni-Plate",
+    "repo": "https://github.com/amerkarim888/Chladni-Plate",
+    "live": null,
+    "description": "A 3D Chladni plate: sand grains migrate to the nodal lines of a real standing-wave solution as you change the mode. Built by Amer Karim."
+   },
+   {
+    "name": "Cloth-Simulation",
+    "repo": "https://github.com/amerkarim888/Cloth-Simulation",
+    "live": null,
+    "description": "A cloth simulation you can grab, pin, blow on and tear: verlet particles, structural, shear and bend constraints, wind gusts, a sphere to drape it over, and live stretch and tear r"
+   },
+   {
+    "name": "DNA-Helix",
+    "repo": "https://github.com/amerkarim888/DNA-Helix",
+    "live": null,
+    "description": "A DNA double helix you can unwind: real B-DNA geometry (10.5 base pairs per turn, 3.4 A rise, 10 A radius), base pairs coloured by type, a replication fork you can open, and the se"
+   },
+   {
+    "name": "Double-Pendulum",
+    "repo": "https://github.com/amerkarim888/Double-Pendulum",
+    "live": null,
+    "description": "A double pendulum integrated live, nine times over, from starting angles a thousandth of a radian apart. Watch the copies agree, then disagree completely. Real equations of motion,"
+   },
+   {
+    "name": "Double-Pendulum-Chaos",
+    "repo": "https://github.com/amerkarim888/Double-Pendulum-Chaos",
+    "live": null,
+    "description": "A double pendulum swings from two red bobs and leaves a fading trail on a dark background."
+   },
+   {
+    "name": "Electrochemistry-Lab",
+    "repo": "https://github.com/amerkarim888/Electrochemistry-Lab",
+    "live": null,
+    "description": "A 3D electrochemistry lab: a galvanic cell with Nernst voltage, electrolysis with Faraday mass, a step-by-step solver and a simulation. Built by Amer Karim."
+   },
+   {
+    "name": "Orrery-3D",
+    "repo": "https://github.com/amerkarim888/Orrery-3D",
+    "live": "https://eng-amer-karim.pages.dev/Orrery-3D/index.html",
+    "description": "An educational 3D orrery: enter each planet, visit Egypt on Earth (Nile, pyramids, Mount Catherine), try Kepler"
+   },
+   {
+    "name": "World-Explorer",
+    "repo": "https://github.com/amerkarim888/World-Explorer",
+    "live": "https://eng-amer-karim.pages.dev/World-Explorer/index.html",
+    "description": "A 3D world explorer: spin the globe, click any country, colour by region, population, output per person or density, measure great-circle distances, with a step-"
+   }
+  ],
+  "Calculators, solvers and labs": [
+   {
+    "name": "AC-Lab",
+    "repo": "https://github.com/amerkarim114-hab/AC-Lab",
+    "live": "https://amerkarim114-hab.github.io/AC-Lab/",
+    "description": "Interactive 3D AC circuits lab (RLC, reactance, impedance, resonance) with a step-by-step solver and a Python Colab notebook. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-AC-Circuits-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-AC-Circuits-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-AC-Circuits-Calculator/",
+    "description": "Alternating current calculator: rms and peak values, reactance, series RLC impedance and current, resonance, power factor, transformers and efficiency."
+   },
+   {
+    "name": "Amer-Karim-Beam-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Beam-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Beam-Calculator/",
+    "description": "C beam calculator: reactions and max bending moment. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Circuit-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Circuit-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/",
+    "description": "Series/parallel resistor network solver, Arabic UI. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Circular-Motion-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Circular-Motion-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Circular-Motion-Calculator/",
+    "description": "Circular motion calculator: centripetal force, period, banked turns, conical pendulum, vertical loop."
+   },
+   {
+    "name": "Amer-Karim-Collisions-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Collisions-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/",
+    "description": "One dimensional collisions: momentum, energy, restitution and recoil (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Column-Buckling",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Column-Buckling",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/",
+    "description": "Column buckling in C: Euler and Johnson critical stress, slenderness, allowable load. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Coordinate-Geometry-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Coordinate-Geometry-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Coordinate-Geometry-Calculator/",
+    "description": "Coordinate geometry calculator: distance, midpoint, section formula, line equations, angle between lines, perpendicular distance, circles from an equation or three points, triangle area."
+   },
+   {
+    "name": "Amer-Karim-DC-Circuits-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-DC-Circuits-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-DC-Circuits-Calculator/",
+    "description": "DC circuits calculator: series and parallel resistors, Ohm's law and power, dividers, internal resistance, Wheatstone bridge."
+   },
+   {
+    "name": "Amer-Karim-Electricity-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Electricity-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Calculator/",
+    "description": "Coulomb law, field and potential of a point charge, capacitors in series and parallel (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Electricity-Cost",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Electricity-Cost",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Cost/",
+    "description": "What an appliance costs to run: energy in kWh, the bill over a month, three appliances added up, and the fuse a device needs. Thanawiya electricity, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Error-Propagation",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Error-Propagation",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Error-Propagation/",
+    "description": "Error propagation calculator for lab reports: uncertainties, percent error, mean of readings. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Fluids-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Fluids-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Fluids-Calculator/",
+    "description": "Hydrostatic pressure, Archimedes, continuity and Bernoulli (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Formula-Unit-Checker",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Formula-Unit-Checker",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Formula-Unit-Checker/",
+    "description": "Formula unit checker: type a physics formula and the unit of each symbol, and it reports the units of both sides and whether the formula can be right."
+   },
+   {
+    "name": "Amer-Karim-Gear-Train",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Gear-Train",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Gear-Train/",
+    "description": "Gear train analysis in TypeScript: ratios, speeds, torques, pitch geometry, hunting tooth. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Heat-Conduction",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Heat-Conduction",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Conduction/",
+    "description": "Python 1D heat conduction finite-difference solver. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Heat-Exchanger",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Heat-Exchanger",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Exchanger/",
+    "description": "Heat exchanger rating and sizing in Python: LMTD and effectiveness-NTU. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Hookes-Law-Elasticity",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Hookes-Law-Elasticity",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Hookes-Law-Elasticity/",
+    "description": "Spring constant, springs in series and parallel, energy in a stretched spring, and stress, strain and Young's modulus for a wire. Thanawiya physics, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Inequalities-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Inequalities-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Inequalities-Solver/",
+    "description": "Linear, double and absolute-value inequality solver with interval notation. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Kepler-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Kepler-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Kepler-Solver/",
+    "description": "C++ Kepler equation solver for orbits. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Kinematics-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Kinematics-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Kinematics-Solver/",
+    "description": "Uniformly accelerated motion solver (u, v, a, t, s) with law and substitution per step. Pure JS."
+   },
+   {
+    "name": "Amer-Karim-Lab-Data-Analyzer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Lab-Data-Analyzer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Lab-Data-Analyzer/",
+    "description": "Lab statistics and least-squares fit for school physics experiments (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Lab-Graph-Plotter",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Lab-Graph-Plotter",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Lab-Graph-Plotter/",
+    "description": "Lab graph plotter with best-fit line and slope for Thanawiya physics reports. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Linear-System-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Linear-System-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Linear-System-Solver/",
+    "description": "Gaussian elimination solver for statics and circuit equations, Arabic UI. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Logarithm-Exponential-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Logarithm-Exponential-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/",
+    "description": "Logarithm and exponential calculator: log laws, solve a^x = b, half-life decay, compound growth. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Magnetism-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Magnetism-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Magnetism-Calculator/",
+    "description": "Magnetism and electromagnetic induction calculator for secondary-school physics: wire and charge forces, fields, Faraday, transformers."
+   },
+   {
+    "name": "Amer-Karim-Maths-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Maths-Lab",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Maths-Lab/",
+    "description": "Amer Karim Maths Lab: maths study tool from the curriculum. Pure JS, tested."
+   },
+   {
+    "name": "Amer-Karim-Matrix-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Matrix-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Matrix-Calculator/",
+    "description": "Matrix calculator: determinants and inverses 2x2 and 3x3, multiplication, Cramer's rule for systems."
+   },
+   {
+    "name": "Amer-Karim-Modern-Physics-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Modern-Physics-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Modern-Physics-Calculator/",
+    "description": "Modern physics calculator: photoelectric effect, photon energy, de Broglie wavelength, radioactive decay."
+   },
+   {
+    "name": "Amer-Karim-Moments-Equilibrium",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Moments-Equilibrium",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Moments-Equilibrium/",
+    "description": "Moments, lever balance, net moment and centre of mass for Thanawiya statics. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-ODE-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-ODE-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-ODE-Solver/",
+    "description": "Runge-Kutta ODE solver: RK4 and adaptive RK45 for drag, RC, springs, cooling. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Optics-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Optics-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Optics-Calculator/",
+    "description": "Thin lens, mirror, Snell and lens maker with a ray diagram (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Pathfinder-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Pathfinder-Lab",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pathfinder-Lab/",
+    "description": "معمل المسارات — ارسم حواجز ورمل وقارن BFS وDijkstra وA* خطوة بخطوة"
+   },
+   {
+    "name": "Amer-Karim-Pendulum-SHM-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Pendulum-SHM-Lab",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pendulum-SHM-Lab/",
+    "description": "Simple pendulum, spring and simple harmonic motion with g from lab timings (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Physics-Constants",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Physics-Constants",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Physics-Constants/",
+    "description": "Physics constants and material data with heat calculations for Thanawiya physics. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Physics-Formula-Sheet",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Physics-Formula-Sheet",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Physics-Formula-Sheet/",
+    "description": "Physics formula sheet with calculator and quiz for Thanawiya: 33 formulas, symbols, units. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Pipe-Flow",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Pipe-Flow",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pipe-Flow/",
+    "description": "Pipe hydraulics in Python: Colebrook friction factor, Darcy-Weisbach head loss, pump power. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Probability-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Probability-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Probability-Calculator/",
+    "description": "Probability and counting calculator: permutations, combinations, binomial distribution, normal curve."
+   },
+   {
+    "name": "Amer-Karim-Projectile-Motion-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Projectile-Motion-Lab",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Projectile-Motion-Lab/",
+    "description": "Amer Karim Projectile Motion Lab: Thanawiya physics solver with worked steps and animation. Pure JS, tested."
+   },
+   {
+    "name": "Amer-Karim-Quadratic-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Quadratic-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Quadratic-Solver/",
+    "description": "Quadratic equation and inequality solver with vertex, factor form and complex roots. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Resistor-Decoder",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Resistor-Decoder",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Resistor-Decoder/",
+    "description": "Perl resistor color code decoder. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Rotational-Dynamics",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Rotational-Dynamics",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Rotational-Dynamics/",
+    "description": "Moment of inertia, torque, angular momentum, and rolling down an incline (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Sequences-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Sequences-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Sequences-Calculator/",
+    "description": "Arithmetic and geometric sequences: nth term, sums, infinite sum, recovering d and r."
+   },
+   {
+    "name": "Amer-Karim-Sig-Fig-Rounder",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Sig-Fig-Rounder",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Sig-Fig-Rounder/",
+    "description": "Significant figures and scientific notation tool for lab results, Arabic UI. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Signal-Sampling",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Signal-Sampling",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/",
+    "description": "Sampling, aliasing, DFT spectra and sinc reconstruction in JavaScript. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Statistics-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Statistics-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Statistics-Calculator/",
+    "description": "Statistics calculator for lab data: mean, median, mode, variance, standard deviation, quartiles, outliers, grouped frequency tables, correlation and least-squares line."
+   },
+   {
+    "name": "Amer-Karim-Survey-Leveling",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Survey-Leveling",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/",
+    "description": "Differential levelling in Go: rise and fall, height of instrument, arithmetic check, loop adjustment. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Thermal-Physics-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Thermal-Physics-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Thermal-Physics-Calculator/",
+    "description": "Thermal physics calculator: specific heat, mixtures, latent heat, expansion, gas laws, efficiency."
+   },
+   {
+    "name": "Amer-Karim-Triangle-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Triangle-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Triangle-Solver/",
+    "description": "Solve any triangle with the sine and cosine rules, including the two-solution case (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Trigonometry-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Trigonometry-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Trigonometry-Calculator/",
+    "description": "Trigonometry calculator: exact unit-circle values, general solutions of trig equations, wave parameters, inverse and double angles."
+   },
+   {
+    "name": "Amer-Karim-Truss-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Truss-Solver",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/",
+    "description": "C++ truss solver: member forces and reactions for statically determinate 2D trusses. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Units-Prefixes-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Units-Prefixes-Lab",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Units-Prefixes-Lab/",
+    "description": "Units and prefixes tool for lab work: convert between units of the same quantity, move between SI prefixes, round to significant figures, and look up the unit list."
+   },
+   {
+    "name": "Amer-Karim-Vectors-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Vectors-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Vectors-Calculator/",
+    "description": "Vectors calculator: components, resultant, dot and cross products, angle, projection, relative velocity."
+   },
+   {
+    "name": "Amer-Karim-Vernier-Micrometer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Vernier-Micrometer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Vernier-Micrometer/",
+    "description": "Read a vernier caliper and a micrometer screw gauge, apply the zero error correction, and see which vernier division lines up. Thanawiya practical work, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Waves-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Waves-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Waves-Calculator/",
+    "description": "Wave equation, stretched string harmonics, air column resonance, beats and Doppler (Amer Karim)"
+   },
+   {
+    "name": "Amer-Karim-Work-Energy-Power-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Work-Energy-Power-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Work-Energy-Power-Calculator/",
+    "description": "Work, energy and power calculator: work done by forces, kinetic and potential energy, work-energy theorem, power, efficiency, energy conservation and friction."
+   },
+   {
+    "name": "Bezier-Easing-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Bezier-Easing-Lab",
+    "live": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/",
+    "description": "Drag a cubic-bezier curve and see the easing. Idea by CodeWithAyansh. By Amer Karim."
+   },
+   {
+    "name": "Circuit-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Circuit-Lab",
+    "live": "https://amerkarim114-hab.github.io/Circuit-Lab/",
+    "description": "Interactive 3D electric circuit lab: Ohm's law, series and parallel, Kirchhoff, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim."
+   },
+   {
+    "name": "Endless-Labs",
+    "repo": "https://github.com/amerkarim114-hab/Endless-Labs",
+    "live": "https://amerkarim114-hab.github.io/Endless-Labs/",
+    "description": "35 endless HTML5 canvas simulations (JS, Python) by Amer Karim"
+   },
+   {
+    "name": "Equilibrium-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Equilibrium-Lab",
+    "live": "https://amerkarim114-hab.github.io/Equilibrium-Lab/",
+    "description": "3D chemical equilibrium, dissociation and kinetics lab with a step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js and Python (Colab). By Amer Karim."
+   },
+   {
+    "name": "Friction-Inclined-Plane-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Friction-Inclined-Plane-Lab",
+    "live": "https://amerkarim114-hab.github.io/Friction-Inclined-Plane-Lab/",
+    "description": "Friction on a flat surface, slopes, an Atwood machine and the cheapest pull angle, worked out step by step with a slope sketch. Thanawiya mechanics, by Amer Karim."
+   },
+   {
+    "name": "Induction-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Induction-Lab",
+    "live": "https://amerkarim114-hab.github.io/Induction-Lab/",
+    "description": "Interactive 3D electromagnetic induction lab: magnet and coil, rod on rails, Faraday and Lenz with live traces, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim."
+   },
+   {
+    "name": "Kepler-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Kepler-Lab",
+    "live": "https://amerkarim114-hab.github.io/Kepler-Lab/",
+    "description": "Interactive Kepler's laws lab: ellipse, equal areas, T^2=a^3, step-by-step solver and simulations. HTML, CSS, JavaScript. By Amer Karim."
+   },
+   {
+    "name": "Key-PDA-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Key-PDA-Lab",
+    "live": "https://amerkarim114-hab.github.io/Key-PDA-Lab/",
+    "description": "Seed derivation, bump search and collision odds, by **Eng Amer Karim**."
+   },
+   {
+    "name": "Laser-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Laser-Lab",
+    "live": "https://amerkarim114-hab.github.io/Laser-Lab/",
+    "description": "Laser lab: population inversion, cavity and beam spreading with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim."
+   },
+   {
+    "name": "Linear-Programming-Solver",
+    "repo": "https://github.com/amerkarim114-hab/Linear-Programming-Solver",
+    "live": "https://amerkarim114-hab.github.io/Linear-Programming-Solver/",
+    "description": "Two-variable linear programming: type the constraints, see the feasible region and its corner points, get the best value. Applied maths, by Amer Karim."
+   },
+   {
+    "name": "Magnet-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Magnet-Lab",
+    "live": "https://amerkarim114-hab.github.io/Magnet-Lab/",
+    "description": "Interactive 3D lab on the magnetic effects of current: solenoid field from Biot-Savart, force on a rod, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim."
+   },
+   {
+    "name": "PDA-Lab",
+    "repo": "https://github.com/amerkarim114-hab/PDA-Lab",
+    "live": "https://amerkarim114-hab.github.io/PDA-Lab/",
+    "description": "PDA Lab — rewrite an email, see the word diff, readability, tone and the exact prompt cost. By Eng Amer Karim."
+   },
+   {
+    "name": "Photoelectric-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Photoelectric-Lab",
+    "live": "https://amerkarim114-hab.github.io/Photoelectric-Lab/",
+    "description": "Interactive 3D photoelectric effect and matter waves lab (photons, Einstein's equation, threshold, de Broglie wavelength) with a step-by-step solver and a Python Colab notebook. HTML, CSS,..."
+   },
+   {
+    "name": "Projectile-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Projectile-Lab",
+    "live": "https://amerkarim114-hab.github.io/Projectile-Lab/",
+    "description": "One projectile-motion model with air drag (RK4) written in Python, C++, Go, Java, JavaScript and TypeScript, with a script that checks all six agree, and an interactive web page. By Amer Karim."
+   },
+   {
+    "name": "Ripple-Tank",
+    "repo": "https://github.com/amerkarim114-hab/Ripple-Tank",
+    "live": "https://amerkarim114-hab.github.io/Ripple-Tank/",
+    "description": "Wave interference ripple tank with live frequency and period. By Amer Karim."
+   },
+   {
+    "name": "Series-Sigma-Calculator",
+    "repo": "https://github.com/amerkarim114-hab/Series-Sigma-Calculator",
+    "live": "https://amerkarim114-hab.github.io/Series-Sigma-Calculator/",
+    "description": "Sigma notation and arithmetic and geometric series with closed-form answers, an infinite-sum check and a partial sums table. Thanawiya algebra, by Amer Karim."
+   },
+   {
+    "name": "Spectra-Lab",
+    "repo": "https://github.com/amerkarim114-hab/Spectra-Lab",
+    "live": "https://amerkarim114-hab.github.io/Spectra-Lab/",
+    "description": "Hydrogen spectra lab (Bohr model, Rydberg formula) with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim."
+   },
+   {
+    "name": "AC-Lab",
+    "repo": "https://github.com/amerkarim888/AC-Lab",
+    "live": "https://eng-amer-karim.pages.dev/AC-Lab/index.html",
+    "description": "A 3D alternating current lab: a series R-L-C circuit with a rotating phasor diagram, live voltage and current waves, a resonance curve, a step-by-step solver an"
+   },
+   {
+    "name": "Aspect-Ratio-Calculator",
+    "repo": "https://github.com/amerkarim888/Aspect-Ratio-Calculator",
+    "live": null,
+    "description": "Enter a width and height and get the ratio plus the matching new width at that ratio."
+   },
+   {
+    "name": "Bezier-Easing-Lab",
+    "repo": "https://github.com/amerkarim888/Bezier-Easing-Lab",
+    "live": null,
+    "description": "A cubic bezier easing visualiser with presets, a draggable curve and a bouncing ball compared against linear."
+   },
+   {
+    "name": "BMI-Calculator",
+    "repo": "https://github.com/amerkarim888/BMI-Calculator",
+    "live": null,
+    "description": "Enter height in centimetres and weight in kilograms and read the BMI number with its category."
+   },
+   {
+    "name": "Calculator-Glass",
+    "repo": "https://github.com/amerkarim888/Calculator-Glass",
+    "live": null,
+    "description": "A four-function calculator with a glass-style keypad: add, subtract, multiply, divide and percent."
+   },
+   {
+    "name": "Circuit-Lab",
+    "repo": "https://github.com/amerkarim888/Circuit-Lab",
+    "live": null,
+    "description": "A 3D electric circuit lab: series and parallel resistors with electrons flowing, Ohm"
+   },
+   {
+    "name": "Circuit-Series-Parallel",
+    "repo": "https://github.com/amerkarim888/Circuit-Series-Parallel",
+    "live": null,
+    "description": "A circuit loop with a bulb on one side and a switch you click to open or close it; the caption reads closed: current flows or open: no current."
+   },
+   {
+    "name": "Compound-Interest-Calculator",
+    "repo": "https://github.com/amerkarim888/Compound-Interest-Calculator",
+    "live": null,
+    "description": "Compound Interest Calculator"
+   },
+   {
+    "name": "Dice-Probability-Lab",
+    "repo": "https://github.com/amerkarim888/Dice-Probability-Lab",
+    "live": null,
+    "description": "Roll 1 to 8 dice of 4 to 20 sides and compare the results with the exact probability distribution for the sum."
+   },
+   {
+    "name": "Electric-Field-Lines",
+    "repo": "https://github.com/amerkarim888/Electric-Field-Lines",
+    "live": null,
+    "description": "A red plus and a blue minus charge on a dark page with gold field lines curving between them."
+   }
+  ],
+  "Maths and number tools": [
+   {
+    "name": "Amer-Karim-Algebra-Project",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Algebra-Project",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Algebra-Project/",
+    "description": "Amer Karim Algebra Project: Thanawiya algebra tools with worked steps. Pure JS, tested."
+   },
+   {
+    "name": "Amer-Karim-Binomial-Counting",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Binomial-Counting",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Binomial-Counting/",
+    "description": "Binomial expansion and counting: nCr, nPr, factorials, expand (ax+b)^n, single term. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Calculus-Project",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Calculus-Project",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Calculus-Project/",
+    "description": "Amer Karim Calculus Project: Thanawiya calculus tools with worked steps. Pure JS, tested."
+   },
+   {
+    "name": "Amer-Karim-Circle-Theorems",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Circle-Theorems",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Circle-Theorems/",
+    "description": "Pick the circle situation, type the angle you know and get the angle you want with the rule written out, plus a cyclic quadrilateral checker and a diagram. Thanawiya geometry, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Complex-Numbers",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Complex-Numbers",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/",
+    "description": "Complex numbers calculator: arithmetic, polar form, de Moivre powers and n-th roots. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Function-Analyzer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Function-Analyzer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Function-Analyzer/",
+    "description": "Function analyzer: value table, derivative and tangent, integral, roots, limit and graph. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Integrator",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Integrator",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Integrator/",
+    "description": "Go trapezoid and Simpson integrator for physics work and areas. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Number-Bases",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Number-Bases",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Number-Bases/",
+    "description": "Convert between binary, octal, decimal and hex, add binary numbers with the carries shown, two's complement negatives and divisibility rules. Thanawiya maths, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Partial-Fractions",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Partial-Fractions",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Partial-Fractions/",
+    "description": "Partial fractions with exact fraction coefficients: distinct and repeated linear factors and an irreducible quadratic, every split checked by multiplying back. Thanawiya algebra, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Polynomial-Tools",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Polynomial-Tools",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Polynomial-Tools/",
+    "description": "Polynomial tools: Horner evaluation, synthetic division, rational roots, derivative, add and multiply. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Root-Finder",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Root-Finder",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Root-Finder/",
+    "description": "Go bisection and Newton root finder for physics equations. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Sets-Venn",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Sets-Venn",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Sets-Venn/",
+    "description": "Two and three set Venn diagrams with the count in every region, set operations, subsets and power set sizes. Thanawiya algebra, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Space-Geometry-Project",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Space-Geometry-Project",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Space-Geometry-Project/",
+    "description": "Amer Karim Space Geometry Project: Thanawiya 3D geometry and vectors tools. Pure JS, tested."
+   },
+   {
+    "name": "Amer-Karim-Trigonometry-Practice",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Trigonometry-Practice",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Trigonometry-Practice/",
+    "description": "Trigonometry practice drill: generated questions on exact values, reference angles, quadrants, solving equations and periods, marked as you go with a score and streak."
+   },
+   {
+    "name": "Amer-Karim-Truth-Tables",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Truth-Tables",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Truth-Tables/",
+    "description": "Type a compound proposition and get its full truth table, or check whether two propositions are equivalent. Thanawiya logic, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Unit-Circle-Explorer",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Unit-Circle-Explorer",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Unit-Circle-Explorer/",
+    "description": "Unit circle explorer: angle, sine, cosine, quadrant and curves for Thanawiya trigonometry. By Amer Karim"
+   },
+   {
+    "name": "Fourier-Sketch",
+    "repo": "https://github.com/amerkarim114-hab/Fourier-Sketch",
+    "live": "https://amerkarim114-hab.github.io/Fourier-Sketch/",
+    "description": "Draw any shape and a chain of spinning circles (Fourier transform) redraws it. By Amer Karim."
+   },
+   {
+    "name": "Fractal-Explorer",
+    "repo": "https://github.com/amerkarim114-hab/Fractal-Explorer",
+    "live": "https://amerkarim114-hab.github.io/Fractal-Explorer/",
+    "description": "3D fractal explorer built with JavaScript, Three.js and WebGL. Sierpinski, Menger and IFS point clouds you can orbit, morph and inspect. By Amer Karim."
+   },
+   {
+    "name": "Golden-Rose-Spiral",
+    "repo": "https://github.com/amerkarim114-hab/Golden-Rose-Spiral",
+    "live": "https://amerkarim114-hab.github.io/Golden-Rose-Spiral/",
+    "description": "Golden Rose Spiral: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Pisano-Love-Loop",
+    "repo": "https://github.com/amerkarim114-hab/Pisano-Love-Loop",
+    "live": "https://amerkarim114-hab.github.io/Pisano-Love-Loop/",
+    "description": "Pisano Love Loop: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Prime-Spiral-Explorer",
+    "repo": "https://github.com/amerkarim114-hab/Prime-Spiral-Explorer",
+    "live": "https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/",
+    "description": "Endless Ulam prime spiral (JavaScript, Canvas) and a prime sieve in Python, C++, Go, Java, JS with GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Secret-Letters-Cipher",
+    "repo": "https://github.com/amerkarim114-hab/Secret-Letters-Cipher",
+    "live": "https://amerkarim114-hab.github.io/Secret-Letters-Cipher/",
+    "description": "Romantic endless Vigenere cipher page (JavaScript, Canvas) with the cipher in Python, C++, Go, Java, JS and GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Split-Bill",
+    "repo": "https://github.com/amerkarim114-hab/Split-Bill",
+    "live": "https://amerkarim114-hab.github.io/Split-Bill/",
+    "description": "Split group expenses and see who pays whom. By Amer Karim."
+   },
+   {
+    "name": "Tesseract-4D",
+    "repo": "https://github.com/amerkarim114-hab/Tesseract-4D",
+    "live": "https://amerkarim114-hab.github.io/Tesseract-4D/",
+    "description": "A 4D polytope viewer: tesseract, 5-cell and 16-cell rotated in four dimensions and projected into 3D, with live control of each rotation plane. JavaScript, Three.js, WebGL. By Amer Karim."
+   },
+   {
+    "name": "Two-Hearts-Affine-Cipher",
+    "repo": "https://github.com/amerkarim114-hab/Two-Hearts-Affine-Cipher",
+    "live": "https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/",
+    "description": "Two Hearts Affine Cipher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Anagram-Finder",
+    "repo": "https://github.com/amerkarim888/Anagram-Finder",
+    "live": "https://eng-amer-karim.pages.dev/Anagram-Finder/index.html",
+    "description": "Type letters and find every English word that can be made from them, grouped by length."
+   },
+   {
+    "name": "Bar-Chart-Animated",
+    "repo": "https://github.com/amerkarim888/Bar-Chart-Animated",
+    "live": null,
+    "description": "A dark card where six gradient bars labelled J F M A M J grow in one after another."
+   },
+   {
+    "name": "Binary-Converter",
+    "repo": "https://github.com/amerkarim888/Binary-Converter",
+    "live": null,
+    "description": "Type a decimal number and read it back in binary, octal and hexadecimal."
+   },
+   {
+    "name": "Binary-Hex-Converter",
+    "repo": "https://github.com/amerkarim888/Binary-Hex-Converter",
+    "live": null,
+    "description": "Convert numbers between binary, octal, decimal and hexadecimal, edit single bits by clicking them, and try AND, OR and XOR on them."
+   },
+   {
+    "name": "Binary-Search-Visualizer",
+    "repo": "https://github.com/amerkarim888/Binary-Search-Visualizer",
+    "live": null,
+    "description": "A sorted array of numbers with Size and Target boxes and Binary search, Linear search and New array buttons that print how many comparisons the search took, beside a guess-my-numbe"
+   },
+   {
+    "name": "Binary-Tree-Growth",
+    "repo": "https://github.com/amerkarim888/Binary-Tree-Growth",
+    "live": null,
+    "description": "An orange tree of straight branches growing upward from the bottom of a dark screen."
+   },
+   {
+    "name": "Border-Radius-Generator",
+    "repo": "https://github.com/amerkarim888/Border-Radius-Generator",
+    "live": null,
+    "description": "Set a horizontal and a vertical radius for each corner or pick a preset, and copy the CSS."
+   },
+   {
+    "name": "Caesar-Cipher",
+    "repo": "https://github.com/amerkarim888/Caesar-Cipher",
+    "live": null,
+    "description": "Type text and a shift, and read it back encoded with the Caesar cipher."
+   },
+   {
+    "name": "Case-Converter",
+    "repo": "https://github.com/amerkarim888/Case-Converter",
+    "live": null,
+    "description": "Paste text and convert it to upper case, lower case, title case or snake case."
+   },
+   {
+    "name": "Cipher-Suite-Toolkit",
+    "repo": "https://github.com/amerkarim888/Cipher-Suite-Toolkit",
+    "live": null,
+    "description": "Encrypt or decrypt text with Caesar, Vigenere, Atbash, ROT13, Rail Fence or Morse, plus a Caesar brute force view."
+   },
+   {
+    "name": "Collatz-Explorer",
+    "repo": "https://github.com/amerkarim888/Collatz-Explorer",
+    "live": null,
+    "description": "Enter a start number and read its Collatz path, the steps to reach 1, the peak value and the count of even and odd steps."
+   },
+   {
+    "name": "Color-Contrast-Checker",
+    "repo": "https://github.com/amerkarim888/Color-Contrast-Checker",
+    "live": null,
+    "description": "Pick a text colour and a background colour and read the contrast ratio with its WCAG level."
+   },
+   {
+    "name": "Donut-Chart-Conic",
+    "repo": "https://github.com/amerkarim888/Donut-Chart-Conic",
+    "live": null,
+    "description": "A donut chart in four colours with 100% and Budget written in the middle."
+   }
+  ],
+  "Atmosphere and visual pieces": [
+   {
+    "name": "Amer-Karim-Broken-Mirror",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Broken-Mirror",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Broken-Mirror/",
+    "description": "مرايا مكسورة — الصورة بترجع لوحدها. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Cold-Cup",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Cold-Cup",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Cold-Cup/",
+    "description": "فنجان بارد — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Dust-In-Light",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Dust-In-Light",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Dust-In-Light/",
+    "description": "غبار في الضوء، تجربة تفاعلية من عامر كريم."
+   },
+   {
+    "name": "Amer-Karim-Empty-Chair",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Empty-Chair",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Empty-Chair/",
+    "description": "كرسي فاضي — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Film-8mm",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Film-8mm",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Film-8mm/",
+    "description": "فيلم ٨ مللي — شريط صور قديم. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Last-Rain",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Last-Rain",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Last-Rain/",
+    "description": "آخر مطر — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Light-Portrait",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Light-Portrait",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Light-Portrait/",
+    "description": "بورتريه بالضوء — الضوء بيرسم الصورة. Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Missed-Call",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Missed-Call",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Missed-Call/",
+    "description": "مكالمة فائتة — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Music-Romance",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Music-Romance",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/",
+    "description": "Amer Karim — 20 romantic music pages. One page per design; open a page, tap شغّل or pick a song from your phone."
+   },
+   {
+    "name": "Amer-Karim-Night-Train",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Night-Train",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Night-Train/",
+    "description": "قطار الليل — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Salt-Window",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Salt-Window",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Salt-Window/",
+    "description": "نافذة مالحة — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Streetlight",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Streetlight",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Streetlight/",
+    "description": "ضوء الشارع — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Unread-Message",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Unread-Message",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Unread-Message/",
+    "description": "رسالة لم تُقرأ — عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Wall-Shadow",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Wall-Shadow",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Wall-Shadow/",
+    "description": "ظل على الحائط — عامر كريم"
+   },
+   {
+    "name": "amer-math-video-upload",
+    "repo": "https://github.com/amerkarim114-hab/amer-math-video-upload",
+    "live": "https://amerkarim114-hab.github.io/amer-math-video-upload/",
+    "description": "Video upload page that files videos into the «مرجع الرياضيات» folder on Drive. Deployed on Vercel."
+   },
+   {
+    "name": "amer-video-upload",
+    "repo": "https://github.com/amerkarim114-hab/amer-video-upload",
+    "live": "https://amerkarim114-hab.github.io/amer-video-upload/",
+    "description": "صفحة رفع الفيديوهات إلى درايف"
+   },
+   {
+    "name": "Flower-Animation",
+    "repo": "https://github.com/amerkarim114-hab/Flower-Animation",
+    "live": "https://amerkarim114-hab.github.io/Flower-Animation/",
+    "description": "A red particle flower that blooms, breathes and spins, with white sparks orbiting it. Open `index.html`."
+   },
+   {
+    "name": "for-mariam-m4t8w3",
+    "repo": "https://github.com/amerkarim114-hab/for-mariam-m4t8w3",
+    "live": "https://amerkarim114-hab.github.io/for-mariam-m4t8w3/",
+    "description": "For Mariam"
+   },
+   {
+    "name": "for-mariam-q7k2x9",
+    "repo": "https://github.com/amerkarim114-hab/for-mariam-q7k2x9",
+    "live": "https://amerkarim114-hab.github.io/for-mariam-q7k2x9/",
+    "description": "For Mariam"
+   },
+   {
+    "name": "Glowing-Flower",
+    "repo": "https://github.com/amerkarim114-hab/Glowing-Flower",
+    "live": "https://amerkarim114-hab.github.io/Glowing-Flower/",
+    "description": "Glowing flower animation. Idea by Codewithayansh. Code by Amer Karim"
+   },
+   {
+    "name": "Heart-Rain",
+    "repo": "https://github.com/amerkarim114-hab/Heart-Rain",
+    "live": "https://amerkarim114-hab.github.io/Heart-Rain/",
+    "description": "Romantic heart rain with your name. Idea by CodeWithAyansh. By Amer Karim."
+   },
+   {
+    "name": "Heart-Star-Pattern",
+    "repo": "https://github.com/amerkarim114-hab/Heart-Star-Pattern",
+    "live": "https://amerkarim114-hab.github.io/Heart-Star-Pattern/",
+    "description": "Heart Star Pattern in Python"
+   },
+   {
+    "name": "Heart-Text-Plotter",
+    "repo": "https://github.com/amerkarim114-hab/Heart-Text-Plotter",
+    "live": "https://amerkarim114-hab.github.io/Heart-Text-Plotter/",
+    "description": "Heart Text Plotter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "last-minute-pov",
+    "repo": "https://github.com/amerkarim114-hab/last-minute-pov",
+    "live": "https://amerkarim114-hab.github.io/last-minute-pov/",
+    "description": "89:59 - a black and white POV page"
+   },
+   {
+    "name": "Morse-Heartbeat",
+    "repo": "https://github.com/amerkarim114-hab/Morse-Heartbeat",
+    "live": "https://amerkarim114-hab.github.io/Morse-Heartbeat/",
+    "description": "Morse Heartbeat: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Neon-Heart",
+    "repo": "https://github.com/amerkarim114-hab/Neon-Heart",
+    "live": "https://amerkarim114-hab.github.io/Neon-Heart/",
+    "description": "An animated neon heart: the outline draws itself, then 22 nested layers glow in, blue outside to violet to orange-pink in the centre, over a purple glow with small floating hearts."
+   }
+  ],
+  "More projects": [
+   {
+    "name": "Amer-Karim-Motion-Graph-Reader",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Motion-Graph-Reader",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Motion-Graph-Reader/",
+    "description": "Velocity-time graph reader: acceleration, displacement, distance, position table. By Amer Karim"
+   },
+   {
+    "name": "Amer-Karim-Relative-Velocity",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Relative-Velocity",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Relative-Velocity/",
+    "description": "River crossings straight over and in the shortest time, velocity of one body relative to another, and an aeroplane in a wind, with a river diagram. Thanawiya physics, by Amer Karim."
+   },
+   {
+    "name": "Amer-Karim-Space",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Space",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Space/",
+    "description": "رحلة في الفضاء | عامر كريم"
+   },
+   {
+    "name": "Amer-Karim-Vector-Library",
+    "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Vector-Library",
+    "live": "https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/",
+    "description": "TypeScript 3D vector library for statics and mechanics. By Amer Karim"
+   },
+   {
+    "name": "Eng-Amer-Karim-Space",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-Space",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Space/",
+    "description": "Eng Amer Karim - original game"
+   },
+   {
+    "name": "Eng-Amer-Karim-UnitLab",
+    "repo": "https://github.com/amerkarim114-hab/Eng-Amer-Karim-UnitLab",
+    "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-UnitLab/",
+    "description": "UnitLab — محلل وحدات وأبعاد وحل قوانين الفيزياء بالتعويض خطوة بخطوة. Eng Amer Karim"
+   },
+   {
+    "name": "Kasper-Template",
+    "repo": "https://github.com/amerkarim114-hab/Kasper-Template",
+    "live": "https://amerkarim114-hab.github.io/Kasper-Template/",
+    "description": "Creative studio template by Amer Karim - hand-written HTML, CSS and JavaScript."
+   },
+   {
+    "name": "Leon-Template",
+    "repo": "https://github.com/amerkarim114-hab/Leon-Template",
+    "live": "https://amerkarim114-hab.github.io/Leon-Template/",
+    "description": "Minimal agency template by Amer Karim - hand-written HTML, CSS and JavaScript."
+   },
+   {
+    "name": "mohamed-tarek-site",
+    "repo": "https://github.com/amerkarim114-hab/mohamed-tarek-site",
+    "live": "https://amerkarim114-hab.github.io/mohamed-tarek-site/",
+    "description": "Personal page for Mohamed Tarek (Qalyubia, Egypt). Static HTML, no build step."
+   },
+   {
+    "name": "Moon-Phase-Anniversary",
+    "repo": "https://github.com/amerkarim114-hab/Moon-Phase-Anniversary",
+    "live": "https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/",
+    "description": "Moon Phase Anniversary: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "rafiq",
+    "repo": "https://github.com/amerkarim114-hab/rafiq",
+    "live": "https://amerkarim114-hab.github.io/rafiq/",
+    "description": "short_description: A companion chat that adapts to how you talk"
+   },
+   {
+    "name": "Rail-Fence-Love-Notes",
+    "repo": "https://github.com/amerkarim114-hab/Rail-Fence-Love-Notes",
+    "live": "https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/",
+    "description": "Rail Fence Love Notes: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim"
+   },
+   {
+    "name": "Salah-Compass",
+    "repo": "https://github.com/amerkarim114-hab/Salah-Compass",
+    "live": "https://amerkarim114-hab.github.io/Salah-Compass/",
+    "description": "Offline prayer times and qibla direction. Pure JS, tested against the Aladhan API."
+   },
+   {
+    "name": "BST-Visualizer",
+    "repo": "https://github.com/amerkarim888/BST-Visualizer",
+    "live": null,
+    "description": "Insert, search and delete numbers in a binary search tree and watch the tree redraw."
+   },
+   {
+    "name": "Chord-Fretboard-Guide",
+    "repo": "https://github.com/amerkarim888/Chord-Fretboard-Guide",
+    "live": null,
+    "description": "Pick a root note and a chord type and read the notes and the frets from low E to high e."
+   },
+   {
+    "name": "Coin-Flip",
+    "repo": "https://github.com/amerkarim888/Coin-Flip",
+    "live": null,
+    "description": "Flip a coin and read heads or tails."
+   },
+   {
+    "name": "Cupid-Arrow-Shoot",
+    "repo": "https://github.com/amerkarim888/Cupid-Arrow-Shoot",
+    "live": null,
+    "description": "Pink hearts drift across a pink to purple gradient with a white bow at the bottom and a Hits counter at the top."
+   },
+   {
+    "name": "Dijkstra-Graph-Visualizer",
+    "repo": "https://github.com/amerkarim888/Dijkstra-Graph-Visualizer",
+    "live": null,
+    "description": "Generate a random weighted graph, run Dijkstra and read the shortest path with its total cost."
+   },
+   {
+    "name": "Kasper-Template",
+    "repo": "https://github.com/amerkarim888/Kasper-Template",
+    "live": null,
+    "description": "> **Attribution.** The visual design of this page is the public *Kasper* template, published freely as a learning template. This repository is my own rebuild of it: the markup, sty"
+   },
+   {
+    "name": "Leon-Template",
+    "repo": "https://github.com/amerkarim888/Leon-Template",
+    "live": "https://eng-amer-karim.pages.dev/Leon-Template/index.html",
+    "description": "Leon-style minimal agency template rebuilt by Amer Karim with plain HTML, CSS and JavaScript."
+   }
+  ]
+ }
+}
