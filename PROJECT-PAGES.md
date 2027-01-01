@@ -1,16 +1,16 @@
 # صفحات المشاريع — Project pages manifest
 
-آخر تحديث: 2027-01-01 19:51 UTC
+آخر تحديث: 2027-01-01 19:54 UTC
 
 - إجمالي المشاريع في القائمة: **1266**
 - مشاريع لينكها كان بره الموقع (محتاجة صفحة): **767**
-- صفحات خلصت واتنشرت: **729**
-- فاضل: **38**
+- صفحات خلصت واتنشرت: **759**
+- فاضل: **8**
 
 الوصف في كل صفحة مأخوذ من مصدر المشروع نفسه (README أو وصف الريبو أو نص الصفحة)، والصورة من تشغيل المشروع.
-توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 293 · readme: 221 · html_desc: 172 · page_title: 1 · html_p: 42
+توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 297 · readme: 236 · html_desc: 176 · page_title: 2 · html_p: 48
 
-## المتبقي (38)
+## المتبقي (8)
 - Amer Karim Blendshape Studio — `https://amerkarim2.github.io/Amer-Karim-Blendshape-Studio/`
 - Amer Karim Expression Sampler — `https://amerkarim2.github.io/Amer-Karim-Expression-Sampler/`
 - Amer Karim Head Lab — `https://amerkarim2.github.io/Amer-Karim-Head-Lab/`
@@ -19,36 +19,6 @@
 - Amer-Karim-Space — `https://amerkarim114-hab.github.io/Amer-Karim-Space/`
 - City Drive — `https://city-drive-gules.vercel.app/`
 - orange-skies-study — `https://amerkarim114-hab.github.io/orange-skies-study/`
-- particle-text-lab — `https://amerkarim114-hab.github.io/particle-text-lab/`
-- physics lab — `https://github.com/amerkarimhamdy/physics-lab`
-- Pisano-Love-Loop — `https://amerkarim114-hab.github.io/Pisano-Love-Loop/`
-- pov-studio — `https://amerkarim114-hab.github.io/pov-studio/`
-- Prime-Spiral-Explorer — `https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/`
-- problem lab — `https://amerkarim996.github.io/problem-lab/`
-- Projectile Lab in 6 Languages — `https://projectile-lab-two.vercel.app/`
-- Projectile-Lab — `https://amerkarim114-hab.github.io/Projectile-Lab/`
-- Pulse — `https://amerkarim114-hab.github.io/Pulse/`
-- Rail-Fence-Love-Notes — `https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/`
-- Salah Compass | Eng Amer Karim — `https://salah-compass.vercel.app/`
-- Salah-Compass — `https://amerkarim114-hab.github.io/Salah-Compass/`
-- Secret-Letters-Cipher — `https://amerkarim114-hab.github.io/Secret-Letters-Cipher/`
-- selfie-frame — `https://amerkarim114-hab.github.io/selfie-frame/`
-- Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة — `https://amerkarim114-hab.github.io/senior-2027/`
-- Series-Sigma-Calculator — `https://amerkarim114-hab.github.io/Series-Sigma-Calculator/`
-- Snake Arena — `https://snake-arena-flax.vercel.app/`
-- solid cutting — `https://amerkarimhm.github.io/solid-cutting/`
-- Split-Bill — `https://amerkarim114-hab.github.io/Split-Bill/`
-- Stable-Hearts-Matcher — `https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/`
-- statics workshop — `https://amerkarimhm.github.io/statics-workshop/`
-- Study Sprint | سباق المذاكرة — `https://amerkarim114-hab.github.io/Study-Sprint/`
-- terminal-typing-lab — `https://amerkarim114-hab.github.io/terminal-typing-lab/`
-- Thanawiya-Lab — `https://amerkarim114-hab.github.io/Thanawiya-Lab/`
-- The Museum of Memories — `https://museum-of-memories-f8b7c6c774.vercel.app/`
-- Time-Capsule-Letter — `https://amerkarim114-hab.github.io/Time-Capsule-Letter/`
-- Two-Hearts-Affine-Cipher — `https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/`
-- wrapkit — `https://amerkarim2.github.io/wrapkit/`
-- دفعة الـ100% | منصة امتحانات الثانوية العامة — `https://amer-dafaa-100.vercel.app/`
-- رفع الفيديوهات — مرجع الرياضيات — `https://amer-math-video-upload.vercel.app/`
 
 ## كل المشاريع
 | # | المشروع | التصنيف | الصفحة | الحالة |
@@ -790,33 +760,33 @@
 | 735 | Moon-Phase-Anniversary | أدوات | [صفحة](/projects/Moon-Phase-Anniversary/) | خلص |
 | 736 | Morse-Heartbeat | قلوب وحب | [صفحة](/projects/Morse-Heartbeat/) | خلص |
 | 737 | orange-skies-study | أدوات | — | فاضل |
-| 738 | particle-text-lab | فن وحركة | — | فاضل |
-| 739 | physics lab | علوم ومحاكاة | — | فاضل |
-| 740 | Pisano-Love-Loop | قلوب وحب | — | فاضل |
-| 741 | pov-studio | أدوات | — | فاضل |
-| 742 | Prime-Spiral-Explorer | خوارزميات | — | فاضل |
-| 743 | problem lab | أدوات | — | فاضل |
-| 744 | Projectile Lab in 6 Languages | علوم ومحاكاة | — | فاضل |
-| 745 | Projectile-Lab | علوم ومحاكاة | — | فاضل |
-| 746 | Pulse | أدوات | — | فاضل |
-| 747 | Rail-Fence-Love-Notes | قلوب وحب | — | فاضل |
-| 748 | Salah Compass / Eng Amer Karim | أدوات | — | فاضل |
-| 749 | Salah-Compass | أدوات | — | فاضل |
-| 750 | Secret-Letters-Cipher | أدوات | — | فاضل |
-| 751 | selfie-frame | أدوات | — | فاضل |
-| 752 | Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة | أدوات | — | فاضل |
-| 753 | Series-Sigma-Calculator | أدوات | — | فاضل |
-| 754 | Snake Arena | ألعاب | — | فاضل |
-| 755 | solid cutting | أدوات | — | فاضل |
-| 756 | Split-Bill | أدوات | — | فاضل |
-| 757 | Stable-Hearts-Matcher | قلوب وحب | — | فاضل |
-| 758 | statics workshop | أدوات | — | فاضل |
-| 759 | Study Sprint / سباق المذاكرة | أدوات | — | فاضل |
-| 760 | terminal-typing-lab | أدوات | — | فاضل |
-| 761 | Thanawiya-Lab | أدوات | — | فاضل |
-| 762 | The Museum of Memories | أدوات | — | فاضل |
-| 763 | Time-Capsule-Letter | أدوات | — | فاضل |
-| 764 | Two-Hearts-Affine-Cipher | قلوب وحب | — | فاضل |
-| 765 | wrapkit | أدوات | — | فاضل |
-| 766 | دفعة الـ100% / منصة امتحانات الثانوية العامة | أدوات | — | فاضل |
-| 767 | رفع الفيديوهات — مرجع الرياضيات | أدوات | — | فاضل |
+| 738 | particle-text-lab | فن وحركة | [صفحة](/projects/particle-text-lab/) | خلص |
+| 739 | physics lab | علوم ومحاكاة | [صفحة](/projects/physics-lab/) | خلص |
+| 740 | Pisano-Love-Loop | قلوب وحب | [صفحة](/projects/Pisano-Love-Loop/) | خلص |
+| 741 | pov-studio | أدوات | [صفحة](/projects/pov-studio/) | خلص |
+| 742 | Prime-Spiral-Explorer | خوارزميات | [صفحة](/projects/Prime-Spiral-Explorer/) | خلص |
+| 743 | problem lab | أدوات | [صفحة](/projects/problem-lab/) | خلص |
+| 744 | Projectile Lab in 6 Languages | علوم ومحاكاة | [صفحة](/projects/projectile-lab-two/) | خلص |
+| 745 | Projectile-Lab | علوم ومحاكاة | [صفحة](/projects/Projectile-Lab/) | خلص |
+| 746 | Pulse | أدوات | [صفحة](/projects/Pulse/) | خلص |
+| 747 | Rail-Fence-Love-Notes | قلوب وحب | [صفحة](/projects/Rail-Fence-Love-Notes/) | خلص |
+| 748 | Salah Compass / Eng Amer Karim | أدوات | [صفحة](/projects/salah-compass/) | خلص |
+| 749 | Salah-Compass | أدوات | [صفحة](/projects/Salah-Compass-2/) | خلص |
+| 750 | Secret-Letters-Cipher | أدوات | [صفحة](/projects/Secret-Letters-Cipher/) | خلص |
+| 751 | selfie-frame | أدوات | [صفحة](/projects/selfie-frame/) | خلص |
+| 752 | Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة | أدوات | [صفحة](/projects/senior-2027/) | خلص |
+| 753 | Series-Sigma-Calculator | أدوات | [صفحة](/projects/Series-Sigma-Calculator/) | خلص |
+| 754 | Snake Arena | ألعاب | [صفحة](/projects/snake-arena-flax/) | خلص |
+| 755 | solid cutting | أدوات | [صفحة](/projects/solid-cutting/) | خلص |
+| 756 | Split-Bill | أدوات | [صفحة](/projects/Split-Bill/) | خلص |
+| 757 | Stable-Hearts-Matcher | قلوب وحب | [صفحة](/projects/Stable-Hearts-Matcher/) | خلص |
+| 758 | statics workshop | أدوات | [صفحة](/projects/statics-workshop/) | خلص |
+| 759 | Study Sprint / سباق المذاكرة | أدوات | [صفحة](/projects/Study-Sprint/) | خلص |
+| 760 | terminal-typing-lab | أدوات | [صفحة](/projects/terminal-typing-lab/) | خلص |
+| 761 | Thanawiya-Lab | أدوات | [صفحة](/projects/Thanawiya-Lab/) | خلص |
+| 762 | The Museum of Memories | أدوات | [صفحة](/projects/museum-of-memories-f8b7c6c774/) | خلص |
+| 763 | Time-Capsule-Letter | أدوات | [صفحة](/projects/Time-Capsule-Letter/) | خلص |
+| 764 | Two-Hearts-Affine-Cipher | قلوب وحب | [صفحة](/projects/Two-Hearts-Affine-Cipher/) | خلص |
+| 765 | wrapkit | أدوات | [صفحة](/projects/wrapkit/) | خلص |
+| 766 | دفعة الـ100% / منصة امتحانات الثانوية العامة | أدوات | [صفحة](/projects/amer-dafaa-100/) | خلص |
+| 767 | رفع الفيديوهات — مرجع الرياضيات | أدوات | [صفحة](/projects/amer-math-video-upload/) | خلص |
