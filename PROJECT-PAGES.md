@@ -1,94 +1,21 @@
 # صفحات المشاريع — Project pages manifest
 
-آخر تحديث: 2027-01-01 19:07 UTC
+آخر تحديث: 2027-01-01 19:12 UTC
 
 - إجمالي المشاريع في القائمة: **1266**
 - مشاريع لينكها كان بره الموقع (محتاجة صفحة): **767**
-- صفحات خلصت واتنشرت: **60**
-- فاضل: **707**
+- صفحات خلصت واتنشرت: **133**
+- فاضل: **634**
 
 الوصف في كل صفحة مأخوذ من مصدر المشروع نفسه (README أو وصف الريبو أو نص الصفحة)، والصورة من تشغيل المشروع.
-توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 29 · readme: 27 · html_desc: 3 · page_title: 1
+توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 62 · readme: 57 · html_desc: 8 · page_title: 1 · html_p: 5
 
-## المتبقي (707)
-- Amer Karim Algebra Project | مشروع الجبر - عامر كريم — `https://amer-karim-algebra-project.vercel.app/`
+## المتبقي (634)
 - Amer Karim Blendshape Studio — `https://amerkarim2.github.io/Amer-Karim-Blendshape-Studio/`
-- Amer Karim Calculus Project | مشروع التفاضل - عامر كريم — `https://amer-karim-calculus-project.vercel.app/`
-- amer karim english — `https://amerkarim2.github.io/amer-karim-english/`
 - Amer Karim Expression Sampler — `https://amerkarim2.github.io/Amer-Karim-Expression-Sampler/`
 - Amer Karim Head Lab — `https://amerkarim2.github.io/Amer-Karim-Head-Lab/`
 - Amer Karim Identity Sampler — `https://amerkarim2.github.io/Amer-Karim-Identity-Sampler/`
-- Amer Karim Kinematics Solver — `https://amer-karim-kinematics-solver.vercel.app/`
-- Amer Karim Maths Lab | معمل الرياضيات - عامر كريم — `https://amer-karim-maths-lab.vercel.app/`
-- Amer Karim Memory Lab — `https://amerkarimjs.github.io/Amer-Karim-Memory-Lab/`
 - Amer Karim Photo to Head — `https://amerkarim2.github.io/Amer-Karim-Photo-to-Head/`
-- Amer Karim Space Geometry Project | مشروع الهندسة الفراغية - عامر كريم — `https://amer-karim-space-geometry-project.vercel.app/`
-- Amer Karim Study Planner | Thanawiya exam schedule — `https://amer-karim-study-planner.vercel.app/`
-- Amer Karim Study Team — `https://github.com/amerkarim888/Amer-Karim-Study-Team`
-- Amer Karim Team Streak | سجل المذاكرة اليومي — `https://amer-karim-team-streak.vercel.app/`
-- Amer Karim Timed Quiz | تدريب على اختبار بوقت — `https://amer-karim-timed-quiz.vercel.app/`
-- Amer Karim | Student Engineer and Web Builder | CV — `https://amer-karim-cv.vercel.app/`
-- amer microsoft track — `https://amerkarim888.github.io/amer-microsoft-track/`
-- amer reading — `https://amerkarim888.github.io/amer-reading/`
-- amer studio — `https://amerkarim888.github.io/amer-studio/`
-- amer video library — `https://github.com/amerkarim2/amer-video-library`
-- Amer-Karim-AC-Circuits — `https://amerkarim09.github.io/Amer-Karim-AC-Circuits/`
-- Amer-Karim-AC-Circuits-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-AC-Circuits-Calculator/`
-- Amer-Karim-AC-Generator — `https://amerkarim996.github.io/Amer-Karim-AC-Generator/`
-- Amer-Karim-Acids-Bases-and-Salts — `https://amerkarimhm.github.io/Amer-Karim-Acids-Bases-and-Salts/`
-- Amer-Karim-Algebraic-Fractions — `https://amerkarimhamdy.github.io/Amer-Karim-Algebraic-Fractions/`
-- Amer-Karim-Alloy-Composition-and-Carat — `https://amerkarimhm.github.io/Amer-Karim-Alloy-Composition-and-Carat/`
-- Amer-Karim-Alternating-Current-and-RMS — `https://amerkarim09.github.io/Amer-Karim-Alternating-Current-and-RMS/`
-- Amer-Karim-Arc-and-Sector — `https://amerkarim8.github.io/Amer-Karim-Arc-and-Sector/`
-- Amer-Karim-Arrhenius-Activation-Energy — `https://amerkarim2.github.io/Amer-Karim-Arrhenius-Activation-Energy/`
-- Amer-Karim-Back-Titration — `https://amerkarim996.github.io/Amer-Karim-Back-Titration/`
-- Amer-Karim-Balancing-Equations-Lab — `https://amerkarimhamdy.github.io/Amer-Karim-Balancing-Equations-Lab/`
-- Amer-Karim-Barometer-and-Manometer — `https://amerkarim996.github.io/Amer-Karim-Barometer-and-Manometer/`
-- Amer-Karim-Barycentric-Coordinates — `https://amerkarim2.github.io/Amer-Karim-Barycentric-Coordinates/`
-- Amer-Karim-Beam-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Beam-Calculator/`
-- Amer-Karim-Bearing-Life — `https://amerkarim996.github.io/Amer-Karim-Bearing-Life/`
-- Amer-Karim-Belt-and-Pulley-Drives — `https://amerkarimhamdy.github.io/Amer-Karim-Belt-and-Pulley-Drives/`
-- Amer-Karim-Belt-Conveyor — `https://amerkarim09.github.io/Amer-Karim-Belt-Conveyor/`
-- Amer-Karim-Binary-Text-Converter — `https://amerkarimhamdy.github.io/Amer-Karim-Binary-Text-Converter/`
-- Amer-Karim-Binding-Energy — `https://amerkarimhm.github.io/Amer-Karim-Binding-Energy/`
-- Amer-Karim-Binomial-Counting — `https://amerkarim114-hab.github.io/Amer-Karim-Binomial-Counting/`
-- Amer-Karim-Binomial-Distribution — `https://amerkarimhm.github.io/Amer-Karim-Binomial-Distribution/`
-- Amer-Karim-Binomial-Expansion — `https://amerkarimhamdy.github.io/Amer-Karim-Binomial-Expansion/`
-- Amer-Karim-Bolt-Preload — `https://amerkarimhm.github.io/Amer-Karim-Bolt-Preload/`
-- Amer-Karim-Bond-Energy-and-Enthalpy — `https://amerkarim8.github.io/Amer-Karim-Bond-Energy-and-Enthalpy/`
-- Amer-Karim-Bond-Type — `https://amerkarim996.github.io/Amer-Karim-Bond-Type/`
-- Amer-Karim-Bounds-and-Estimation — `https://amerkarimhm.github.io/Amer-Karim-Bounds-and-Estimation/`
-- Amer-Karim-Box-Plots — `https://amerkarimhamdy.github.io/Amer-Karim-Box-Plots/`
-- Amer-Karim-Broken-Mirror — `https://amerkarim114-hab.github.io/Amer-Karim-Broken-Mirror/`
-- Amer-Karim-Buffer-Solutions — `https://amerkarim8.github.io/Amer-Karim-Buffer-Solutions/`
-- Amer-Karim-Buoyancy — `https://amerkarim8.github.io/Amer-Karim-Buoyancy/`
-- Amer-Karim-Cable-Sizing-and-Voltage-Drop — `https://amerkarim996.github.io/Amer-Karim-Cable-Sizing-and-Voltage-Drop/`
-- Amer-Karim-Capacitors — `https://amerkarim8.github.io/Amer-Karim-Capacitors/`
-- Amer-Karim-Carbonate-Decomposition-and-Mass-Loss — `https://amerkarim2.github.io/Amer-Karim-Carbonate-Decomposition-and-Mass-Loss/`
-- Amer-Karim-Cathode-Ray-Oscilloscope — `https://amerkarim996.github.io/Amer-Karim-Cathode-Ray-Oscilloscope/`
-- Amer-Karim-Centre-of-Gravity — `https://amerkarim8.github.io/Amer-Karim-Centre-of-Gravity/`
-- Amer-Karim-Chain-Drives — `https://amerkarim2.github.io/Amer-Karim-Chain-Drives/`
-- Amer-Karim-Chemical-Equilibrium — `https://amerkarimhamdy.github.io/Amer-Karim-Chemical-Equilibrium/`
-- Amer-Karim-Chromatography-and-Rf-Values — `https://amerkarim8.github.io/Amer-Karim-Chromatography-and-Rf-Values/`
-- Amer-Karim-Circle-Equation — `https://amerkarim09.github.io/Amer-Karim-Circle-Equation/`
-- Amer-Karim-Circle-Theorems — `https://amerkarim114-hab.github.io/Amer-Karim-Circle-Theorems/`
-- Amer-Karim-Circuit-Solver — `https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/`
-- Amer-Karim-Circular-Motion — `https://amerkarimhm.github.io/Amer-Karim-Circular-Motion/`
-- Amer-Karim-Circular-Motion-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Circular-Motion-Calculator/`
-- Amer-Karim-Clutch-Torque — `https://amerkarim8.github.io/Amer-Karim-Clutch-Torque/`
-- Amer-Karim-Cold-Cup — `https://amerkarim114-hab.github.io/Amer-Karim-Cold-Cup/`
-- Amer-Karim-Colligative-Properties — `https://amerkarim996.github.io/Amer-Karim-Colligative-Properties/`
-- Amer-Karim-Collisions-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/`
-- Amer-Karim-Column-Buckling — `https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/`
-- Amer-Karim-Combustion-Analysis — `https://amerkarimhamdy.github.io/Amer-Karim-Combustion-Analysis/`
-- Amer-Karim-Complex-Numbers — `https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/`
-- Amer-Karim-Concentration-Units-Converter — `https://amerkarim996.github.io/Amer-Karim-Concentration-Units-Converter/`
-- Amer-Karim-Concordant-Titres — `https://amerkarimhamdy.github.io/Amer-Karim-Concordant-Titres/`
-- Amer-Karim-Conic-Sections — `https://amerkarim09.github.io/Amer-Karim-Conic-Sections/`
-- Amer-Karim-Continued-Fractions — `https://amerkarim996.github.io/Amer-Karim-Continued-Fractions/`
-- Amer-Karim-Coordinate-Geometry — `https://amerkarim2.github.io/Amer-Karim-Coordinate-Geometry/`
-- Amer-Karim-Coordinate-Geometry-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Coordinate-Geometry-Calculator/`
-- Amer-Karim-Critical-Angle-and-TIR — `https://amerkarimhm.github.io/Amer-Karim-Critical-Angle-and-TIR/`
 - Amer-Karim-Cron-Explainer — `https://amerkarim114-hab.github.io/Amer-Karim-Cron-Explainer/`
 - Amer-Karim-Cumulative-Frequency-and-Ogive — `https://amerkarim09.github.io/Amer-Karim-Cumulative-Frequency-and-Ogive/`
 - Amer-Karim-Cutting-Speed-and-Feed — `https://amerkarimhamdy.github.io/Amer-Karim-Cutting-Speed-and-Feed/`
@@ -782,84 +709,84 @@
 | 58 | Amarthalk — Physics Platform | علوم ومحاكاة | [صفحة](/projects/amarthalk/) | خلص |
 | 59 | AMER // SPACE | أدوات | [صفحة](/projects/amer-space-game/) | خلص |
 | 60 | AMER Engineering Intelligence | أدوات | [صفحة](/projects/AMER-Engineering-Intelligence/) | خلص |
-| 61 | Amer Karim Algebra Project / مشروع الجبر - عامر كريم | أدوات | — | فاضل |
+| 61 | Amer Karim Algebra Project / مشروع الجبر - عامر كريم | أدوات | [صفحة](/projects/amer-karim-algebra-project/) | خلص |
 | 62 | Amer Karim Blendshape Studio | أدوات | — | فاضل |
-| 63 | Amer Karim Calculus Project / مشروع التفاضل - عامر كريم | أدوات | — | فاضل |
-| 64 | amer karim english | أدوات | — | فاضل |
+| 63 | Amer Karim Calculus Project / مشروع التفاضل - عامر كريم | أدوات | [صفحة](/projects/amer-karim-calculus-project/) | خلص |
+| 64 | amer karim english | أدوات | [صفحة](/projects/amer-karim-english/) | خلص |
 | 65 | Amer Karim Expression Sampler | أدوات | — | فاضل |
 | 66 | Amer Karim Head Lab | أدوات | — | فاضل |
 | 67 | Amer Karim Identity Sampler | أدوات | — | فاضل |
-| 68 | Amer Karim Kinematics Solver | أدوات | — | فاضل |
-| 69 | Amer Karim Maths Lab / معمل الرياضيات - عامر كريم | علوم ومحاكاة | — | فاضل |
-| 70 | Amer Karim Memory Lab | أدوات | — | فاضل |
+| 68 | Amer Karim Kinematics Solver | أدوات | [صفحة](/projects/amer-karim-kinematics-solver/) | خلص |
+| 69 | Amer Karim Maths Lab / معمل الرياضيات - عامر كريم | علوم ومحاكاة | [صفحة](/projects/amer-karim-maths-lab/) | خلص |
+| 70 | Amer Karim Memory Lab | أدوات | [صفحة](/projects/Amer-Karim-Memory-Lab/) | خلص |
 | 71 | Amer Karim Photo to Head | أدوات | — | فاضل |
-| 72 | Amer Karim Space Geometry Project / مشروع الهندسة الفراغية - عامر كريم | علوم ومحاكاة | — | فاضل |
-| 73 | Amer Karim Study Planner / Thanawiya exam schedule | أدوات | — | فاضل |
-| 74 | Amer Karim Study Team | أدوات | — | فاضل |
-| 75 | Amer Karim Team Streak / سجل المذاكرة اليومي | أدوات | — | فاضل |
-| 76 | Amer Karim Timed Quiz / تدريب على اختبار بوقت | ألعاب | — | فاضل |
-| 77 | Amer Karim / Student Engineer and Web Builder / CV | واجهات | — | فاضل |
-| 78 | amer microsoft track | أدوات | — | فاضل |
-| 79 | amer reading | أدوات | — | فاضل |
-| 80 | amer studio | أدوات | — | فاضل |
-| 81 | amer video library | أدوات | — | فاضل |
-| 82 | Amer-Karim-AC-Circuits | علوم ومحاكاة | — | فاضل |
-| 83 | Amer-Karim-AC-Circuits-Calculator | علوم ومحاكاة | — | فاضل |
-| 84 | Amer-Karim-AC-Generator | أدوات | — | فاضل |
-| 85 | Amer-Karim-Acids-Bases-and-Salts | أدوات | — | فاضل |
-| 86 | Amer-Karim-Algebraic-Fractions | أدوات | — | فاضل |
-| 87 | Amer-Karim-Alloy-Composition-and-Carat | أدوات | — | فاضل |
-| 88 | Amer-Karim-Alternating-Current-and-RMS | أدوات | — | فاضل |
-| 89 | Amer-Karim-Arc-and-Sector | أدوات | — | فاضل |
-| 90 | Amer-Karim-Arrhenius-Activation-Energy | أدوات | — | فاضل |
-| 91 | Amer-Karim-Back-Titration | علوم ومحاكاة | — | فاضل |
-| 92 | Amer-Karim-Balancing-Equations-Lab | أدوات | — | فاضل |
-| 93 | Amer-Karim-Barometer-and-Manometer | أدوات | — | فاضل |
-| 94 | Amer-Karim-Barycentric-Coordinates | أدوات | — | فاضل |
-| 95 | Amer-Karim-Beam-Calculator | أدوات | — | فاضل |
-| 96 | Amer-Karim-Bearing-Life | أدوات | — | فاضل |
-| 97 | Amer-Karim-Belt-and-Pulley-Drives | أدوات | — | فاضل |
-| 98 | Amer-Karim-Belt-Conveyor | أدوات | — | فاضل |
-| 99 | Amer-Karim-Binary-Text-Converter | خوارزميات | — | فاضل |
-| 100 | Amer-Karim-Binding-Energy | أدوات | — | فاضل |
-| 101 | Amer-Karim-Binomial-Counting | أدوات | — | فاضل |
-| 102 | Amer-Karim-Binomial-Distribution | أدوات | — | فاضل |
-| 103 | Amer-Karim-Binomial-Expansion | أدوات | — | فاضل |
-| 104 | Amer-Karim-Bolt-Preload | أدوات | — | فاضل |
-| 105 | Amer-Karim-Bond-Energy-and-Enthalpy | أدوات | — | فاضل |
-| 106 | Amer-Karim-Bond-Type | أدوات | — | فاضل |
-| 107 | Amer-Karim-Bounds-and-Estimation | أدوات | — | فاضل |
-| 108 | Amer-Karim-Box-Plots | أدوات | — | فاضل |
-| 109 | Amer-Karim-Broken-Mirror | أدوات | — | فاضل |
-| 110 | Amer-Karim-Buffer-Solutions | أدوات | — | فاضل |
-| 111 | Amer-Karim-Buoyancy | أدوات | — | فاضل |
-| 112 | Amer-Karim-Cable-Sizing-and-Voltage-Drop | أدوات | — | فاضل |
-| 113 | Amer-Karim-Capacitors | أدوات | — | فاضل |
-| 114 | Amer-Karim-Carbonate-Decomposition-and-Mass-Loss | أدوات | — | فاضل |
-| 115 | Amer-Karim-Cathode-Ray-Oscilloscope | أدوات | — | فاضل |
-| 116 | Amer-Karim-Centre-of-Gravity | علوم ومحاكاة | — | فاضل |
-| 117 | Amer-Karim-Chain-Drives | أدوات | — | فاضل |
-| 118 | Amer-Karim-Chemical-Equilibrium | علوم ومحاكاة | — | فاضل |
-| 119 | Amer-Karim-Chromatography-and-Rf-Values | خوارزميات | — | فاضل |
-| 120 | Amer-Karim-Circle-Equation | أدوات | — | فاضل |
-| 121 | Amer-Karim-Circle-Theorems | أدوات | — | فاضل |
-| 122 | Amer-Karim-Circuit-Solver | علوم ومحاكاة | — | فاضل |
-| 123 | Amer-Karim-Circular-Motion | أدوات | — | فاضل |
-| 124 | Amer-Karim-Circular-Motion-Calculator | أدوات | — | فاضل |
-| 125 | Amer-Karim-Clutch-Torque | أدوات | — | فاضل |
-| 126 | Amer-Karim-Cold-Cup | أدوات | — | فاضل |
-| 127 | Amer-Karim-Colligative-Properties | أدوات | — | فاضل |
-| 128 | Amer-Karim-Collisions-Calculator | أدوات | — | فاضل |
-| 129 | Amer-Karim-Column-Buckling | أدوات | — | فاضل |
-| 130 | Amer-Karim-Combustion-Analysis | أدوات | — | فاضل |
-| 131 | Amer-Karim-Complex-Numbers | أدوات | — | فاضل |
-| 132 | Amer-Karim-Concentration-Units-Converter | أدوات | — | فاضل |
-| 133 | Amer-Karim-Concordant-Titres | أدوات | — | فاضل |
-| 134 | Amer-Karim-Conic-Sections | أدوات | — | فاضل |
-| 135 | Amer-Karim-Continued-Fractions | أدوات | — | فاضل |
-| 136 | Amer-Karim-Coordinate-Geometry | علوم ومحاكاة | — | فاضل |
-| 137 | Amer-Karim-Coordinate-Geometry-Calculator | علوم ومحاكاة | — | فاضل |
-| 138 | Amer-Karim-Critical-Angle-and-TIR | أدوات | — | فاضل |
+| 72 | Amer Karim Space Geometry Project / مشروع الهندسة الفراغية - عامر كريم | علوم ومحاكاة | [صفحة](/projects/amer-karim-space-geometry-project/) | خلص |
+| 73 | Amer Karim Study Planner / Thanawiya exam schedule | أدوات | [صفحة](/projects/amer-karim-study-planner/) | خلص |
+| 74 | Amer Karim Study Team | أدوات | [صفحة](/projects/Amer-Karim-Study-Team/) | خلص |
+| 75 | Amer Karim Team Streak / سجل المذاكرة اليومي | أدوات | [صفحة](/projects/amer-karim-team-streak/) | خلص |
+| 76 | Amer Karim Timed Quiz / تدريب على اختبار بوقت | ألعاب | [صفحة](/projects/amer-karim-timed-quiz/) | خلص |
+| 77 | Amer Karim / Student Engineer and Web Builder / CV | واجهات | [صفحة](/projects/amer-karim-cv/) | خلص |
+| 78 | amer microsoft track | أدوات | [صفحة](/projects/amer-microsoft-track/) | خلص |
+| 79 | amer reading | أدوات | [صفحة](/projects/amer-reading/) | خلص |
+| 80 | amer studio | أدوات | [صفحة](/projects/amer-studio/) | خلص |
+| 81 | amer video library | أدوات | [صفحة](/projects/amer-video-library/) | خلص |
+| 82 | Amer-Karim-AC-Circuits | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-AC-Circuits/) | خلص |
+| 83 | Amer-Karim-AC-Circuits-Calculator | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-AC-Circuits-Calculator/) | خلص |
+| 84 | Amer-Karim-AC-Generator | أدوات | [صفحة](/projects/Amer-Karim-AC-Generator/) | خلص |
+| 85 | Amer-Karim-Acids-Bases-and-Salts | أدوات | [صفحة](/projects/Amer-Karim-Acids-Bases-and-Salts/) | خلص |
+| 86 | Amer-Karim-Algebraic-Fractions | أدوات | [صفحة](/projects/Amer-Karim-Algebraic-Fractions/) | خلص |
+| 87 | Amer-Karim-Alloy-Composition-and-Carat | أدوات | [صفحة](/projects/Amer-Karim-Alloy-Composition-and-Carat/) | خلص |
+| 88 | Amer-Karim-Alternating-Current-and-RMS | أدوات | [صفحة](/projects/Amer-Karim-Alternating-Current-and-RMS/) | خلص |
+| 89 | Amer-Karim-Arc-and-Sector | أدوات | [صفحة](/projects/Amer-Karim-Arc-and-Sector/) | خلص |
+| 90 | Amer-Karim-Arrhenius-Activation-Energy | أدوات | [صفحة](/projects/Amer-Karim-Arrhenius-Activation-Energy/) | خلص |
+| 91 | Amer-Karim-Back-Titration | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Back-Titration/) | خلص |
+| 92 | Amer-Karim-Balancing-Equations-Lab | أدوات | [صفحة](/projects/Amer-Karim-Balancing-Equations-Lab/) | خلص |
+| 93 | Amer-Karim-Barometer-and-Manometer | أدوات | [صفحة](/projects/Amer-Karim-Barometer-and-Manometer/) | خلص |
+| 94 | Amer-Karim-Barycentric-Coordinates | أدوات | [صفحة](/projects/Amer-Karim-Barycentric-Coordinates/) | خلص |
+| 95 | Amer-Karim-Beam-Calculator | أدوات | [صفحة](/projects/Amer-Karim-Beam-Calculator/) | خلص |
+| 96 | Amer-Karim-Bearing-Life | أدوات | [صفحة](/projects/Amer-Karim-Bearing-Life/) | خلص |
+| 97 | Amer-Karim-Belt-and-Pulley-Drives | أدوات | [صفحة](/projects/Amer-Karim-Belt-and-Pulley-Drives/) | خلص |
+| 98 | Amer-Karim-Belt-Conveyor | أدوات | [صفحة](/projects/Amer-Karim-Belt-Conveyor/) | خلص |
+| 99 | Amer-Karim-Binary-Text-Converter | خوارزميات | [صفحة](/projects/Amer-Karim-Binary-Text-Converter/) | خلص |
+| 100 | Amer-Karim-Binding-Energy | أدوات | [صفحة](/projects/Amer-Karim-Binding-Energy/) | خلص |
+| 101 | Amer-Karim-Binomial-Counting | أدوات | [صفحة](/projects/Amer-Karim-Binomial-Counting/) | خلص |
+| 102 | Amer-Karim-Binomial-Distribution | أدوات | [صفحة](/projects/Amer-Karim-Binomial-Distribution/) | خلص |
+| 103 | Amer-Karim-Binomial-Expansion | أدوات | [صفحة](/projects/Amer-Karim-Binomial-Expansion/) | خلص |
+| 104 | Amer-Karim-Bolt-Preload | أدوات | [صفحة](/projects/Amer-Karim-Bolt-Preload/) | خلص |
+| 105 | Amer-Karim-Bond-Energy-and-Enthalpy | أدوات | [صفحة](/projects/Amer-Karim-Bond-Energy-and-Enthalpy/) | خلص |
+| 106 | Amer-Karim-Bond-Type | أدوات | [صفحة](/projects/Amer-Karim-Bond-Type/) | خلص |
+| 107 | Amer-Karim-Bounds-and-Estimation | أدوات | [صفحة](/projects/Amer-Karim-Bounds-and-Estimation/) | خلص |
+| 108 | Amer-Karim-Box-Plots | أدوات | [صفحة](/projects/Amer-Karim-Box-Plots/) | خلص |
+| 109 | Amer-Karim-Broken-Mirror | أدوات | [صفحة](/projects/Amer-Karim-Broken-Mirror/) | خلص |
+| 110 | Amer-Karim-Buffer-Solutions | أدوات | [صفحة](/projects/Amer-Karim-Buffer-Solutions/) | خلص |
+| 111 | Amer-Karim-Buoyancy | أدوات | [صفحة](/projects/Amer-Karim-Buoyancy/) | خلص |
+| 112 | Amer-Karim-Cable-Sizing-and-Voltage-Drop | أدوات | [صفحة](/projects/Amer-Karim-Cable-Sizing-and-Voltage-Drop/) | خلص |
+| 113 | Amer-Karim-Capacitors | أدوات | [صفحة](/projects/Amer-Karim-Capacitors/) | خلص |
+| 114 | Amer-Karim-Carbonate-Decomposition-and-Mass-Loss | أدوات | [صفحة](/projects/Amer-Karim-Carbonate-Decomposition-and-Mass-Loss/) | خلص |
+| 115 | Amer-Karim-Cathode-Ray-Oscilloscope | أدوات | [صفحة](/projects/Amer-Karim-Cathode-Ray-Oscilloscope/) | خلص |
+| 116 | Amer-Karim-Centre-of-Gravity | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Centre-of-Gravity/) | خلص |
+| 117 | Amer-Karim-Chain-Drives | أدوات | [صفحة](/projects/Amer-Karim-Chain-Drives/) | خلص |
+| 118 | Amer-Karim-Chemical-Equilibrium | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Chemical-Equilibrium/) | خلص |
+| 119 | Amer-Karim-Chromatography-and-Rf-Values | خوارزميات | [صفحة](/projects/Amer-Karim-Chromatography-and-Rf-Values/) | خلص |
+| 120 | Amer-Karim-Circle-Equation | أدوات | [صفحة](/projects/Amer-Karim-Circle-Equation/) | خلص |
+| 121 | Amer-Karim-Circle-Theorems | أدوات | [صفحة](/projects/Amer-Karim-Circle-Theorems/) | خلص |
+| 122 | Amer-Karim-Circuit-Solver | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Circuit-Solver/) | خلص |
+| 123 | Amer-Karim-Circular-Motion | أدوات | [صفحة](/projects/Amer-Karim-Circular-Motion/) | خلص |
+| 124 | Amer-Karim-Circular-Motion-Calculator | أدوات | [صفحة](/projects/Amer-Karim-Circular-Motion-Calculator/) | خلص |
+| 125 | Amer-Karim-Clutch-Torque | أدوات | [صفحة](/projects/Amer-Karim-Clutch-Torque/) | خلص |
+| 126 | Amer-Karim-Cold-Cup | أدوات | [صفحة](/projects/Amer-Karim-Cold-Cup/) | خلص |
+| 127 | Amer-Karim-Colligative-Properties | أدوات | [صفحة](/projects/Amer-Karim-Colligative-Properties/) | خلص |
+| 128 | Amer-Karim-Collisions-Calculator | أدوات | [صفحة](/projects/Amer-Karim-Collisions-Calculator/) | خلص |
+| 129 | Amer-Karim-Column-Buckling | أدوات | [صفحة](/projects/Amer-Karim-Column-Buckling/) | خلص |
+| 130 | Amer-Karim-Combustion-Analysis | أدوات | [صفحة](/projects/Amer-Karim-Combustion-Analysis/) | خلص |
+| 131 | Amer-Karim-Complex-Numbers | أدوات | [صفحة](/projects/Amer-Karim-Complex-Numbers/) | خلص |
+| 132 | Amer-Karim-Concentration-Units-Converter | أدوات | [صفحة](/projects/Amer-Karim-Concentration-Units-Converter/) | خلص |
+| 133 | Amer-Karim-Concordant-Titres | أدوات | [صفحة](/projects/Amer-Karim-Concordant-Titres/) | خلص |
+| 134 | Amer-Karim-Conic-Sections | أدوات | [صفحة](/projects/Amer-Karim-Conic-Sections/) | خلص |
+| 135 | Amer-Karim-Continued-Fractions | أدوات | [صفحة](/projects/Amer-Karim-Continued-Fractions/) | خلص |
+| 136 | Amer-Karim-Coordinate-Geometry | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Coordinate-Geometry/) | خلص |
+| 137 | Amer-Karim-Coordinate-Geometry-Calculator | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Coordinate-Geometry-Calculator/) | خلص |
+| 138 | Amer-Karim-Critical-Angle-and-TIR | أدوات | [صفحة](/projects/Amer-Karim-Critical-Angle-and-TIR/) | خلص |
 | 139 | Amer-Karim-Cron-Explainer | أدوات | — | فاضل |
 | 140 | Amer-Karim-Cumulative-Frequency-and-Ogive | أدوات | — | فاضل |
 | 141 | Amer-Karim-Cutting-Speed-and-Feed | أدوات | — | فاضل |

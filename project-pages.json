@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:07:25.502Z",
+ "updated": "2027-01-01T19:12:01.701Z",
  "total": 1266,
  "needs": 767,
  "done": [
@@ -62,20 +62,13 @@
   "algebra-workshop",
   "amarthalk",
   "amer-space-game",
-  "AMER-Engineering-Intelligence"
- ],
- "left": [
+  "AMER-Engineering-Intelligence",
   "amer-karim-algebra-project",
-  "Amer-Karim-Blendshape-Studio",
   "amer-karim-calculus-project",
   "amer-karim-english",
-  "Amer-Karim-Expression-Sampler",
-  "Amer-Karim-Head-Lab",
-  "Amer-Karim-Identity-Sampler",
   "amer-karim-kinematics-solver",
   "amer-karim-maths-lab",
   "Amer-Karim-Memory-Lab",
-  "Amer-Karim-Photo-to-Head",
   "amer-karim-space-geometry-project",
   "amer-karim-study-planner",
   "Amer-Karim-Study-Team",
@@ -142,7 +135,14 @@
   "Amer-Karim-Continued-Fractions",
   "Amer-Karim-Coordinate-Geometry",
   "Amer-Karim-Coordinate-Geometry-Calculator",
-  "Amer-Karim-Critical-Angle-and-TIR",
+  "Amer-Karim-Critical-Angle-and-TIR"
+ ],
+ "left": [
+  "Amer-Karim-Blendshape-Studio",
+  "Amer-Karim-Expression-Sampler",
+  "Amer-Karim-Head-Lab",
+  "Amer-Karim-Identity-Sampler",
+  "Amer-Karim-Photo-to-Head",
   "Amer-Karim-Cron-Explainer",
   "Amer-Karim-Cumulative-Frequency-and-Ogive",
   "Amer-Karim-Cutting-Speed-and-Feed",

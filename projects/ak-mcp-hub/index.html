@@ -29,6 +29,8 @@ main.wrap{padding-top:26px;padding-bottom:60px}
 .prj-meta{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
 .prj-meta li{background:var(--card);border:1px solid var(--ln);border-radius:999px;padding:7px 15px;font-size:13.5px;color:var(--mut);max-width:100%;overflow-wrap:anywhere}
 .prj-meta b{color:var(--tx)}
+#nav .mnav{display:none}
+@media(max-width:760px){#nav{display:flex;gap:4px}#nav a{padding:5px 9px;font-size:14px}#nav a:not(.mnav){display:none}}
 .prj-shot{margin:26px 0 0;border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;background:var(--card);line-height:0}
 .prj-shot img{display:block;width:100%;height:auto}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
@@ -44,7 +46,7 @@ main.wrap{padding-top:26px;padding-bottom:60px}
 <body>
 <header class="top">
 <a class="brand" href="https://eng-amer-karim.pages.dev/" aria-label="عامر كريم — الموقع الشخصي"><span class="logo"><img src="/assets/opt/9-amer-264.webp" alt="عامر كريم" width="36" height="36" decoding="async"></span><span>عامر كريم</span></a>
-<nav id="nav" aria-label="التنقل الرئيسي"><a href="https://eng-amer-karim.pages.dev/">الرئيسية</a><a href="/projects.html">كل المشاريع</a><a href="https://eng-amer-karim.pages.dev/#contact">تواصل</a></nav>
+<nav id="nav" aria-label="التنقل الرئيسي"><a href="https://eng-amer-karim.pages.dev/">الرئيسية</a><a href="/projects.html">كل المشاريع</a><a href="https://eng-amer-karim.pages.dev/#contact">تواصل</a><a class="mnav" href="/projects.html">المشاريع</a></nav>
 </header>
 <main class="wrap">
 <p class="hello">مشروع من مشاريع عامر كريم</p>
