@@ -1,16 +1,16 @@
 # صفحات المشاريع — Project pages manifest
 
-آخر تحديث: 2027-01-01 19:49 UTC
+آخر تحديث: 2027-01-01 19:51 UTC
 
 - إجمالي المشاريع في القائمة: **1266**
 - مشاريع لينكها كان بره الموقع (محتاجة صفحة): **767**
-- صفحات خلصت واتنشرت: **691**
-- فاضل: **76**
+- صفحات خلصت واتنشرت: **729**
+- فاضل: **38**
 
 الوصف في كل صفحة مأخوذ من مصدر المشروع نفسه (README أو وصف الريبو أو نص الصفحة)، والصورة من تشغيل المشروع.
-توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 283 · readme: 203 · html_desc: 166 · page_title: 1 · html_p: 38
+توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 293 · readme: 221 · html_desc: 172 · page_title: 1 · html_p: 42
 
-## المتبقي (76)
+## المتبقي (38)
 - Amer Karim Blendshape Studio — `https://amerkarim2.github.io/Amer-Karim-Blendshape-Studio/`
 - Amer Karim Expression Sampler — `https://amerkarim2.github.io/Amer-Karim-Expression-Sampler/`
 - Amer Karim Head Lab — `https://amerkarim2.github.io/Amer-Karim-Head-Lab/`
@@ -18,44 +18,6 @@
 - Amer Karim Photo to Head — `https://amerkarim2.github.io/Amer-Karim-Photo-to-Head/`
 - Amer-Karim-Space — `https://amerkarim114-hab.github.io/Amer-Karim-Space/`
 - City Drive — `https://city-drive-gules.vercel.app/`
-- Eng Amer Karim Wensh — `https://amerkarimhm.github.io/Eng-Amer-Karim-Wensh/`
-- Eng Amer Karim Wisal — `https://amerkarimhm.github.io/Eng-Amer-Karim-Wisal/`
-- Eng Amer Karim Yaraat — `https://amerkarim09.github.io/Eng-Amer-Karim-Yaraat/`
-- Eng Amer Karim Zakat — `https://amerkarimhm.github.io/Eng-Amer-Karim-Zakat/`
-- Eng Amer Karim Zakhrafa — `https://amerkarimhm.github.io/Eng-Amer-Karim-Zakhrafa/`
-- Eng Amer Karim Zalzal — `https://amerkarimhm.github.io/Eng-Amer-Karim-Zalzal/`
-- Eng Amer Karim Zaman — `https://amerkarimhamdy.github.io/Eng-Amer-Karim-Zaman/`
-- Eng Amer Karim Zekra — `https://amerkarim09.github.io/Eng-Amer-Karim-Zekra/`
-- Eng Amer Karim Zugag — `https://amerkarimhm.github.io/Eng-Amer-Karim-Zugag/`
-- eng amer mini demos — `https://github.com/amerkarim888/eng-amer-mini-demos`
-- eng amer productivity — `https://github.com/amerkarim888/eng-amer-productivity`
-- eng amer simulations — `https://github.com/amerkarim888/eng-amer-simulations`
-- eng amer tools — `https://github.com/amerkarim888/eng-amer-tools`
-- Eng-Amer-Karim-Portfolio — `https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/`
-- Eng. Amer Karim | بشمهندس عامر كريم | الموقع الشخصي — `https://eng-amer-karim.pages.dev/`
-- Flash-Recall — `https://amerkarim114-hab.github.io/Flash-Recall/`
-- fleet — `https://amerkarim2.github.io/fleet/`
-- for-mariam-m4t8w3 — `https://amerkarim114-hab.github.io/for-mariam-m4t8w3/`
-- for-mariam-q7k2x9 — `https://amerkarim114-hab.github.io/for-mariam-q7k2x9/`
-- Friction-Inclined-Plane-Lab — `https://amerkarim114-hab.github.io/Friction-Inclined-Plane-Lab/`
-- gallery — `https://github.com/amerkarim888/gallery`
-- Golden-Rose-Spiral — `https://amerkarim114-hab.github.io/Golden-Rose-Spiral/`
-- grammar lab — `https://github.com/amerkarim09/grammar-lab`
-- Habit-Streak — `https://amerkarim114-hab.github.io/Habit-Streak/`
-- hadithi — `https://amerkarim888.github.io/hadithi/`
-- hayati — `https://amerkarimhm.github.io/hayati/`
-- Heart-Text-Plotter — `https://amerkarim114-hab.github.io/Heart-Text-Plotter/`
-- last-minute-pov — `https://amerkarim114-hab.github.io/last-minute-pov/`
-- Linear-Programming-Solver — `https://amerkarim114-hab.github.io/Linear-Programming-Solver/`
-- Loop — `https://social-platform-puce.vercel.app/`
-- Lumina Amer Museum — Curated by Amer Karim — `https://lumina-amer.pages.dev/`
-- masar — `https://amerkarim888.github.io/masar/`
-- math lab — `https://github.com/amerkarim8/math-lab`
-- medad — `https://amerkarim888.github.io/medad/`
-- Mistake-Notebook — `https://amerkarim114-hab.github.io/Mistake-Notebook/`
-- mo3eedak ak — `https://amerkarimhm.github.io/mo3eedak-ak/`
-- Moon-Phase-Anniversary — `https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/`
-- Morse-Heartbeat — `https://amerkarim114-hab.github.io/Morse-Heartbeat/`
 - orange-skies-study — `https://amerkarim114-hab.github.io/orange-skies-study/`
 - particle-text-lab — `https://amerkarim114-hab.github.io/particle-text-lab/`
 - physics lab — `https://github.com/amerkarimhamdy/physics-lab`
@@ -789,44 +751,44 @@
 | 696 | Eng Amer Karim Wasfa | أدوات | [صفحة](/projects/Eng-Amer-Karim-Wasfa/) | خلص |
 | 697 | Eng Amer Karim Wasl | أدوات | [صفحة](/projects/Eng-Amer-Karim-Wasl/) | خلص |
 | 698 | Eng Amer Karim Wazn | أدوات | [صفحة](/projects/Eng-Amer-Karim-Wazn/) | خلص |
-| 699 | Eng Amer Karim Wensh | أدوات | — | فاضل |
-| 700 | Eng Amer Karim Wisal | أدوات | — | فاضل |
-| 701 | Eng Amer Karim Yaraat | أدوات | — | فاضل |
-| 702 | Eng Amer Karim Zakat | أدوات | — | فاضل |
-| 703 | Eng Amer Karim Zakhrafa | أدوات | — | فاضل |
-| 704 | Eng Amer Karim Zalzal | أدوات | — | فاضل |
-| 705 | Eng Amer Karim Zaman | أدوات | — | فاضل |
-| 706 | Eng Amer Karim Zekra | أدوات | — | فاضل |
-| 707 | Eng Amer Karim Zugag | أدوات | — | فاضل |
-| 708 | eng amer mini demos | أدوات | — | فاضل |
-| 709 | eng amer productivity | أدوات | — | فاضل |
-| 710 | eng amer simulations | أدوات | — | فاضل |
-| 711 | eng amer tools | أدوات | — | فاضل |
-| 712 | Eng-Amer-Karim-Portfolio | أدوات | — | فاضل |
-| 713 | Eng. Amer Karim / بشمهندس عامر كريم / الموقع الشخصي | أدوات | — | فاضل |
-| 714 | Flash-Recall | أدوات | — | فاضل |
-| 715 | fleet | أدوات | — | فاضل |
-| 716 | for-mariam-m4t8w3 | أدوات | — | فاضل |
-| 717 | for-mariam-q7k2x9 | أدوات | — | فاضل |
-| 718 | Friction-Inclined-Plane-Lab | أدوات | — | فاضل |
-| 719 | gallery | أدوات | — | فاضل |
-| 720 | Golden-Rose-Spiral | قلوب وحب | — | فاضل |
-| 721 | grammar lab | أدوات | — | فاضل |
-| 722 | Habit-Streak | أدوات | — | فاضل |
-| 723 | hadithi | أدوات | — | فاضل |
-| 724 | hayati | أدوات | — | فاضل |
-| 725 | Heart-Text-Plotter | قلوب وحب | — | فاضل |
-| 726 | last-minute-pov | أدوات | — | فاضل |
-| 727 | Linear-Programming-Solver | أدوات | — | فاضل |
-| 728 | Loop | أدوات | — | فاضل |
-| 729 | Lumina Amer Museum — Curated by Amer Karim | أدوات | — | فاضل |
-| 730 | masar | أدوات | — | فاضل |
-| 731 | math lab | علوم ومحاكاة | — | فاضل |
-| 732 | medad | أدوات | — | فاضل |
-| 733 | Mistake-Notebook | أدوات | — | فاضل |
-| 734 | mo3eedak ak | أدوات | — | فاضل |
-| 735 | Moon-Phase-Anniversary | أدوات | — | فاضل |
-| 736 | Morse-Heartbeat | قلوب وحب | — | فاضل |
+| 699 | Eng Amer Karim Wensh | أدوات | [صفحة](/projects/Eng-Amer-Karim-Wensh/) | خلص |
+| 700 | Eng Amer Karim Wisal | أدوات | [صفحة](/projects/Eng-Amer-Karim-Wisal/) | خلص |
+| 701 | Eng Amer Karim Yaraat | أدوات | [صفحة](/projects/Eng-Amer-Karim-Yaraat/) | خلص |
+| 702 | Eng Amer Karim Zakat | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zakat/) | خلص |
+| 703 | Eng Amer Karim Zakhrafa | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zakhrafa/) | خلص |
+| 704 | Eng Amer Karim Zalzal | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zalzal/) | خلص |
+| 705 | Eng Amer Karim Zaman | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zaman/) | خلص |
+| 706 | Eng Amer Karim Zekra | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zekra/) | خلص |
+| 707 | Eng Amer Karim Zugag | أدوات | [صفحة](/projects/Eng-Amer-Karim-Zugag/) | خلص |
+| 708 | eng amer mini demos | أدوات | [صفحة](/projects/eng-amer-mini-demos/) | خلص |
+| 709 | eng amer productivity | أدوات | [صفحة](/projects/eng-amer-productivity/) | خلص |
+| 710 | eng amer simulations | أدوات | [صفحة](/projects/eng-amer-simulations/) | خلص |
+| 711 | eng amer tools | أدوات | [صفحة](/projects/eng-amer-tools/) | خلص |
+| 712 | Eng-Amer-Karim-Portfolio | أدوات | [صفحة](/projects/Eng-Amer-Karim-Portfolio/) | خلص |
+| 713 | Eng. Amer Karim / بشمهندس عامر كريم / الموقع الشخصي | أدوات | [صفحة](/projects/eng-amer-karim/) | خلص |
+| 714 | Flash-Recall | أدوات | [صفحة](/projects/Flash-Recall/) | خلص |
+| 715 | fleet | أدوات | [صفحة](/projects/fleet/) | خلص |
+| 716 | for-mariam-m4t8w3 | أدوات | [صفحة](/projects/for-mariam-m4t8w3/) | خلص |
+| 717 | for-mariam-q7k2x9 | أدوات | [صفحة](/projects/for-mariam-q7k2x9/) | خلص |
+| 718 | Friction-Inclined-Plane-Lab | أدوات | [صفحة](/projects/Friction-Inclined-Plane-Lab/) | خلص |
+| 719 | gallery | أدوات | [صفحة](/projects/gallery/) | خلص |
+| 720 | Golden-Rose-Spiral | قلوب وحب | [صفحة](/projects/Golden-Rose-Spiral/) | خلص |
+| 721 | grammar lab | أدوات | [صفحة](/projects/grammar-lab/) | خلص |
+| 722 | Habit-Streak | أدوات | [صفحة](/projects/Habit-Streak/) | خلص |
+| 723 | hadithi | أدوات | [صفحة](/projects/hadithi/) | خلص |
+| 724 | hayati | أدوات | [صفحة](/projects/hayati/) | خلص |
+| 725 | Heart-Text-Plotter | قلوب وحب | [صفحة](/projects/Heart-Text-Plotter/) | خلص |
+| 726 | last-minute-pov | أدوات | [صفحة](/projects/last-minute-pov/) | خلص |
+| 727 | Linear-Programming-Solver | أدوات | [صفحة](/projects/Linear-Programming-Solver/) | خلص |
+| 728 | Loop | أدوات | [صفحة](/projects/social-platform-puce/) | خلص |
+| 729 | Lumina Amer Museum — Curated by Amer Karim | أدوات | [صفحة](/projects/lumina-amer/) | خلص |
+| 730 | masar | أدوات | [صفحة](/projects/masar/) | خلص |
+| 731 | math lab | علوم ومحاكاة | [صفحة](/projects/math-lab/) | خلص |
+| 732 | medad | أدوات | [صفحة](/projects/medad/) | خلص |
+| 733 | Mistake-Notebook | أدوات | [صفحة](/projects/Mistake-Notebook/) | خلص |
+| 734 | mo3eedak ak | أدوات | [صفحة](/projects/mo3eedak-ak/) | خلص |
+| 735 | Moon-Phase-Anniversary | أدوات | [صفحة](/projects/Moon-Phase-Anniversary/) | خلص |
+| 736 | Morse-Heartbeat | قلوب وحب | [صفحة](/projects/Morse-Heartbeat/) | خلص |
 | 737 | orange-skies-study | أدوات | — | فاضل |
 | 738 | particle-text-lab | فن وحركة | — | فاضل |
 | 739 | physics lab | علوم ومحاكاة | — | فاضل |
