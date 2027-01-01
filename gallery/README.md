@@ -1,12 +1,12 @@
 # المعرض المركزي — Central Gallery (preview build)
 
-Built for eng-amer-karim.vercel.app, section 5 of Amer's plan. Not deployed: Vercel is
+Built for eng-amer-karim.pages.dev, section 5 of Amer's plan. Not deployed: Vercel is
 currently refusing new deployments with a step-up challenge (403, no challenge URL).
 
 ## What this is
 
 A static folder. Drop it into the site repo (Codewithayansh-Rebuilds) at `/gallery/`
-and it serves at https://eng-amer-karim.vercel.app/gallery/ with no build step and no
+and it serves at https://eng-amer-karim.pages.dev/gallery/ with no build step and no
 change to any existing page.
 
 - `index.html` — the gallery: 8 categories, search, one card per project.

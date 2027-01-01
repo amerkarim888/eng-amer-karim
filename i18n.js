@@ -157,7 +157,7 @@ var EAK_I18N={
  "ألعاب وتجارب علمية وأدوات وتصميمات وخوارزميات، كل واحد صفحة شغالة بذاتها.": "Games, science experiments, tools, designs and algorithms, each one a working page of its own.",
  "30 نوفمبر 2026": "November 30, 2026",
  "الموقع نزل بدومينه": "The site launched on its domain",
- "كل المشاريع اتجمعت في مكان واحد على eng-amer-karim.vercel.app.": "All the projects gathered in one place on eng-amer-karim.vercel.app.",
+ "كل المشاريع اتجمعت في مكان واحد على eng-amer-karim.pages.dev.": "All the projects gathered in one place on eng-amer-karim.pages.dev.",
  "الموقع اتسجل في جوجل": "The site was registered with Google",
  "خريطة الموقع اتبعتت في Google Search Console.": "The sitemap was submitted to Google Search Console.",
  "15 مشروع علمي ثلاثي الأبعاد اتطوّروا": "15 3D science projects were upgraded",

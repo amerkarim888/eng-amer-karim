@@ -47,4 +47,4 @@ g++ -std=c++17 -O2 main.cpp -o app -pthread && ./app          # متحركة
 ```
 
 ---
-Eng Amer Karim — https://eng-amer-karim.vercel.app
+Eng Amer Karim — https://eng-amer-karim.pages.dev

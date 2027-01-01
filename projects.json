@@ -1,5 +1,5 @@
 {
- "site": "https://eng-amer-karim.vercel.app",
+ "site": "https://eng-amer-karim.pages.dev",
  "person": {
   "name": "Eng. Amer Karim",
   "alternateName": [
@@ -23,3021 +23,3021 @@
  "projects": [
   {
    "name": "2048",
-   "url": "https://eng-amer-karim.vercel.app/2048-Game/",
+   "url": "https://eng-amer-karim.pages.dev/2048-Game/",
    "description": "A 4x4 grid of sliding number tiles where the arrow keys merge matching tiles and add to a running score.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Horizontal Accordion",
-   "url": "https://eng-amer-karim.vercel.app/Accordion-Cards-Horizontal/",
+   "url": "https://eng-amer-karim.pages.dev/Accordion-Cards-Horizontal/",
    "description": "Four tall coloured cards labelled Design, Code, Test and Ship standing side by side on a dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Accordion FAQ",
-   "url": "https://eng-amer-karim.vercel.app/Accordion-FAQ/",
+   "url": "https://eng-amer-karim.pages.dev/Accordion-FAQ/",
    "description": "Four questions with their answers about the site and its code.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Age Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Age-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Age-Calculator/",
    "description": "Enter a birth date and read the age back in years, months and days.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Air Hockey",
-   "url": "https://eng-amer-karim.vercel.app/Air-Hockey/",
+   "url": "https://eng-amer-karim.pages.dev/Air-Hockey/",
    "description": "An air hockey rink with a red paddle at the bottom, a yellow opponent paddle, a ball and a scoreboard.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Anagram and Word Unscrambler",
-   "url": "https://eng-amer-karim.vercel.app/Anagram-Finder/",
+   "url": "https://eng-amer-karim.pages.dev/Anagram-Finder/",
    "description": "Type letters and find every English word that can be made from them, grouped by length.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Analog Clock",
-   "url": "https://eng-amer-karim.vercel.app/Analog-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Analog-Clock/",
    "description": "A dark clock face with a glowing blue rim, white hour and minute hands and a red second hand showing the live time.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Birthday Cake",
-   "url": "https://eng-amer-karim.vercel.app/Animated-Birthday-Cake/",
+   "url": "https://eng-amer-karim.pages.dev/Animated-Birthday-Cake/",
    "description": "A pink page with a three-tier birthday cake whose candles light up and a happy birthday message that fades in, with a Replay button and a hint to click the flames to blow them out.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Birthday Gift",
-   "url": "https://eng-amer-karim.vercel.app/Animated-Birthday-Gift/",
+   "url": "https://eng-amer-karim.pages.dev/Animated-Birthday-Gift/",
    "description": "A pink card scene with balloons, a smiling face and Happy Birthday lettering, where the Open your gift button opens a gift box and a card reading Happy Birthday! To: Lovie.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Tab Indicator",
-   "url": "https://eng-amer-karim.vercel.app/Animated-Tab-Indicator/",
+   "url": "https://eng-amer-karim.pages.dev/Animated-Tab-Indicator/",
    "description": "A dark page with a Home, Work, About and Contact tab bar where a purple pill slides to whichever tab you click.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Archery Target",
-   "url": "https://eng-amer-karim.vercel.app/Archery-Target/",
+   "url": "https://eng-amer-karim.pages.dev/Archery-Target/",
    "description": "A green field with a five-ring target; clicking it fires an arrow and adds the ring",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Aspect Ratio Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Aspect-Ratio-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Aspect-Ratio-Calculator/",
    "description": "Enter a width and height and get the ratio plus the matching new width at that ratio.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Asteroids Lite",
-   "url": "https://eng-amer-karim.vercel.app/Asteroids-Lite/",
+   "url": "https://eng-amer-karim.pages.dev/Asteroids-Lite/",
    "description": "White outlined asteroids drift across a black screen around a small triangle ship.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bohr Atom Model",
-   "url": "https://eng-amer-karim.vercel.app/Atom-Bohr-Model/",
+   "url": "https://eng-amer-karim.pages.dev/Atom-Bohr-Model/",
    "description": "A red nucleus with cyan electrons circling it on three rings, with a caption that says click to change the electron count.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Aurora Background",
-   "url": "https://eng-amer-karim.vercel.app/Aurora-Background/",
+   "url": "https://eng-amer-karim.pages.dev/Aurora-Background/",
    "description": "An animated northern lights sky: green and violet ribbons ripple across a field of stars above the title Northern Lights.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bmi Calculator",
-   "url": "https://eng-amer-karim.vercel.app/BMI-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/BMI-Calculator/",
    "description": "Enter height in centimetres and weight in kilograms and read the BMI number with its category.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Binary Search Tree Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/BST-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/BST-Visualizer/",
    "description": "Insert, search and delete numbers in a binary search tree and watch the tree redraw.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Balloon Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Balloon-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Balloon-Hearts/",
    "description": "Heart-shaped balloons in pink and red drift upward on strings against a pale blue sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Bar Chart",
-   "url": "https://eng-amer-karim.vercel.app/Bar-Chart-Animated/",
+   "url": "https://eng-amer-karim.pages.dev/Bar-Chart-Animated/",
    "description": "A dark card where six gradient bars labelled J F M A M J grow in one after another.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Equalizer Loader",
-   "url": "https://eng-amer-karim.vercel.app/Bar-Equalizer-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Bar-Equalizer-Loader/",
    "description": "Five purple bars bouncing up and down in the middle of a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Battleship vs Computer",
-   "url": "https://eng-amer-karim.vercel.app/Battleship-vs-AI/",
+   "url": "https://eng-amer-karim.pages.dev/Battleship-vs-AI/",
    "description": "A Battleship game against the computer on two 10x10 grids: you fire by clicking the enemy waters, it fires back and reports each shot, with New game and Reshuffle my ships buttons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Binary Clock",
-   "url": "https://eng-amer-karim.vercel.app/Binary-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Binary-Clock/",
    "description": "A grid of green and grey dots that spells out the current time in binary, with the digital time underneath.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Binary Converter",
-   "url": "https://eng-amer-karim.vercel.app/Binary-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Binary-Converter/",
    "description": "Type a decimal number and read it back in binary, octal and hexadecimal.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Number Base Converter and Bitwise Lab",
-   "url": "https://eng-amer-karim.vercel.app/Binary-Hex-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Binary-Hex-Converter/",
    "description": "Convert numbers between binary, octal, decimal and hexadecimal, edit single bits by clicking them, and try AND, OR and XOR on them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Binary Search Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Binary-Search-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Binary-Search-Visualizer/",
    "description": "A sorted array of numbers with Size and Target boxes and Binary search, Linear search and New array buttons that print how many comparisons the search took, beside a guess-my-number panel.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Growing Tree",
-   "url": "https://eng-amer-karim.vercel.app/Binary-Tree-Growth/",
+   "url": "https://eng-amer-karim.pages.dev/Binary-Tree-Growth/",
    "description": "An orange tree of straight branches growing upward from the bottom of a dark screen.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bird Pair Dance",
-   "url": "https://eng-amer-karim.vercel.app/Bird-Pair-Dance/",
+   "url": "https://eng-amer-karim.pages.dev/Bird-Pair-Dance/",
    "description": "Two small bird silhouettes, one pink and one blue, drift with wings spread across a pale pink to lavender sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Blue Neon Flower",
-   "url": "https://eng-amer-karim.vercel.app/Blue-Neon-Flower/",
+   "url": "https://eng-amer-karim.pages.dev/Blue-Neon-Flower/",
    "description": "A glowing cyan flower with layered petals and a mandala pattern in the middle, on black.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Blue Particle Heart",
-   "url": "https://eng-amer-karim.vercel.app/Blue-Particle-Heart/",
+   "url": "https://eng-amer-karim.pages.dev/Blue-Particle-Heart/",
    "description": "A large heart made of thousands of blue particles on a black background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CSS Border Radius Generator",
-   "url": "https://eng-amer-karim.vercel.app/Border-Radius-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Border-Radius-Generator/",
    "description": "Set a horizontal and a vertical radius for each corner or pick a preset, and copy the CSS.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Physics Sandbox: Balls, Gravity and Collisions",
-   "url": "https://eng-amer-karim.vercel.app/Bouncing-Ball-Physics-Sandbox/",
+   "url": "https://eng-amer-karim.pages.dev/Bouncing-Ball-Physics-Sandbox/",
    "description": "A dark play area where coloured balls bounce and collide under gravity, with Add ball, Add 20 and Clear buttons, gravity and bounce sliders, a collisions checkbox, and a footer showing the ball count and total...",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bouncing Balls",
-   "url": "https://eng-amer-karim.vercel.app/Bouncing-Balls/",
+   "url": "https://eng-amer-karim.pages.dev/Bouncing-Balls/",
    "description": "Coloured balls drop and bounce along the bottom of the screen in a loop.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bouncing Logo",
-   "url": "https://eng-amer-karim.vercel.app/Bouncing-DVD-Logo/",
+   "url": "https://eng-amer-karim.pages.dev/Bouncing-DVD-Logo/",
    "description": "A red rectangle reading AMER bounces around a black screen like a DVD logo.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bow Game",
-   "url": "https://eng-amer-karim.vercel.app/Bow-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Bow-Game/",
    "description": "A green bow on the left and a red target on the right with a hits counter; you drag back from the bow and release to shoot.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CSS Box Shadow Generator",
-   "url": "https://eng-amer-karim.vercel.app/Box-Shadow-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Box-Shadow-Generator/",
    "description": "Set offset, blur, spread, colour and opacity for each shadow layer and copy the CSS box-shadow.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Break the Glass",
-   "url": "https://eng-amer-karim.vercel.app/Break-The-Glass/",
+   "url": "https://eng-amer-karim.pages.dev/Break-The-Glass/",
    "description": "White cracks spread out from wherever you click on a dark screen, like breaking glass.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Breakout Brick Game",
-   "url": "https://eng-amer-karim.vercel.app/Breakout-Brick-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Breakout-Brick-Game/",
    "description": "A brick breaker with rows of coloured bricks, a paddle you steer with the mouse, and score, level, lives and best score lines; click or tap to launch the ball.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Brownian Motion",
-   "url": "https://eng-amer-karim.vercel.app/Brownian-Motion-Pollen/",
+   "url": "https://eng-amer-karim.pages.dev/Brownian-Motion-Pollen/",
    "description": "A yellow pollen grain jitters around the centre of a dark screen, leaving a jagged blue trail of its path.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bubble Shooter",
-   "url": "https://eng-amer-karim.vercel.app/Bubble-Shooter/",
+   "url": "https://eng-amer-karim.pages.dev/Bubble-Shooter/",
    "description": "A grid of coloured bubbles at the top and a launcher bubble at the bottom that you aim at them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Floating Bubbles",
-   "url": "https://eng-amer-karim.vercel.app/Bubbles/",
+   "url": "https://eng-amer-karim.pages.dev/Bubbles/",
    "description": "Translucent blue bubbles drift upward through blue water.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Butterfly Curve with Neon Trails",
-   "url": "https://eng-amer-karim.vercel.app/Butterfly-Curve-Neon/",
+   "url": "https://eng-amer-karim.pages.dev/Butterfly-Curve-Neon/",
    "description": "A glowing butterfly curve traced in yellow and green neon on black, with a bright dot running along it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Butterflies",
-   "url": "https://eng-amer-karim.vercel.app/Butterfly-Space/",
+   "url": "https://eng-amer-karim.pages.dev/Butterfly-Space/",
    "description": "Dozens of small bright butterflies flap across a pale blue sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Caesar Cipher",
-   "url": "https://eng-amer-karim.vercel.app/Caesar-Cipher/",
+   "url": "https://eng-amer-karim.pages.dev/Caesar-Cipher/",
    "description": "Type text and a shift, and read it back encoded with the Caesar cipher.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Glass Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Calculator-Glass/",
+   "url": "https://eng-amer-karim.pages.dev/Calculator-Glass/",
    "description": "A four-function calculator with a glass-style keypad: add, subtract, multiply, divide and percent.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Calendar Month View",
-   "url": "https://eng-amer-karim.vercel.app/Calendar-Month-View/",
+   "url": "https://eng-amer-karim.pages.dev/Calendar-Month-View/",
    "description": "Step through the months with the arrows and read each one as a Sunday to Saturday grid.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Candle Flame",
-   "url": "https://eng-amer-karim.vercel.app/Candle-Flame/",
+   "url": "https://eng-amer-karim.pages.dev/Candle-Flame/",
    "description": "A single lit candle glowing on a warm dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Card Payment",
-   "url": "https://eng-amer-karim.vercel.app/Card-Payment/",
+   "url": "https://eng-amer-karim.pages.dev/Card-Payment/",
    "description": "A card payment form where the card above fills in as you type the number, holder name, expiry and CVV; the Pay Now button and a note say it is a demo and nothing is sent or stored.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Case Converter",
-   "url": "https://eng-amer-karim.vercel.app/Case-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Case-Converter/",
    "description": "Paste text and convert it to upper case, lower case, title case or snake case.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Cat Loading Animation",
-   "url": "https://eng-amer-karim.vercel.app/Cat-Loading/",
+   "url": "https://eng-amer-karim.pages.dev/Cat-Loading/",
    "description": "A black cat walks along a dotted line on an orange screen while a percentage counts up, with a Replay button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Catch Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Catch-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Catch-Hearts/",
    "description": "Pink hearts fall down a dark purple screen toward a yellow basket at the bottom, with caught and missed counters.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Chemical Equation Balancer",
-   "url": "https://eng-amer-karim.vercel.app/Chemical-Equation-Balancer/",
+   "url": "https://eng-amer-karim.pages.dev/Chemical-Equation-Balancer/",
    "description": "Type an unbalanced equation like Fe + O2 -&amp;gt; Fe2O3.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Cherry Blossom Tree",
-   "url": "https://eng-amer-karim.vercel.app/Cherry-Blossom-Tree/",
+   "url": "https://eng-amer-karim.pages.dev/Cherry-Blossom-Tree/",
    "description": "A bare tree grows its branches and fills with pink blossom while petals drift down.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Guitar Chord and Fretboard Guide",
-   "url": "https://eng-amer-karim.vercel.app/Chord-Fretboard-Guide/",
+   "url": "https://eng-amer-karim.pages.dev/Chord-Fretboard-Guide/",
    "description": "Pick a root note and a chord type and read the notes and the frets from low E to high e.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Classic Cipher Toolkit",
-   "url": "https://eng-amer-karim.vercel.app/Cipher-Suite-Toolkit/",
+   "url": "https://eng-amer-karim.pages.dev/Cipher-Suite-Toolkit/",
    "description": "Encrypt or decrypt text with Caesar, Vigenere, Atbash, ROT13, Rail Fence or Morse, plus a Caesar brute force view.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Series And Parallel Circuit",
-   "url": "https://eng-amer-karim.vercel.app/Circuit-Series-Parallel/",
+   "url": "https://eng-amer-karim.pages.dev/Circuit-Series-Parallel/",
    "description": "A circuit loop with a bulb on one side and a switch you click to open or close it; the caption reads closed: current flows or open: no current.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Clock Modern Way",
-   "url": "https://eng-amer-karim.vercel.app/Circular-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Circular-Clock/",
    "description": "A clock whose hands turn inside rings of date numbers, month names and weekdays, with today",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Circular Skill Meters",
-   "url": "https://eng-amer-karim.vercel.app/Circular-Skill-Meters/",
+   "url": "https://eng-amer-karim.pages.dev/Circular-Skill-Meters/",
    "description": "Three cyan rings labelled HTML 90%, CSS 75% and JS 60%, each arc filled to its percentage.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Clip Path Reveal",
-   "url": "https://eng-amer-karim.vercel.app/Clip-Path-Reveal-Hero/",
+   "url": "https://eng-amer-karim.pages.dev/Clip-Path-Reveal-Hero/",
    "description": "The word REVEAL in huge dark letters on a near-black page, with the letters VE lit in orange.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Coin Flip",
-   "url": "https://eng-amer-karim.vercel.app/Coin-Flip/",
+   "url": "https://eng-amer-karim.pages.dev/Coin-Flip/",
    "description": "Flip a coin and read heads or tails.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Collatz Conjecture Explorer",
-   "url": "https://eng-amer-karim.vercel.app/Collatz-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Collatz-Explorer/",
    "description": "Enter a start number and read its Collatz path, the steps to reach 1, the peak value and the count of even and odd steps.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Color Contrast Checker",
-   "url": "https://eng-amer-karim.vercel.app/Color-Contrast-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/Color-Contrast-Checker/",
    "description": "Pick a text colour and a background colour and read the contrast ratio with its WCAG level.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Color Palette Generator",
-   "url": "https://eng-amer-karim.vercel.app/Color-Palette-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Color-Palette-Generator/",
    "description": "Generate a palette of matching colours, each printed as an hsl() value.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Colour Picker",
-   "url": "https://eng-amer-karim.vercel.app/Color-Picker/",
+   "url": "https://eng-amer-karim.pages.dev/Color-Picker/",
    "description": "Pick a colour and read its hex code and its rgb() values.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Colorful Cursor",
-   "url": "https://eng-amer-karim.vercel.app/Colorful-Cursor/",
+   "url": "https://eng-amer-karim.pages.dev/Colorful-Cursor/",
    "description": "A glowing pink and green streak follows the pointer across a black page, with a line at the top telling you to move the pointer and click to change the colours.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Compass UI",
-   "url": "https://eng-amer-karim.vercel.app/Compass-UI/",
+   "url": "https://eng-amer-karim.pages.dev/Compass-UI/",
    "description": "A brass-rimmed compass with a dark green face, N E S W markings and a red and white needle.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Compound Interest Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Compound-Interest-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Compound-Interest-Calculator/",
    "description": "Project savings growth from a starting amount, monthly deposits, an annual rate and a compounding frequency, with a year-by-year table and a chart.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Confetti Burst",
-   "url": "https://eng-amer-karim.vercel.app/Confetti-Burst/",
+   "url": "https://eng-amer-karim.pages.dev/Confetti-Burst/",
    "description": "Press Celebrate and confetti bursts from the button across a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Connect Four",
-   "url": "https://eng-amer-karim.vercel.app/Connect-Four/",
+   "url": "https://eng-amer-karim.pages.dev/Connect-Four/",
    "description": "A blue Connect Four board where clicking a column drops a yellow disc and the page answers with a red one, with a Your move prompt underneath.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "New Year Countdown",
-   "url": "https://eng-amer-karim.vercel.app/Countdown-New-Year/",
+   "url": "https://eng-amer-karim.pages.dev/Countdown-New-Year/",
    "description": "A countdown to 2027 with tiles for days, hours, minutes and seconds ticking down.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Creative Login Form",
-   "url": "https://eng-amer-karim.vercel.app/Creative-Login-Form/",
+   "url": "https://eng-amer-karim.pages.dev/Creative-Login-Form/",
    "description": "A drawn character walks across a blue screen, then a Register now card with name, email, password fields and a green Sign up button appears.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Creative Login Page",
-   "url": "https://eng-amer-karim.vercel.app/Creative-Login-Page/",
+   "url": "https://eng-amer-karim.pages.dev/Creative-Login-Page/",
    "description": "A yellow page with a round OPEN button that reveals a Welcome back card with email or username, password and a Login button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Cron Expression Explainer",
-   "url": "https://eng-amer-karim.vercel.app/Cron-Explainer/",
+   "url": "https://eng-amer-karim.pages.dev/Cron-Explainer/",
    "description": "Type a cron expression and read it in plain English, check each field, and see the next 8 times it will run.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Cupid Arrow Shoot",
-   "url": "https://eng-amer-karim.vercel.app/Cupid-Arrow-Shoot/",
+   "url": "https://eng-amer-karim.pages.dev/Cupid-Arrow-Shoot/",
    "description": "Pink hearts drift across a pink to purple gradient with a white bow at the bottom and a Hits counter at the top.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Cursor Trail",
-   "url": "https://eng-amer-karim.vercel.app/Cursor-Trail/",
+   "url": "https://eng-amer-karim.pages.dev/Cursor-Trail/",
    "description": "Dots that shift from blue to pink trail behind the pointer on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dark Mode Toggle",
-   "url": "https://eng-amer-karim.vercel.app/Dark-Mode-Toggle/",
+   "url": "https://eng-amer-karim.pages.dev/Dark-Mode-Toggle/",
    "description": "A toggle switch that flips a light Good morning page to a dark Good evening one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Day/Night Mode Switcher",
-   "url": "https://eng-amer-karim.vercel.app/Day-Night-Switch/",
+   "url": "https://eng-amer-karim.pages.dev/Day-Night-Switch/",
    "description": "A crescent moon on a dark page that switches to an orange sun and a light Day mode page when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Days Between Dates",
-   "url": "https://eng-amer-karim.vercel.app/Days-Between-Dates/",
+   "url": "https://eng-amer-karim.pages.dev/Days-Between-Dates/",
    "description": "Pick two dates and read the number of days between them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Days Together Counter",
-   "url": "https://eng-amer-karim.vercel.app/Days-Together-Counter/",
+   "url": "https://eng-amer-karim.pages.dev/Days-Together-Counter/",
    "description": "Pick a start date and read the time since it in years, months and days, with the total days.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Delete Button UI",
-   "url": "https://eng-amer-karim.vercel.app/Delete-Button-UI/",
+   "url": "https://eng-amer-karim.pages.dev/Delete-Button-UI/",
    "description": "A pink bin with eyes and a mouth on a black page that eats a report.pdf file when you click it, changing its shout from MUNCH! to BURP!.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dice Probability Lab",
-   "url": "https://eng-amer-karim.vercel.app/Dice-Probability-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Dice-Probability-Lab/",
    "description": "Roll 1 to 8 dice of 4 to 20 sides and compare the results with the exact probability distribution for the sum.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dice Roller",
-   "url": "https://eng-amer-karim.vercel.app/Dice-Roller/",
+   "url": "https://eng-amer-karim.pages.dev/Dice-Roller/",
    "description": "Press Roll and a die animates through random faces before landing on one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dijkstra Shortest Path Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Dijkstra-Graph-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Dijkstra-Graph-Visualizer/",
    "description": "Generate a random weighted graph, run Dijkstra and read the shortest path with its total cost.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Google Game",
-   "url": "https://eng-amer-karim.vercel.app/Dino-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Dino-Game/",
    "description": "A dino runner in a framed box where Space, the up arrow or a click makes the dino jump over cacti while a score in the corner counts up.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Donut Chart",
-   "url": "https://eng-amer-karim.vercel.app/Donut-Chart-Conic/",
+   "url": "https://eng-amer-karim.pages.dev/Donut-Chart-Conic/",
    "description": "A donut chart in four colours with 100% and Budget written in the middle.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Doppler Effect",
-   "url": "https://eng-amer-karim.vercel.app/Doppler-Effect-Waves/",
+   "url": "https://eng-amer-karim.pages.dev/Doppler-Effect-Waves/",
    "description": "Concentric teal rings spread out from a red dot at the left edge of a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dot Grid Ripple",
-   "url": "https://eng-amer-karim.vercel.app/Dot-Grid-Ripple/",
+   "url": "https://eng-amer-karim.pages.dev/Dot-Grid-Ripple/",
    "description": "A grid of dots on a dark background that swells into a ring wherever the pointer moves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dot Wave Loader",
-   "url": "https://eng-amer-karim.vercel.app/Dot-Loader-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Dot-Loader-Wave/",
    "description": "Five dots in a row that rise and fall in a wave, pink fading to blue, on a dark navy page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Double Pendulum Chaos",
-   "url": "https://eng-amer-karim.vercel.app/Double-Pendulum-Chaos/",
+   "url": "https://eng-amer-karim.pages.dev/Double-Pendulum-Chaos/",
    "description": "A double pendulum swings from two red bobs and leaves a fading trail on a dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Simple Download Button",
-   "url": "https://eng-amer-karim.vercel.app/Download-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Download-Button/",
    "description": "A blue Download button that fills with a percentage counter on load, then settles back to its Download label.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dragon Cursor",
-   "url": "https://eng-amer-karim.vercel.app/Dragon-Cursor/",
+   "url": "https://eng-amer-karim.pages.dev/Dragon-Cursor/",
    "description": "A thin ink-drawn dragon with spines follows the pointer across a beige page, with a line telling you to move the pointer.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Custom Dropdown",
-   "url": "https://eng-amer-karim.vercel.app/Dropdown-Select-Custom/",
+   "url": "https://eng-amer-karim.pages.dev/Dropdown-Select-Custom/",
    "description": "A purple Choose a language button that opens a white list of JavaScript, Python, Rust and Go.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Drum Pad",
-   "url": "https://eng-amer-karim.vercel.app/Drum-Pad/",
+   "url": "https://eng-amer-karim.pages.dev/Drum-Pad/",
    "description": "Nine coloured pads in a grid labelled KICK, SNARE, HAT, CLAP, TOM, RIDE, BASS, PERC and FX, with a note to click them or press 1-9.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Electric Field Lines",
-   "url": "https://eng-amer-karim.vercel.app/Electric-Field-Lines/",
+   "url": "https://eng-amer-karim.pages.dev/Electric-Field-Lines/",
    "description": "A red plus and a blue minus charge on a dark page with gold field lines curving between them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Electron Configuration and Orbital Diagram",
-   "url": "https://eng-amer-karim.vercel.app/Electron-Configuration/",
+   "url": "https://eng-amer-karim.pages.dev/Electron-Configuration/",
    "description": "Enter an atomic number from 1 to 54 and read the full and noble gas electron configuration, the valence electrons, the period and block, and an orbital diagram.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Elementary Cellular Automata",
-   "url": "https://eng-amer-karim.vercel.app/Elementary-Cellular-Automata/",
+   "url": "https://eng-amer-karim.pages.dev/Elementary-Cellular-Automata/",
    "description": "Sliders and menus for a rule number, starting row and cell size, with the chosen rule drawn row by row in colour on a canvas.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Exam Countdown Planner",
-   "url": "https://eng-amer-karim.vercel.app/Exam-Countdown-Planner/",
+   "url": "https://eng-amer-karim.pages.dev/Exam-Countdown-Planner/",
    "description": "Add exams with a date, a topic count and hours per topic, and read a live countdown with a suggested daily study figure.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Expanding Search Bar",
-   "url": "https://eng-amer-karim.vercel.app/Expanding-Search-Bar/",
+   "url": "https://eng-amer-karim.pages.dev/Expanding-Search-Bar/",
    "description": "A round white search button that opens into a wide white search bar when you click the magnifier.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Expense Tracker",
-   "url": "https://eng-amer-karim.vercel.app/Expense-Tracker/",
+   "url": "https://eng-amer-karim.pages.dev/Expense-Tracker/",
    "description": "Log income and expenses by category and read the balance with a breakdown of spending by category.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fairy Lights Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Fairy-Lights-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Fairy-Lights-Hearts/",
    "description": "Rows of glowing heart-shaped bulbs on curved wires across a dark page, shading from pink to orange along each strand.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Falling Leaves",
-   "url": "https://eng-amer-karim.vercel.app/Falling-Leaves/",
+   "url": "https://eng-amer-karim.pages.dev/Falling-Leaves/",
    "description": "Autumn leaves in orange and brown drift down a warm gradient sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Falling Petals",
-   "url": "https://eng-amer-karim.vercel.app/Falling-Petals/",
+   "url": "https://eng-amer-karim.pages.dev/Falling-Petals/",
    "description": "Pale pink petals drift down across a plum gradient sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fireflies",
-   "url": "https://eng-amer-karim.vercel.app/Fireflies/",
+   "url": "https://eng-amer-karim.pages.dev/Fireflies/",
    "description": "Glowing yellow-green fireflies drift over a dark field.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Firefly Heart Shape",
-   "url": "https://eng-amer-karim.vercel.app/Firefly-Heart-Shape/",
+   "url": "https://eng-amer-karim.pages.dev/Firefly-Heart-Shape/",
    "description": "Golden glowing dots with short motion trails drifting in a heart shape on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fireworks Night Show",
-   "url": "https://eng-amer-karim.vercel.app/Fireworks-Night-Show/",
+   "url": "https://eng-amer-karim.pages.dev/Fireworks-Night-Show/",
    "description": "Purple and orange fireworks burst and fall over a dark skyline.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fish Animation",
-   "url": "https://eng-amer-karim.vercel.app/Fish-Animation/",
+   "url": "https://eng-amer-karim.pages.dev/Fish-Animation/",
    "description": "A rainbow fish follows the pointer across a black page, with a line telling you to move the pointer and click to feed it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flappy Square",
-   "url": "https://eng-amer-karim.vercel.app/Flappy-Square/",
+   "url": "https://eng-amer-karim.pages.dev/Flappy-Square/",
    "description": "A yellow square that flaps up on each click or Space press over a turquoise page, with a score at the top and a Game over - click message when you hit the ground.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flashcards with Leitner Boxes",
-   "url": "https://eng-amer-karim.vercel.app/Flashcards-Leitner/",
+   "url": "https://eng-amer-karim.pages.dev/Flashcards-Leitner/",
    "description": "Add question and answer cards and review them in five Leitner boxes, marking each card as I knew it or I missed it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CSS Flexbox Playground",
-   "url": "https://eng-amer-karim.vercel.app/Flexbox-Playground/",
+   "url": "https://eng-amer-karim.pages.dev/Flexbox-Playground/",
    "description": "Menus for flex-direction, wrap, justify-content, align-items and gap with Add item and Remove last buttons, showing a live row of numbered boxes and the CSS it generates.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flip Cards",
-   "url": "https://eng-amer-karim.vercel.app/Flip-Cards/",
+   "url": "https://eng-amer-karim.pages.dev/Flip-Cards/",
    "description": "Three cards labelled HTML, CSS and JS that flip over on hover to show a line about each.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flip Clock",
-   "url": "https://eng-amer-karim.vercel.app/Flip-Clock-Digits/",
+   "url": "https://eng-amer-karim.pages.dev/Flip-Clock-Digits/",
    "description": "A flip-style clock of split digit tiles counting the hours, minutes and seconds.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Floating Label Form",
-   "url": "https://eng-amer-karim.vercel.app/Floating-Label-Form/",
+   "url": "https://eng-amer-karim.pages.dev/Floating-Label-Form/",
    "description": "Two outlined fields whose labels lift into the border when you type, with a purple Send button below.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Petals In Wind",
-   "url": "https://eng-amer-karim.vercel.app/Floating-Rose-Petals-Wind/",
+   "url": "https://eng-amer-karim.pages.dev/Floating-Rose-Petals-Wind/",
    "description": "Pink rose petals drifting across a dark maroon page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flood It",
-   "url": "https://eng-amer-karim.vercel.app/Flood-It/",
+   "url": "https://eng-amer-karim.pages.dev/Flood-It/",
    "description": "A grid of coloured squares with six colour buttons; tapping a colour floods the corner region and adds a move.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Floral Arch",
-   "url": "https://eng-amer-karim.vercel.app/Floral-Arch/",
+   "url": "https://eng-amer-karim.pages.dev/Floral-Arch/",
    "description": "A golden arch that grows up from the bottom of a pale pink page with pink flowers opening along it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fourier Square Wave",
-   "url": "https://eng-amer-karim.vercel.app/Fourier-Square-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Fourier-Square-Wave/",
    "description": "Circles turning inside one another trace a point that draws a blue square wave on the right.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fractal Tree Animation",
-   "url": "https://eng-amer-karim.vercel.app/Fractal-Tree/",
+   "url": "https://eng-amer-karim.pages.dev/Fractal-Tree/",
    "description": "A purple tree that draws itself out from one trunk into smaller and smaller branches.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fraction Calculator with Steps",
-   "url": "https://eng-amer-karim.vercel.app/Fraction-Calculator-Steps/",
+   "url": "https://eng-amer-karim.pages.dev/Fraction-Calculator-Steps/",
    "description": "Add, subtract, multiply and divide fractions and mixed numbers with the working shown: common denominators, simplification and mixed-number results.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Free Fall with Air Resistance Lab",
-   "url": "https://eng-amer-karim.vercel.app/Free-Fall-and-Drag-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Free-Fall-and-Drag-Lab/",
    "description": "Set the object, mass, drag, area, height and air density to read terminal velocity, fall times and impact speed, with velocity and distance graphs.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fuel Cost Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Fuel-Cost-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Fuel-Cost-Calculator/",
    "description": "Enter distance, litres per 100 km and price per litre and read the litres the trip burns and its total cost.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Function Grapher",
-   "url": "https://eng-amer-karim.vercel.app/Function-Grapher/",
+   "url": "https://eng-amer-karim.pages.dev/Function-Grapher/",
    "description": "Four function fields that plot as coloured curves on a shared grid, with a Reset view button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Funny Candles",
-   "url": "https://eng-amer-karim.vercel.app/Funny-Candles/",
+   "url": "https://eng-amer-karim.pages.dev/Funny-Candles/",
    "description": "Two cartoon candles with faces; a click blows their flames out and another click relights them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Galaxy Animation",
-   "url": "https://eng-amer-karim.vercel.app/Galaxy-Spiral/",
+   "url": "https://eng-amer-karim.pages.dev/Galaxy-Spiral/",
    "description": "An orange spiral galaxy of particles turns slowly around a bright core.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Galton Board",
-   "url": "https://eng-amer-karim.vercel.app/Galton-Board/",
+   "url": "https://eng-amer-karim.pages.dev/Galton-Board/",
    "description": "Drop 100 balls through rows of pegs and they pile into a bell curve beside the exact binomial line.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "2048 Sliding Tile Game",
-   "url": "https://eng-amer-karim.vercel.app/Game-2048-Clone/",
+   "url": "https://eng-amer-karim.pages.dev/Game-2048-Clone/",
    "description": "Arrow keys slide and merge the numbered tiles on a 4x4 board, with a score, a best score and Undo and New buttons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Game Of Life",
-   "url": "https://eng-amer-karim.vercel.app/Game-Of-Life/",
+   "url": "https://eng-amer-karim.pages.dev/Game-Of-Life/",
    "description": "Green cells on a black grid that keep evolving on their own into shifting patterns.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gas Laws Lab",
-   "url": "https://eng-amer-karim.vercel.app/Gas-Laws-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Gas-Laws-Lab/",
    "description": "Pick a gas law and drag the sliders to watch the pressure, the particle box and the graph point respond.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gas Particles And Temperature",
-   "url": "https://eng-amer-karim.vercel.app/Gas-Particles-Pressure/",
+   "url": "https://eng-amer-karim.pages.dev/Gas-Particles-Pressure/",
    "description": "Cyan dots on black that turn yellow and move faster as you drag the mouse upward to raise the temperature.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ghost Switch On",
-   "url": "https://eng-amer-karim.vercel.app/Ghost-Switch/",
+   "url": "https://eng-amer-karim.pages.dev/Ghost-Switch/",
    "description": "A dark room with a ghost that says",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Glass Music Player",
-   "url": "https://eng-amer-karim.vercel.app/Glass-Music-Player/",
+   "url": "https://eng-amer-karim.pages.dev/Glass-Music-Player/",
    "description": "A frosted glass player card on a purple-blue gradient with a spinning rainbow disc; Play changes to Pause and the progress bar fills.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Glitch Text",
-   "url": "https://eng-amer-karim.vercel.app/Glitch-Text/",
+   "url": "https://eng-amer-karim.pages.dev/Glitch-Text/",
    "description": "Glitch-styled text that reacts as the pointer moves over it and when it is clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Golden Heart Glitter",
-   "url": "https://eng-amer-karim.vercel.app/Golden-Heart-Glitter/",
+   "url": "https://eng-amer-karim.pages.dev/Golden-Heart-Glitter/",
    "description": "A heart shape drawn in drifting golden sparkle particles on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gooey Loader",
-   "url": "https://eng-amer-karim.vercel.app/Gooey-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Gooey-Loader/",
    "description": "A blue-purple blob that splits into three dots and melts back together on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Grade Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Grade-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Grade-Calculator/",
    "description": "Enter the marks and the total out of which they were scored and read the percentage with the letter grade.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gradient Border Card",
-   "url": "https://eng-amer-karim.vercel.app/Gradient-Border-Card/",
+   "url": "https://eng-amer-karim.pages.dev/Gradient-Border-Card/",
    "description": "A dark card whose rainbow border slides around its edge when you hover over it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gradient Generator",
-   "url": "https://eng-amer-karim.vercel.app/Gradient-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Gradient-Generator/",
    "description": "Pick two colours and an angle and copy the CSS linear-gradient it produces.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gradient Text Hover",
-   "url": "https://eng-amer-karim.vercel.app/Gradient-Text-Hover/",
+   "url": "https://eng-amer-karim.pages.dev/Gradient-Text-Hover/",
    "description": "Text that fills with a moving gradient as the pointer hovers over it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gravity Runner",
-   "url": "https://eng-amer-karim.vercel.app/Gravity-Runner/",
+   "url": "https://eng-amer-karim.pages.dev/Gravity-Runner/",
    "description": "A yellow cube running along flat ground past red blocks while a score counts up; clicking makes it jump.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Green Leaf Fan",
-   "url": "https://eng-amer-karim.vercel.app/Green-Leaf-Fan/",
+   "url": "https://eng-amer-karim.pages.dev/Green-Leaf-Fan/",
    "description": "Green leaves fanning out from a single point on black, spreading wider as the pointer moves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Habit Tracker",
-   "url": "https://eng-amer-karim.vercel.app/Habit-Tracker/",
+   "url": "https://eng-amer-karim.pages.dev/Habit-Tracker/",
    "description": "Add a habit and follow it on a 28-day grid with the current streak, the best run and a completion rate.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Halloween Mix-Or-Match",
-   "url": "https://eng-amer-karim.vercel.app/Halloween-Mix-Match/",
+   "url": "https://eng-amer-karim.pages.dev/Halloween-Mix-Match/",
    "description": "A Halloween memory game: flip the skull cards to pair matching emojis while the timer counts down and the flips are counted.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hamburger Menu",
-   "url": "https://eng-amer-karim.vercel.app/Hamburger-Menu/",
+   "url": "https://eng-amer-karim.pages.dev/Hamburger-Menu/",
    "description": "A hamburger button that slides in a side panel with Home, Projects, About and Contact and turns into an X.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hangman Word Game",
-   "url": "https://eng-amer-karim.vercel.app/Hangman-Word-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Hangman-Word-Game/",
    "description": "Guess the hidden word one letter at a time from an on-screen keyboard, with four categories, hints that cost a life, and a win streak.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hangman Words",
-   "url": "https://eng-amer-karim.vercel.app/Hangman-Words/",
+   "url": "https://eng-amer-karim.pages.dev/Hangman-Words/",
    "description": "A hangman game with a letter keyboard; a wrong letter greys out and draws another part of the figure on the gallows.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Happy New Year 2026",
-   "url": "https://eng-amer-karim.vercel.app/Happy-New-Year-2026/",
+   "url": "https://eng-amer-karim.pages.dev/Happy-New-Year-2026/",
    "description": "A",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Happy New Year Fireworks",
-   "url": "https://eng-amer-karim.vercel.app/Happy-New-Year-Fireworks/",
+   "url": "https://eng-amer-karim.pages.dev/Happy-New-Year-Fireworks/",
    "description": "Golden firework rings and rising sparks drifting over black under a",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hash and Checksum Generator",
-   "url": "https://eng-amer-karim.vercel.app/Hash-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Hash-Generator/",
    "description": "Hash text or a file in the browser with SHA-1, SHA-256, SHA-384 and SHA-512, and check a hash against an expected value.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hash Table Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Hash-Table-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Hash-Table-Visualizer/",
    "description": "Insert, search and delete keys and watch the hash and the slot each one lands in, with collisions resolved by chaining or linear probing.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Breakout",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Breakout/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Breakout/",
    "description": "A breakout game with rows of pink hearts to clear, a ball, and a paddle along the bottom that follows the pointer, with a score at the top.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Burst Fireworks",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Burst-Fireworks/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Burst-Fireworks/",
    "description": "Clicking anywhere bursts a ring of pink particles that spreads outward into a heart shape on black.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Dna Helix",
-   "url": "https://eng-amer-karim.vercel.app/Heart-DNA-Helix/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-DNA-Helix/",
    "description": "Pink dots on horizontal rungs either side of a column of small hearts, drifting in place.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Dance Floor",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Dance-Floor/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Dance-Floor/",
    "description": "A white heart on a full-screen checkerboard of pink and red squares that changes colour on its own, and a drag recolours it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Equation Plot",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Equation-Plot/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Equation-Plot/",
    "description": "Plots a heart-shaped curve from the formula y = |x|^(2/3) + 0.9*sqrt(3.3 - x^2) * sin(p*pi*x); dragging the power slider widens the zigzag inside the heart.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Clock",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Face-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Face-Clock/",
    "description": "A pink heart with a white clock face inside it, its hands showing the current time.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Fill Meter",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Fill-Meter/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Fill-Meter/",
    "description": "A heart outline that fills with pink liquid from the bottom; dragging the slider sets the fill percentage.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Kaleidoscope",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Kaleidoscope/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Kaleidoscope/",
    "description": "A mirrored rosette of blue, green and yellow hearts on black that turns and shifts.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Like Button",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Like-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Like-Button/",
    "description": "A pill-shaped like button with a heart and a count; clicking fills the heart red and the count goes up by one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Lock And Key",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Lock-Key/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Lock-Key/",
    "description": "A pink heart held by a padlock shackle, with a gold KEY button below it that turns the key when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Magnet Repel",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Magnet-Repel/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Magnet-Repel/",
    "description": "A wall of small pink hearts on black; hearts near the pointer shift out of line as it moves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Mosaic Wave",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Mosaic-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Mosaic-Wave/",
    "description": "A full-screen mosaic of hearts in shades of pink and red, pulsing in waves across the grid.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Of Love",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Of-Love/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Of-Love/",
    "description": "A small stick-figure character beside a card where red hearts gather into a shape, with a Replay button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Orbit",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Orbit/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Orbit/",
    "description": "A glowing pink heart at the centre with small hearts circling it along faint elliptical rings.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Origami Fold",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Origami-Fold/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Origami-Fold/",
    "description": "A heart drawn as folded paper panels with a shaded crease running across it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Pixel Art",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Pixel-Art/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Pixel-Art/",
    "description": "A heart built from pink pixels on a grid; picking a colour from the swatches below and clicking cells repaints them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Progress Bar",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Progress-Bar/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Progress-Bar/",
    "description": "A progress bar whose handle is a heart, with -10 and +10 buttons that change the percentage.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Puzzle",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Puzzle/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Puzzle/",
    "description": "A 3x3 sliding puzzle of a heart picture; clicking a tile next to the gap slides it into the gap and the moves counter goes up.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Rain",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Rain/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Rain/",
    "description": "Small pink and red hearts falling down a dark page at different sizes and speeds.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Rating",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Rating/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Rating/",
    "description": "Five grey hearts with",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Scratch Card",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Scratch-Card/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Scratch-Card/",
    "description": "A grey card reading",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Sparkler",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Sparkler/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Sparkler/",
    "description": "Pink sparks streaming along a heart-shaped curve on a black page, with bursts of sparks breaking off it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Spinner Loader",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Spinner-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Spinner-Loader/",
    "description": "A pink heart in the middle of a ring of small hearts that brighten in turn around it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Spiral Galaxy",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Spiral-Galaxy/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Spiral-Galaxy/",
    "description": "Rings of small hearts spiralling outward from a glowing centre on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart String Lights",
-   "url": "https://eng-amer-karim.vercel.app/Heart-String-Lights/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-String-Lights/",
    "description": "Three sagging wires strung with heart-shaped bulbs that light up in turn.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Surface 3D",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Surface-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Surface-3D/",
    "description": "A heart built from thousands of tiny red dots on black, forming a rounded 3D surface.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Tunnel",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Tunnel/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Tunnel/",
    "description": "Nested heart outlines shrinking toward a point in the middle, like a tunnel seen from the front.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Voxel 3D",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Voxel-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Voxel-3D/",
    "description": "A heart made of pink voxel blocks with a stepped pixel edge.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Wave Ribbons",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Wave-Ribbons/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Wave-Ribbons/",
    "description": "Thin pink ribbons crossing in a wave across the page around a small glowing heart in the middle.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heartbeat Ecg",
-   "url": "https://eng-amer-karim.vercel.app/Heartbeat-ECG/",
+   "url": "https://eng-amer-karim.pages.dev/Heartbeat-ECG/",
    "description": "A monitor-style grid with a green ECG line that spikes on each beat and a live BPM counter in the corner.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Shadow Hearts On The Wall",
-   "url": "https://eng-amer-karim.vercel.app/Hearts-Between-Hands-Shadow/",
+   "url": "https://eng-amer-karim.pages.dev/Hearts-Between-Hands-Shadow/",
    "description": "Two dark heart silhouettes side by side on a warm beige gradient.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hearts In A Bottle",
-   "url": "https://eng-amer-karim.vercel.app/Hearts-In-Bottle/",
+   "url": "https://eng-amer-karim.pages.dev/Hearts-In-Bottle/",
    "description": "A drawn bottle outline with small hearts rising inside it and floating out of the top.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Creative 3D Login Animation UI",
-   "url": "https://eng-amer-karim.vercel.app/Helicopter-Login/",
+   "url": "https://eng-amer-karim.pages.dev/Helicopter-Login/",
    "description": "A blue sign-in page with a helicopter icon above a",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Hijri and Gregorian Date Converter",
-   "url": "https://eng-amer-karim.vercel.app/Hijri-Date-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Hijri-Date-Converter/",
    "description": "Convert a Gregorian date to Hijri and back using the tabular calendar, with the weekday in English and Arabic.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Before After Slider",
-   "url": "https://eng-amer-karim.vercel.app/Image-Compare-Slider/",
+   "url": "https://eng-amer-karim.pages.dev/Image-Compare-Slider/",
    "description": "Two versions of an image with a vertical handle between them; dragging the handle wipes from the plain grey picture to a blue, green and orange gradient one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Image Filter Studio",
-   "url": "https://eng-amer-karim.vercel.app/Image-Filter-Studio/",
+   "url": "https://eng-amer-karim.pages.dev/Image-Filter-Studio/",
    "description": "Upload an image, then move the brightness, contrast, saturation, pixelate and posterize sliders or pick a filter such as Sepia, and the picture on the canvas changes as you go.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Image to ASCII Art Converter",
-   "url": "https://eng-amer-karim.vercel.app/Image-to-ASCII-Art/",
+   "url": "https://eng-amer-karim.pages.dev/Image-to-ASCII-Art/",
    "description": "Upload an image and it is redrawn as text characters on a dark panel, with width, contrast and character-ramp controls and Copy and Download buttons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Inclined Plane Forces",
-   "url": "https://eng-amer-karim.vercel.app/Inclined-Plane-Forces/",
+   "url": "https://eng-amer-karim.pages.dev/Inclined-Plane-Forces/",
    "description": "A grey ramp drawn on a dark canvas with an orange block on the slope and short cyan, yellow and red arrows at the block.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "JSON Formatter and Validator",
-   "url": "https://eng-amer-karim.vercel.app/JSON-Formatter/",
+   "url": "https://eng-amer-karim.pages.dev/JSON-Formatter/",
    "description": "Paste JSON to validate it, pretty print or minify it, and read an error with its position when it does not parse.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Journey Timeline",
-   "url": "https://eng-amer-karim.vercel.app/Journey-Timeline/",
+   "url": "https://eng-amer-karim.pages.dev/Journey-Timeline/",
    "description": "A vertical line of heart markers with white cards down it, from",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Julia Set Explorer",
-   "url": "https://eng-amer-karim.vercel.app/Julia-Set-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Julia-Set-Explorer/",
    "description": "A large Julia set fractal drawn from the point picked on a small Mandelbrot map; moving the c real slider redraws it into a different shape.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Kanban Board",
-   "url": "https://eng-amer-karim.vercel.app/Kanban-Board/",
+   "url": "https://eng-amer-karim.pages.dev/Kanban-Board/",
    "description": "Add cards with a low, medium or high priority and track them across To do, Doing and Done with a progress percentage.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Kinetic Morph Loader",
-   "url": "https://eng-amer-karim.vercel.app/Kinetic-Morph-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Kinetic-Morph-Loader/",
    "description": "A loading screen of four squares, one of them red, shifting shape while a percentage counts up over a thin progress bar above",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "L-System Fractal Plant Generator",
-   "url": "https://eng-amer-karim.vercel.app/L-System-Plant-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/L-System-Plant-Generator/",
    "description": "Pick a preset such as the Koch snowflake and press Grow, and its rule string is drawn on the canvas, with a readout of string length and segment count.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lane Defense Tower Game",
-   "url": "https://eng-amer-karim.vercel.app/Lane-Defense-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Lane-Defense-Game/",
    "description": "A five-lane tower defence grid with 150 sun to spend; clicking a turret button and then a cell places it, an enemy block appears at the right edge, and the sun count drops.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Langton Ant and Turmites",
-   "url": "https://eng-amer-karim.vercel.app/Langtons-Ant/",
+   "url": "https://eng-amer-karim.pages.dev/Langtons-Ant/",
    "description": "An ant walking a grid on a dark canvas, flipping cells and turning by a rule you can type or pick from presets, while the step counter climbs and the pattern grows.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lava Lamp",
-   "url": "https://eng-amer-karim.vercel.app/Lava-Lamp/",
+   "url": "https://eng-amer-karim.pages.dev/Lava-Lamp/",
    "description": "Soft pink blobs merge and drift inside a purple lamp.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lavender Field",
-   "url": "https://eng-amer-karim.vercel.app/Lavender-Field/",
+   "url": "https://eng-amer-karim.pages.dev/Lavender-Field/",
    "description": "Rows of purple lavender run to the horizon under a pink sunset.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lens Ray Diagram",
-   "url": "https://eng-amer-karim.vercel.app/Lens-Ray-Diagram/",
+   "url": "https://eng-amer-karim.pages.dev/Lens-Ray-Diagram/",
    "description": "A ray diagram on a dark canvas: a red object arrow on the left, a cyan lens in the middle, the green image arrow it forms on the right, and rays traced between them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Let it Draw",
-   "url": "https://eng-amer-karim.vercel.app/Let-It-Draw/",
+   "url": "https://eng-amer-karim.pages.dev/Let-It-Draw/",
    "description": "A glowing line drawing itself on a black page, tracing a circle and then a green lightning bolt.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lightbulb Code",
-   "url": "https://eng-amer-karim.vercel.app/Lightbulb-Code/",
+   "url": "https://eng-amer-karim.pages.dev/Lightbulb-Code/",
    "description": "A bulb hanging from a cord on a dark page; clicking it switches it on and the page turns warm cream, and clicking again switches it off.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lights Out",
-   "url": "https://eng-amer-karim.vercel.app/Lights-Out/",
+   "url": "https://eng-amer-karim.pages.dev/Lights-Out/",
    "description": "Click a square to flip it and its neighbours, with a move counter.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Line Chart Canvas",
-   "url": "https://eng-amer-karim.vercel.app/Line-Chart-Canvas/",
+   "url": "https://eng-amer-karim.pages.dev/Line-Chart-Canvas/",
    "description": "A line chart on a dark card: a blue line joining white dots over faint grid lines.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Linear Regression Lab",
-   "url": "https://eng-amer-karim.vercel.app/Linear-Regression-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Linear-Regression-Lab/",
    "description": "Click on the plot to add data points.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Liquid Glass OTP Input",
-   "url": "https://eng-amer-karim.vercel.app/Liquid-Glass-OTP/",
+   "url": "https://eng-amer-karim.pages.dev/Liquid-Glass-OTP/",
    "description": "A six-slot code box with a glassy blob sliding under it; typing 123456 fills the slots and shows a check with",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lissajous Curves",
-   "url": "https://eng-amer-karim.vercel.app/Lissajous/",
+   "url": "https://eng-amer-karim.pages.dev/Lissajous/",
    "description": "Glowing coloured curves that keep changing shape and colour on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lissajous Table",
-   "url": "https://eng-amer-karim.vercel.app/Lissajous-Table-Grid/",
+   "url": "https://eng-amer-karim.pages.dev/Lissajous-Table-Grid/",
    "description": "A five-by-five grid of Lissajous curves, the colours running from yellow and green down to purple as the figures move.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Loading Spin",
-   "url": "https://eng-amer-karim.vercel.app/Loading-Spin/",
+   "url": "https://eng-amer-karim.pages.dev/Loading-Spin/",
    "description": "A ring of pink and red streaks spinning on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Loan Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Loan-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Loan-Calculator/",
    "description": "Enter the amount, the yearly interest rate and the number of years and read the monthly payment and the total paid.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Login Lamp",
-   "url": "https://eng-amer-karim.vercel.app/Login-Lamp/",
+   "url": "https://eng-amer-karim.pages.dev/Login-Lamp/",
    "description": "A dark login page with a lamp beside the form; clicking the lamp switches it on and the whole page glows warm.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Login Ring",
-   "url": "https://eng-amer-karim.vercel.app/Login-Ring/",
+   "url": "https://eng-amer-karim.pages.dev/Login-Ring/",
    "description": "A login card inside a ring of looping glowing lines; typing a username and password and pressing Sign in does nothing.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Login Signup Animation",
-   "url": "https://eng-amer-karim.vercel.app/Login-Signup-Animation/",
+   "url": "https://eng-amer-karim.pages.dev/Login-Signup-Animation/",
    "description": "A login card with a",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Login Signup Flip Animation",
-   "url": "https://eng-amer-karim.vercel.app/Login-Signup-Flip/",
+   "url": "https://eng-amer-karim.pages.dev/Login-Signup-Flip/",
    "description": "A white login card with an orange",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Logistic Map Bifurcation Explorer",
-   "url": "https://eng-amer-karim.vercel.app/Logistic-Bifurcation-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Logistic-Bifurcation-Explorer/",
    "description": "A bifurcation diagram of the logistic map with r min and r max fields and a Draw button; dragging the r slider redraws the cobweb plot and time series beside it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Long Distance Arc",
-   "url": "https://eng-amer-karim.vercel.app/Long-Distance-Arc/",
+   "url": "https://eng-amer-karim.pages.dev/Long-Distance-Arc/",
    "description": "A starfield with two glowing city markers joined by a dashed arc, with a dot travelling along it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lotka-Volterra Predator Prey Model",
-   "url": "https://eng-amer-karim.vercel.app/Lotka-Volterra-Predator-Prey/",
+   "url": "https://eng-amer-karim.pages.dev/Lotka-Volterra-Predator-Prey/",
    "description": "Sliders for growth, predation and death rates plus start prey and predator counts; the green and red population curves and the phase-space loop redraw, with peak readouts below.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Love-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Calculator/",
    "description": "A just-for-fun name compatibility tool: enter two names and read a playful score. Entertainment only, not a real assessment.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Compass",
-   "url": "https://eng-amer-karim.vercel.app/Love-Compass/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Compass/",
    "description": "A cream page with a brown compass dial whose needle swings round to point at a small pink heart moving around it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Constellation",
-   "url": "https://eng-amer-karim.vercel.app/Love-Constellation/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Constellation/",
    "description": "Pink stars joined by thin pink lines over a black starfield, shifting as it runs.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Letter Animation",
-   "url": "https://eng-amer-karim.vercel.app/Love-Letter/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Letter/",
    "description": "A pink",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Orbit Rings",
-   "url": "https://eng-amer-karim.vercel.app/Love-Orbit-Rings/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Orbit-Rings/",
    "description": "Four concentric rings on a dark page with a pink and a blue glowing dot circling them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Rain Umbrella",
-   "url": "https://eng-amer-karim.vercel.app/Love-Rain-Umbrella/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Rain-Umbrella/",
    "description": "Pink hearts fall like rain over a navy background, with a pink umbrella standing on the right.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Song Heart",
-   "url": "https://eng-amer-karim.vercel.app/Love-Song-Heart/",
+   "url": "https://eng-amer-karim.pages.dev/Love-Song-Heart/",
    "description": "A big glowing pink heart on a dark starfield, with speech bubbles such as",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love You Heart",
-   "url": "https://eng-amer-karim.vercel.app/Love-You-Heart/",
+   "url": "https://eng-amer-karim.pages.dev/Love-You-Heart/",
    "description": "A pink 3D heart made of layered ribbons turning on a black page; the caption says dragging left or right spins it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Lunar Lander",
-   "url": "https://eng-amer-karim.vercel.app/Lunar-Lander/",
+   "url": "https://eng-amer-karim.pages.dev/Lunar-Lander/",
    "description": "A white lander with an orange flame descends toward a green landing pad on a grey lunar surface, with a speed readout in the corner.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Magnetic Button",
-   "url": "https://eng-amer-karim.vercel.app/Magnetic-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Magnetic-Button/",
    "description": "A dark page with one glowing blue",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Magnetic Field Grid",
-   "url": "https://eng-amer-karim.vercel.app/Magnetic-Field-Compass-Grid/",
+   "url": "https://eng-amer-karim.pages.dev/Magnetic-Field-Compass-Grid/",
    "description": "A grid of tiny red and blue compass needles curving around a white centre point on a dark page, the needles turning as it runs.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Symmetry Mandala",
-   "url": "https://eng-amer-karim.vercel.app/Mandala-Spinner/",
+   "url": "https://eng-amer-karim.pages.dev/Mandala-Spinner/",
    "description": "Rainbow loops sweeping round like a spinning flower on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Mandelbrot Zoom",
-   "url": "https://eng-amer-karim.vercel.app/Mandelbrot-Zoom/",
+   "url": "https://eng-amer-karim.pages.dev/Mandelbrot-Zoom/",
    "description": "A close zoom into the Mandelbrot set, blue inside with pink and cyan filaments along the edge.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Markdown Editor",
-   "url": "https://eng-amer-karim.vercel.app/Markdown-Editor/",
+   "url": "https://eng-amer-karim.pages.dev/Markdown-Editor/",
    "description": "Write Markdown on the left and see the formatted page on the right as you type.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Infinite Marquee",
-   "url": "https://eng-amer-karim.vercel.app/Marquee-Logos-Scroll/",
+   "url": "https://eng-amer-karim.pages.dev/Marquee-Logos-Scroll/",
    "description": "Outlined cyan words DESIGN, CODE, CREATE and SHIP scroll sideways in a loop across a navy page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Mastermind Code",
-   "url": "https://eng-amer-karim.vercel.app/Mastermind-Code/",
+   "url": "https://eng-amer-karim.pages.dev/Mastermind-Code/",
    "description": "A four-peg Mastermind board: click a peg to cycle its colour, press Check, and a row of pegs scores each guess.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Math Sprint",
-   "url": "https://eng-amer-karim.vercel.app/Math-Sprint/",
+   "url": "https://eng-amer-karim.pages.dev/Math-Sprint/",
    "description": "Answer random arithmetic questions and watch the score go up.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Matrix Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Matrix-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Matrix-Calculator/",
    "description": "Enter two matrices up to 4 by 4.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Matrix Rain",
-   "url": "https://eng-amer-karim.vercel.app/Matrix-Rain/",
+   "url": "https://eng-amer-karim.pages.dev/Matrix-Rain/",
    "description": "Columns of green characters fall down a black screen.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Maze Generator",
-   "url": "https://eng-amer-karim.vercel.app/Maze-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Maze-Generator/",
    "description": "A green maze filling a black canvas that redraws itself, with a red square near the bottom edge.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Memory Cards",
-   "url": "https://eng-amer-karim.vercel.app/Memory-Cards/",
+   "url": "https://eng-amer-karim.pages.dev/Memory-Cards/",
    "description": "A memory matching game with sixteen cards and a move counter.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Memory Match Card Game",
-   "url": "https://eng-amer-karim.vercel.app/Memory-Match-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Memory-Match-Game/",
    "description": "Flip cards to find matching pairs.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Metaballs Blobs",
-   "url": "https://eng-amer-karim.vercel.app/Metaballs-Lava/",
+   "url": "https://eng-amer-karim.pages.dev/Metaballs-Lava/",
    "description": "Pixelated yellow and orange blobs drifting on a dark navy page, merging and splitting as they meet.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Metronome with Tap Tempo",
-   "url": "https://eng-amer-karim.vercel.app/Metronome-Pro/",
+   "url": "https://eng-amer-karim.pages.dev/Metronome-Pro/",
    "description": "A metronome with a tempo slider and -5/-1/+1/+5 buttons, a time signature picker and a row of beat lights that fill in turn once Start is pressed.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Minesweeper Lite",
-   "url": "https://eng-amer-karim.vercel.app/Minesweeper-Lite/",
+   "url": "https://eng-amer-karim.pages.dev/Minesweeper-Lite/",
    "description": "A nine-by-nine Minesweeper grid with a mines-left counter; clicking a square reveals its number and right-clicking drops a flag.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Modern Login Signup Form",
-   "url": "https://eng-amer-karim.vercel.app/Modern-Login-Signup/",
+   "url": "https://eng-amer-karim.pages.dev/Modern-Login-Signup/",
    "description": "A blue two-panel card: the Registration form sits beside a",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Molar Mass Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Molar-Mass-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Molar-Mass-Calculator/",
    "description": "Type any chemical formula, with brackets and hydrates like CuSO4.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Water Molecule",
-   "url": "https://eng-amer-karim.vercel.app/Molecule-Water-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Molecule-Water-3D/",
    "description": "A 3D water molecule, one red sphere with two white ones on grey bonds, turning slowly on a dark navy page, with",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Monte Carlo Pi Estimator",
-   "url": "https://eng-amer-karim.vercel.app/Monte-Carlo-Pi/",
+   "url": "https://eng-amer-karim.pages.dev/Monte-Carlo-Pi/",
    "description": "Throw random darts at a circle inside a square and watch the estimate of pi and its error settle as the darts pile up.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Moon And Heart Stars",
-   "url": "https://eng-amer-karim.vercel.app/Moon-And-Heart-Stars/",
+   "url": "https://eng-amer-karim.pages.dev/Moon-And-Heart-Stars/",
    "description": "A crescent moon and heart-shaped stars twinkle over a purple night sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Moon Phase Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Moon-Phase-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Moon-Phase-Calculator/",
    "description": "Find the Moon phase, age and illumination for any date, see a drawn moon, and list the next new and full moons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Moonlit Lake",
-   "url": "https://eng-amer-karim.vercel.app/Moonlit-Lake/",
+   "url": "https://eng-amer-karim.pages.dev/Moonlit-Lake/",
    "description": "A full moon over a starry sky, with its reflection rippling across dark water.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Morphing Particles To Text",
-   "url": "https://eng-amer-karim.vercel.app/Morphing-Particles-Text/",
+   "url": "https://eng-amer-karim.pages.dev/Morphing-Particles-Text/",
    "description": "Type a word and the particles on the canvas morph into it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Morse Code Translator",
-   "url": "https://eng-amer-karim.vercel.app/Morse-Code-Translator/",
+   "url": "https://eng-amer-karim.pages.dev/Morse-Code-Translator/",
    "description": "Type text and read it back as Morse code.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Loan and Mortgage Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Mortgage-Loan-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Mortgage-Loan-Calculator/",
    "description": "Calculate monthly payments, total interest and the full amortisation schedule for a loan, and test extra monthly payments against it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Music Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Music-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Music-Visualizer/",
    "description": "Colour bars rise and fall to a simulated beat, and clicking the page shifts their colours.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "N Queens Solver",
-   "url": "https://eng-amer-karim.vercel.app/N-Queens-Solver/",
+   "url": "https://eng-amer-karim.pages.dev/N-Queens-Solver/",
    "description": "Pick a board size from 4 to 12 and browse the solutions, or count them all and read the search tree size.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Navbar Menu Style",
-   "url": "https://eng-amer-karim.vercel.app/Navbar-Menu-Style/",
+   "url": "https://eng-amer-karim.pages.dev/Navbar-Menu-Style/",
    "description": "A pale blue page with a white pill nav bar holding five icon links; the active one shows as a blue pill with its label, and clicking another icon moves the pill and label to it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Navigation Tab Menu",
-   "url": "https://eng-amer-karim.vercel.app/Navigation-Tab-Menu/",
+   "url": "https://eng-amer-karim.pages.dev/Navigation-Tab-Menu/",
    "description": "Five icons in a rounded bar on a dark page; the active icon glows with a red line above it and its label shows under the bar, moving when another icon is clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Border Card",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Border-Card/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Border-Card/",
    "description": "A dark card titled Glow Card, captioned",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Butterfly",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Butterfly/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Butterfly/",
    "description": "Glowing neon rings trace a butterfly curve that is drawn live on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Heart Outline",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Heart-Outline/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Heart-Outline/",
    "description": "A glowing pink heart outline on a near-black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Sign",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Sign/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Sign/",
    "description": "OPEN 24/7 in glowing pink and cyan neon on a dark wall.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Underline Menu",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Underline-Menu/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Underline-Menu/",
    "description": "Four menu words, Home, Shop, Blog and Help, on a dark navy page; hovering one draws a glowing cyan underline under it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "3D UI x Neumorphism",
-   "url": "https://eng-amer-karim.vercel.app/Neumorphism-Lock-UI/",
+   "url": "https://eng-amer-karim.pages.dev/Neumorphism-Lock-UI/",
    "description": "AUTHENTICATION Verify Your Identity Enter the six digit code we sent to confirm access.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Newtons Cradle",
-   "url": "https://eng-amer-karim.vercel.app/Newtons-Cradle/",
+   "url": "https://eng-amer-karim.pages.dev/Newtons-Cradle/",
    "description": "Five silver balls hang from a bar on a dark page and swing one after another.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Procedural Island Terrain Generator",
-   "url": "https://eng-amer-karim.vercel.app/Noise-Terrain-Island-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Noise-Terrain-Island-Generator/",
    "description": "Set a seed, sea level, scale and octaves and it draws an island map with water, beach, forest, mountain and snow bands and reports the land coverage; Random seed makes a new island.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Nonogram (Picross) Puzzle",
-   "url": "https://eng-amer-karim.vercel.app/Nonogram-Puzzle/",
+   "url": "https://eng-amer-karim.pages.dev/Nonogram-Puzzle/",
    "description": "An 8x8 grid with number clues down the side and across the top; clicking cells fills them blue and a counter below shows how many of the needed cells are filled.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Draggable Notes",
-   "url": "https://eng-amer-karim.vercel.app/Notes-Wall-Draggable/",
+   "url": "https://eng-amer-karim.pages.dev/Notes-Wall-Draggable/",
    "description": "Three sticky notes on a dark wall; dragging a note moves it to a new spot.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Notification Toast",
-   "url": "https://eng-amer-karim.vercel.app/Notification-Toast/",
+   "url": "https://eng-amer-karim.pages.dev/Notification-Toast/",
    "description": "Press Show toast and a confirmation slides in.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Number To Words",
-   "url": "https://eng-amer-karim.vercel.app/Number-To-Words/",
+   "url": "https://eng-amer-karim.pages.dev/Number-To-Words/",
    "description": "Enter a number and read it spelled out in words.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "OTP Verification UI",
-   "url": "https://eng-amer-karim.vercel.app/OTP-Verification-Lock/",
+   "url": "https://eng-amer-karim.pages.dev/OTP-Verification-Lock/",
    "description": "A yellow safe dial with a green tick; pressing VERIFY &amp;amp; UNLOCK turns the dial to three code boxes and back.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Gravity Sandbox",
-   "url": "https://eng-amer-karim.vercel.app/Orbit-Gravity-Sandbox/",
+   "url": "https://eng-amer-karim.pages.dev/Orbit-Gravity-Sandbox/",
    "description": "A glowing sun with three planets circling it, each leaving a coloured trail.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Orbit Loader",
-   "url": "https://eng-amer-karim.vercel.app/Orbit-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Orbit-Loader/",
    "description": "Three small coloured dots circle a glowing yellow sun inside faint orbit rings.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Order Button",
-   "url": "https://eng-amer-karim.vercel.app/Order-Truck-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Order-Truck-Button/",
    "description": "A dark pill button on a white card that changes into a progress line and then shows Order placed after a click.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "404 Page",
-   "url": "https://eng-amer-karim.vercel.app/Page-404/",
+   "url": "https://eng-amer-karim.pages.dev/Page-404/",
    "description": "A 404 page with a big 404, a lost-looking message, a small cave drawing and a green Go to Home button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Colour Palette Generator",
-   "url": "https://eng-amer-karim.vercel.app/Palette-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Palette-Generator/",
    "description": "A five-colour palette from a base colour, with a lock on each swatch and the HEX values shown.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Palindrome Checker",
-   "url": "https://eng-amer-karim.vercel.app/Palindrome-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/Palindrome-Checker/",
    "description": "Type a phrase and read whether it is a palindrome, ignoring case and spaces.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Paper Boats River",
-   "url": "https://eng-amer-karim.vercel.app/Paper-Boats-River/",
+   "url": "https://eng-amer-karim.pages.dev/Paper-Boats-River/",
    "description": "A pink to peach sky over a blue sea where small sailboats drift between wavy lines.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Paper Lanterns",
-   "url": "https://eng-amer-karim.vercel.app/Paper-Lanterns/",
+   "url": "https://eng-amer-karim.pages.dev/Paper-Lanterns/",
    "description": "Many glowing orange paper lanterns of different sizes against a dark night sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Parallax Layers",
-   "url": "https://eng-amer-karim.vercel.app/Parallax-Layers/",
+   "url": "https://eng-amer-karim.pages.dev/Parallax-Layers/",
    "description": "Layered blue mountain ridges under a dusk sky with a pale sun.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Particle Heart",
-   "url": "https://eng-amer-karim.vercel.app/Particle-Heart-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Particle-Heart-3D/",
    "description": "A red heart made of thousands of particles turning in 3D on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Particle Repel",
-   "url": "https://eng-amer-karim.vercel.app/Particle-Text-Mouse/",
+   "url": "https://eng-amer-karim.pages.dev/Particle-Text-Mouse/",
    "description": "A thin blue ring of particles drifting on a dark navy page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Password Generator",
-   "url": "https://eng-amer-karim.vercel.app/Password-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Password-Generator/",
    "description": "Choose a length and generate a random password of that length.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Password Strength Checker",
-   "url": "https://eng-amer-karim.vercel.app/Password-Strength-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/Password-Strength-Checker/",
    "description": "Type a password and read its strength in bits, the estimated time to crack it, its length and any obvious weaknesses.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pathfinding Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Pathfinding-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Pathfinding-Visualizer/",
    "description": "Draw walls on the grid, move the start and goal, then watch BFS, Dijkstra, A* and greedy search explore it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Peacock Using Html+Css",
-   "url": "https://eng-amer-karim.vercel.app/Peacock-Glow/",
+   "url": "https://eng-amer-karim.pages.dev/Peacock-Glow/",
    "description": "A blue peacock on a black page whose fanned tail of glowing eye-shaped feathers opens and closes.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Peg Solitaire",
-   "url": "https://eng-amer-karim.vercel.app/Peg-Solitaire/",
+   "url": "https://eng-amer-karim.pages.dev/Peg-Solitaire/",
    "description": "Click a peg and then the hole two steps away to jump and remove it, with three boards, undo, hint, restart, and pegs-left and moves counters.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pendulum Wave",
-   "url": "https://eng-amer-karim.vercel.app/Pendulum-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Pendulum-Wave/",
    "description": "Fifteen coloured pendulums on dark strings swing out of step, sending a slow wave along the row.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Percentage Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Percentage-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Percentage-Calculator/",
    "description": "Work out a percentage of a number, and the percentage change from an old value to a new one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Periodic Table",
-   "url": "https://eng-amer-karim.vercel.app/Periodic-Table-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Periodic-Table-3D/",
    "description": "Element cards in 3D that rearrange between a flat table, a sphere, a helix and a grid with four buttons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Periodic Table Explorer",
-   "url": "https://eng-amer-karim.vercel.app/Periodic-Table-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Periodic-Table-Explorer/",
    "description": "An interactive periodic table of the first 54 elements with a search box and a filter by category.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Periodic Trends Chart",
-   "url": "https://eng-amer-karim.vercel.app/Periodic-Trends-Chart/",
+   "url": "https://eng-amer-karim.pages.dev/Periodic-Trends-Chart/",
    "description": "A grid of element tiles coloured green to red by electronegativity, each tile showing its symbol and value.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flow Field Particles",
-   "url": "https://eng-amer-karim.vercel.app/Perlin-Flow-Field/",
+   "url": "https://eng-amer-karim.pages.dev/Perlin-Flow-Field/",
    "description": "Colourful curved streaks drifting and curling over a dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ph Scale Beaker",
-   "url": "https://eng-amer-karim.vercel.app/Ph-Scale-Beaker/",
+   "url": "https://eng-amer-karim.pages.dev/Ph-Scale-Beaker/",
    "description": "A beaker of green liquid marked pH 7.0 with a colour scale from 1 to 14 across the top.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Phyllotaxis Rose",
-   "url": "https://eng-amer-karim.vercel.app/Phyllotaxis-Rose/",
+   "url": "https://eng-amer-karim.pages.dev/Phyllotaxis-Rose/",
    "description": "A spiral of red dots that keeps growing outward on a near-black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Piano",
-   "url": "https://eng-amer-karim.vercel.app/Piano/",
+   "url": "https://eng-amer-karim.pages.dev/Piano/",
    "description": "A row of piano keys that press down when clicked; the caption says you can also play them with the A S D F G H J keys.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pill Range Slider",
-   "url": "https://eng-amer-karim.vercel.app/Pill-Range-Slider/",
+   "url": "https://eng-amer-karim.pages.dev/Pill-Range-Slider/",
    "description": "A slider with a purple pill above it that shows the current value and follows the handle as you drag.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pinball Mini",
-   "url": "https://eng-amer-karim.vercel.app/Pinball-Mini/",
+   "url": "https://eng-amer-karim.pages.dev/Pinball-Mini/",
    "description": "A small pinball table with a white ball, five bumpers and two flippers at the bottom; the ball moves on its own and a click puts it back at the top.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pink Glass Cards",
-   "url": "https://eng-amer-karim.vercel.app/Pink-Glass-Cards/",
+   "url": "https://eng-amer-karim.pages.dev/Pink-Glass-Cards/",
    "description": "Three frosted glass cards on a pink to violet gradient that lift slightly when you point at them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pink Smoke Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Pink-Smoke-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Pink-Smoke-Hearts/",
    "description": "Soft pink hearts drift upward like smoke on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pink Spiral Flower",
-   "url": "https://eng-amer-karim.vercel.app/Pink-Spiral-Flower/",
+   "url": "https://eng-amer-karim.pages.dev/Pink-Spiral-Flower/",
    "description": "A pink flower drawn from spiral curves grows out from its stem over a few seconds.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pixel Art Editor",
-   "url": "https://eng-amer-karim.vercel.app/Pixel-Art-Editor/",
+   "url": "https://eng-amer-karim.pages.dev/Pixel-Art-Editor/",
    "description": "Draw on a pixel grid with pencil, eraser, fill and eyedropper tools, a 16 colour palette plus a custom colour, grid sizes from 8 to 32, undo, clear and PNG export.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pixel Racer",
-   "url": "https://eng-amer-karim.vercel.app/Pixel-Racer/",
+   "url": "https://eng-amer-karim.pages.dev/Pixel-Racer/",
    "description": "A top down three lane road where the arrow keys move your car between lanes while other cars come down the road.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pixelated Bat",
-   "url": "https://eng-amer-karim.vercel.app/Pixelated-Bat/",
+   "url": "https://eng-amer-karim.pages.dev/Pixelated-Bat/",
    "description": "A bat drawn from ink pixels flaps in the middle of the page; moving the cursor over it scatters the ink.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pomodoro Study Timer",
-   "url": "https://eng-amer-karim.vercel.app/Pomodoro-Study-Timer/",
+   "url": "https://eng-amer-karim.pages.dev/Pomodoro-Study-Timer/",
    "description": "A focus timer with study and break cycles, a long break every fourth session, a task list and today",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pomodoro Timer",
-   "url": "https://eng-amer-karim.vercel.app/Pomodoro-Timer/",
+   "url": "https://eng-amer-karim.pages.dev/Pomodoro-Timer/",
    "description": "A 25-minute focus timer with start, reset and skip.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pong",
-   "url": "https://eng-amer-karim.vercel.app/Pong/",
+   "url": "https://eng-amer-karim.pages.dev/Pong/",
    "description": "Two paddles and a ball on a black court with a dashed centre line; the paddles follow your mouse.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pop Up Card 3D",
-   "url": "https://eng-amer-karim.vercel.app/Pop-Up-Card-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Pop-Up-Card-3D/",
    "description": "A pink card reading With Love flips to a white card with a heart when you click it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pricing Cards",
-   "url": "https://eng-amer-karim.vercel.app/Pricing-Cards/",
+   "url": "https://eng-amer-karim.pages.dev/Pricing-Cards/",
    "description": "Three plan cards, Free, Popular and Contact, each with a Choose button that does nothing when pressed.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pricing Toggle",
-   "url": "https://eng-amer-karim.vercel.app/Pricing-Toggle-Monthly/",
+   "url": "https://eng-amer-karim.pages.dev/Pricing-Toggle-Monthly/",
    "description": "A pricing card with a Monthly and Yearly toggle above a 12 dollar per month price.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Prime Checker",
-   "url": "https://eng-amer-karim.vercel.app/Prime-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/Prime-Checker/",
    "description": "Enter a number and read whether it is prime, with its divisors listed when it is not.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sieve of Eratosthenes Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Prime-Sieve-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Prime-Sieve-Visualizer/",
    "description": "Run the sieve up to a limit and read the prime count, the twin prime pairs, the largest gap, and the prime factorisation and divisor count of any number.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Programmer&#x27;s Flowers",
-   "url": "https://eng-amer-karim.vercel.app/Programmer-Flowers/",
+   "url": "https://eng-amer-karim.pages.dev/Programmer-Flowers/",
    "description": "A heart shaped vine with leaves and flowers grows from a single line; clicking grows it again.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Progress Steps",
-   "url": "https://eng-amer-karim.vercel.app/Progress-Steps/",
+   "url": "https://eng-amer-karim.pages.dev/Progress-Steps/",
    "description": "A four-step progress indicator that shows Step 1 of 4 with Back and Next buttons.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Projectile Motion Lab",
-   "url": "https://eng-amer-karim.vercel.app/Projectile-Motion-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Projectile-Motion-Lab/",
    "description": "Clicking launches a yellow ball from the bottom left in an arc that leaves a dotted trail.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pulse Hearts Grid",
-   "url": "https://eng-amer-karim.vercel.app/Pulse-Hearts-Grid/",
+   "url": "https://eng-amer-karim.pages.dev/Pulse-Hearts-Grid/",
    "description": "A full screen grid of hearts that pulse in size and colour in a wave.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Punnett Square Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Punnett-Square-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Punnett-Square-Calculator/",
    "description": "Cross two parents for one or two genes and read the Punnett square with genotype and phenotype ratios and probabilities.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Pythagoras Squares",
-   "url": "https://eng-amer-karim.vercel.app/Pythagoras-Squares/",
+   "url": "https://eng-amer-karim.pages.dev/Pythagoras-Squares/",
    "description": "A right triangle with a square on each leg and on the hypotenuse, and a corner readout of a2, b2 and c2; dragging the mouse resizes the squares.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Qibla Direction Finder",
-   "url": "https://eng-amer-karim.vercel.app/Qibla-Direction-Finder/",
+   "url": "https://eng-amer-karim.pages.dev/Qibla-Direction-Finder/",
    "description": "Enter a latitude and longitude or pick a city and read the Qibla bearing and the distance to the Kaaba.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Quadratic Equation Solver",
-   "url": "https://eng-amer-karim.vercel.app/Quadratic-Solver/",
+   "url": "https://eng-amer-karim.pages.dev/Quadratic-Solver/",
    "description": "Enter a, b and c for ax^2 + bx + c = 0.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Quote Generator",
-   "url": "https://eng-amer-karim.vercel.app/Quote-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Quote-Generator/",
    "description": "Show a new quote with its author each time you press New quote.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "RC Circuit Charge and Discharge",
-   "url": "https://eng-amer-karim.vercel.app/RC-Circuit-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/RC-Circuit-Lab/",
    "description": "Sliders for R, C and V0 with Charge, Discharge and Reset buttons; Charge animates the voltage and current readout and draws the two curves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Radial Menu",
-   "url": "https://eng-amer-karim.vercel.app/Radial-Menu/",
+   "url": "https://eng-amer-karim.pages.dev/Radial-Menu/",
    "description": "One round + button that spreads five lettered buttons A to E around it in an arc and turns into an x when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Radioactive Decay and Half Life",
-   "url": "https://eng-amer-karim.vercel.app/Radioactive-Decay/",
+   "url": "https://eng-amer-karim.pages.dev/Radioactive-Decay/",
    "description": "Watch a grid of atoms decay at random.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rain On Window",
-   "url": "https://eng-amer-karim.vercel.app/Rain-On-Window/",
+   "url": "https://eng-amer-karim.pages.dev/Rain-On-Window/",
    "description": "Droplets bead and run down a blue window pane.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rainbow Lotus",
-   "url": "https://eng-amer-karim.vercel.app/Rainbow-Lotus/",
+   "url": "https://eng-amer-karim.pages.dev/Rainbow-Lotus/",
    "description": "A glowing rainbow lotus made of overlapping petals, animating on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rainbow Sine Rings",
-   "url": "https://eng-amer-karim.vercel.app/Rainbow-Sine-Rings/",
+   "url": "https://eng-amer-karim.pages.dev/Rainbow-Sine-Rings/",
    "description": "Concentric wavy rings in rainbow colours rippling outwards on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Random Name Picker",
-   "url": "https://eng-amer-karim.vercel.app/Random-Name-Picker/",
+   "url": "https://eng-amer-karim.pages.dev/Random-Name-Picker/",
    "description": "Paste a list of names, one per line, and pick one at random.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Reaction Time",
-   "url": "https://eng-amer-karim.vercel.app/Reaction-Time/",
+   "url": "https://eng-amer-karim.pages.dev/Reaction-Time/",
    "description": "Click when the screen turns green and read the reaction time in milliseconds.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Reaction Time Tester",
-   "url": "https://eng-amer-karim.vercel.app/Reaction-Time-Tester/",
+   "url": "https://eng-amer-karim.pages.dev/Reaction-Time-Tester/",
    "description": "Measure your reaction time: wait for the screen to turn green, then click as fast as you can.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Reading Time Estimator",
-   "url": "https://eng-amer-karim.vercel.app/Reading-Time-Estimator/",
+   "url": "https://eng-amer-karim.pages.dev/Reading-Time-Estimator/",
    "description": "Paste an article and read how many minutes it takes to read.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Red Mandala Flower",
-   "url": "https://eng-amer-karim.vercel.app/Red-Mandala-Flower/",
+   "url": "https://eng-amer-karim.pages.dev/Red-Mandala-Flower/",
    "description": "A red glowing line-drawn mandala flower on a black page, with the pattern animating.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Refraction And Snells Law",
-   "url": "https://eng-amer-karim.vercel.app/Refraction-Snell-Law/",
+   "url": "https://eng-amer-karim.pages.dev/Refraction-Snell-Law/",
    "description": "A yellow ray bending as it passes from air (n=1.00) into water (n=1.33); moving the mouse changes the angle of the incoming ray.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Regex Tester",
-   "url": "https://eng-amer-karim.vercel.app/Regex-Tester/",
+   "url": "https://eng-amer-karim.pages.dev/Regex-Tester/",
    "description": "Type a regular expression and a test text.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Resistor Color Code Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Resistor-Color-Code/",
+   "url": "https://eng-amer-karim.pages.dev/Resistor-Color-Code/",
    "description": "Pick the bands of a resistor and read its value and tolerance, or type a value and see the bands.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Responsive Grid Layout",
-   "url": "https://eng-amer-karim.vercel.app/Responsive-Grid-Layout/",
+   "url": "https://eng-amer-karim.pages.dev/Responsive-Grid-Layout/",
    "description": "Desktop, Tablet and Mobile buttons that switch a coloured layout preview between 900px, 558px and a stacked 306px column.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Reversi (Othello) vs Computer",
-   "url": "https://eng-amer-karim.vercel.app/Reversi-vs-AI/",
+   "url": "https://eng-amer-karim.pages.dev/Reversi-vs-AI/",
    "description": "Othello against a minimax computer; clicking a legal-move dot flips the discs it traps, the computer answers, and the score updates.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Riemann Sum Integrator",
-   "url": "https://eng-amer-karim.vercel.app/Riemann-Sum-Integrator/",
+   "url": "https://eng-amer-karim.pages.dev/Riemann-Sum-Integrator/",
    "description": "Pick a function, an interval and a number of rectangles and compare the left, right, midpoint and trapezoid sums against the exact area.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ring Box 3D",
-   "url": "https://eng-amer-karim.vercel.app/Ring-Box-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Ring-Box-3D/",
    "description": "A red 3D box that lifts its lid and raises a gold ring with a diamond when you click it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ripple Button",
-   "url": "https://eng-amer-karim.vercel.app/Ripple-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Ripple-Button/",
    "description": "A single Click me button that sends a ripple out from the point you click.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rock Paper Scissors",
-   "url": "https://eng-amer-karim.vercel.app/Rock-Paper-Scissors/",
+   "url": "https://eng-amer-karim.pages.dev/Rock-Paper-Scissors/",
    "description": "Choose rock, paper or scissors and watch the running score against the computer.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rocket Equation and Staging Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Rocket-Equation/",
+   "url": "https://eng-amer-karim.pages.dev/Rocket-Equation/",
    "description": "Set dry mass, fuel mass and specific impulse for each stage and read the delta-v per stage and whether the total is enough for low Earth orbit.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Roman Numeral Converter and Quiz",
-   "url": "https://eng-amer-karim.vercel.app/Roman-Numeral-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Roman-Numeral-Converter/",
    "description": "Convert a number from 1 to 3999 to Roman numerals with a step-by-step breakdown, read a numeral back as a number, and practise in a quiz.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Roman Numerals",
-   "url": "https://eng-amer-karim.vercel.app/Roman-Numerals/",
+   "url": "https://eng-amer-karim.pages.dev/Roman-Numerals/",
    "description": "Type a number and read it as Roman numerals.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Romantic Buttons Set",
-   "url": "https://eng-amer-karim.vercel.app/Romantic-Buttons-Set/",
+   "url": "https://eng-amer-karim.pages.dev/Romantic-Buttons-Set/",
    "description": "Six pill button styles on a purple page: Gradient, Outline, Glow, Ribbon, Glass and Fill; clicking Glow showed no visible change.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Romantic Dinner Table",
-   "url": "https://eng-amer-karim.vercel.app/Romantic-Dinner-Table/",
+   "url": "https://eng-amer-karim.pages.dev/Romantic-Dinner-Table/",
    "description": "A table set for two with two plates, two glasses, two lit candles and a small heart, with the candle glow flickering.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Bloom",
-   "url": "https://eng-amer-karim.vercel.app/Rose-Bloom/",
+   "url": "https://eng-amer-karim.pages.dev/Rose-Bloom/",
    "description": "A glowing pink line-drawn flower whose petal loops sweep around as it animates on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Gold Gradient",
-   "url": "https://eng-amer-karim.vercel.app/Rose-Gold-Gradient/",
+   "url": "https://eng-amer-karim.pages.dev/Rose-Gold-Gradient/",
    "description": "A soft pink to gold gradient filling the page with the words Rose Gold in the centre, with the gradient slowly drifting.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Gold Particle Wave",
-   "url": "https://eng-amer-karim.vercel.app/Rose-Gold-Particles-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Rose-Gold-Particles-Wave/",
    "description": "Rows of glowing rose-gold dots forming moving wave lines across a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Login Form",
-   "url": "https://eng-amer-karim.vercel.app/Rose-Login-Form/",
+   "url": "https://eng-amer-karim.pages.dev/Rose-Login-Form/",
    "description": "A frosted sign-in card on a pink gradient with Email and Password fields, a Sign in button and a Forgot password link; pressing Sign in empty asks you to fill the Email field.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rose Animation",
-   "url": "https://eng-amer-karim.vercel.app/Rose-Particles/",
+   "url": "https://eng-amer-karim.pages.dev/Rose-Particles/",
    "description": "A rose built from thousands of red and green particles; moving the pointer turns it in 3D.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rotating 3D Cube",
-   "url": "https://eng-amer-karim.vercel.app/Rotating-Cube-Menu/",
+   "url": "https://eng-amer-karim.pages.dev/Rotating-Cube-Menu/",
    "description": "A blue wireframe cube with the numbers 1 to 6 on its faces, tumbling on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rope Physics",
-   "url": "https://eng-amer-karim.vercel.app/Rubber-Band-Physics/",
+   "url": "https://eng-amer-karim.pages.dev/Rubber-Band-Physics/",
    "description": "A red dot with a yellow band attached; dragging the dot bends the band and it wobbles.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Rubik CSS Cube",
-   "url": "https://eng-amer-karim.vercel.app/Rubik-CSS-Cube/",
+   "url": "https://eng-amer-karim.pages.dev/Rubik-CSS-Cube/",
    "description": "A 3D Rubik",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "SIR Epidemic Simulator",
-   "url": "https://eng-amer-karim.vercel.app/SIR-Epidemic-Simulator/",
+   "url": "https://eng-amer-karim.pages.dev/SIR-Epidemic-Simulator/",
    "description": "Sliders for beta, gamma and vaccinated share run an SIR model and print R0, peak infected and herd immunity beside a plot of the three curves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Falling Sand",
-   "url": "https://eng-amer-karim.vercel.app/Sand-Pile-Falling/",
+   "url": "https://eng-amer-karim.pages.dev/Sand-Pile-Falling/",
    "description": "A pixel grid where orange sand falls in a stream and piles up into a mound.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Santa Road For Gifts",
-   "url": "https://eng-amer-karim.vercel.app/Santa-Road-Gifts/",
+   "url": "https://eng-amer-karim.pages.dev/Santa-Road-Gifts/",
    "description": "Hold to grow a white bridge from the santa",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Screen Ppi Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Screen-Ruler-PPI/",
+   "url": "https://eng-amer-karim.pages.dev/Screen-Ruler-PPI/",
    "description": "Enter a screen",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Scroll Progress Bar",
-   "url": "https://eng-amer-karim.vercel.app/Scroll-Progress-Article/",
+   "url": "https://eng-amer-karim.pages.dev/Scroll-Progress-Article/",
    "description": "A long page of filler text with a fixed bar at the top that fills up as you scroll.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Send Button Reimagined",
-   "url": "https://eng-amer-karim.vercel.app/Send-Button-Reimagined/",
+   "url": "https://eng-amer-karim.pages.dev/Send-Button-Reimagined/",
    "description": "A single Send button that turns green and reads Sent on its own after about a second.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Shooting Stars Wish",
-   "url": "https://eng-amer-karim.vercel.app/Shooting-Stars-Wish/",
+   "url": "https://eng-amer-karim.pages.dev/Shooting-Stars-Wish/",
    "description": "A night sky of small twinkling stars with shooting stars streaking across it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sierpinski Chaos Game",
-   "url": "https://eng-amer-karim.vercel.app/Sierpinski-Triangle-Chaos/",
+   "url": "https://eng-amer-karim.pages.dev/Sierpinski-Triangle-Chaos/",
    "description": "A cyan Sierpinski triangle made of hundreds of small triangles, with the pattern changing as it runs.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Simon Says",
-   "url": "https://eng-amer-karim.vercel.app/Simon-Says/",
+   "url": "https://eng-amer-karim.pages.dev/Simon-Says/",
    "description": "Four coloured pads and a Start button; press Start, watch the sequence, then click the pads back in the same order to reach the next round.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Unit Circle Sine Cosine",
-   "url": "https://eng-amer-karim.vercel.app/Sine-Cosine-Unit-Circle/",
+   "url": "https://eng-amer-karim.pages.dev/Sine-Cosine-Unit-Circle/",
    "description": "A unit circle with a point going round it that traces the sine curve to its right.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Skeleton Loader",
-   "url": "https://eng-amer-karim.vercel.app/Skeleton-Loader/",
+   "url": "https://eng-amer-karim.pages.dev/Skeleton-Loader/",
    "description": "A grey placeholder card with a circle avatar and text bars, with a shimmer that keeps sweeping across them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sketchpad Drawing App",
-   "url": "https://eng-amer-karim.vercel.app/Sketchpad-Drawing-App/",
+   "url": "https://eng-amer-karim.pages.dev/Sketchpad-Drawing-App/",
    "description": "A drawing canvas with brush, eraser, line, rectangle and circle tools, colour, size and opacity controls, undo, redo, clear and save PNG; dragging draws a line.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Skewed Hover Gallery",
-   "url": "https://eng-amer-karim.vercel.app/Skewed-Hover-Gallery/",
+   "url": "https://eng-amer-karim.pages.dev/Skewed-Hover-Gallery/",
    "description": "Five skewed colour bars that straighten and grow taller when the pointer is over them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Slide Carousel",
-   "url": "https://eng-amer-karim.vercel.app/Slide-Carousel/",
+   "url": "https://eng-amer-karim.pages.dev/Slide-Carousel/",
    "description": "A card carousel reading One, Two, Three and Four with arrow buttons and four dots; the arrows move to the next slide.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sliding Puzzle with A* Solver",
-   "url": "https://eng-amer-karim.vercel.app/Sliding-Puzzle-Solver/",
+   "url": "https://eng-amer-karim.pages.dev/Sliding-Puzzle-Solver/",
    "description": "Shuffle a 3 by 3 or 4 by 4 board and let A* play the shortest solution it finds, counted in moves.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Dragon Curve",
-   "url": "https://eng-amer-karim.vercel.app/Snake-Fractal-Dragon/",
+   "url": "https://eng-amer-karim.pages.dev/Snake-Fractal-Dragon/",
    "description": "A thin magenta dragon curve drawn as one continuous line on a dark page, still once it finishes.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Snake Game",
-   "url": "https://eng-amer-karim.vercel.app/Snake-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Snake-Game/",
    "description": "A grid snake demo with a green snake, a red food dot and a score line, with a note to use the arrow keys.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Snow Fox Animated",
-   "url": "https://eng-amer-karim.vercel.app/Snow-Fox/",
+   "url": "https://eng-amer-karim.pages.dev/Snow-Fox/",
    "description": "A white arctic fox stands in falling snow on a lavender evening.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Solar Orbit",
-   "url": "https://eng-amer-karim.vercel.app/Solar-Orbit/",
+   "url": "https://eng-amer-karim.pages.dev/Solar-Orbit/",
    "description": "The sun and six planets turning on labelled orbits.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sorting Algorithm Race",
-   "url": "https://eng-amer-karim.vercel.app/Sorting-Race-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Sorting-Race-Visualizer/",
    "description": "Watch bubble, insertion, selection, merge, quick and heap sort race on the same data.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sorting Visualizer",
-   "url": "https://eng-amer-karim.vercel.app/Sorting-Visualizer/",
+   "url": "https://eng-amer-karim.pages.dev/Sorting-Visualizer/",
    "description": "A full-screen animation of bars bubble-sorting themselves, then shuffling and starting again.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Space Invaders Lite",
-   "url": "https://eng-amer-karim.vercel.app/Space-Invaders-Lite/",
+   "url": "https://eng-amer-karim.pages.dev/Space-Invaders-Lite/",
    "description": "Rows of coloured invaders above a green ship that plays itself, with the score rising as it goes.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Cursor Glow",
-   "url": "https://eng-amer-karim.vercel.app/Sparkle-Heart-Cursor-Glow/",
+   "url": "https://eng-amer-karim.pages.dev/Sparkle-Heart-Cursor-Glow/",
    "description": "A layered pink heart with a small white heart inside it, centred on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Speed Distance Time",
-   "url": "https://eng-amer-karim.vercel.app/Speed-Distance-Time/",
+   "url": "https://eng-amer-karim.pages.dev/Speed-Distance-Time/",
    "description": "Enter a distance and a time and read the speed in km/h and m/s.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Spider Cursor",
-   "url": "https://eng-amer-karim.vercel.app/Spider-Cursor/",
+   "url": "https://eng-amer-karim.pages.dev/Spider-Cursor/",
    "description": "A burst of thin white curved lines that trails the pointer like spider legs on a black page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Spiral Animation",
-   "url": "https://eng-amer-karim.vercel.app/Spiral-Animation/",
+   "url": "https://eng-amer-karim.pages.dev/Spiral-Animation/",
    "description": "Golden trails trace a turning spiral on black.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Spirograph",
-   "url": "https://eng-amer-karim.vercel.app/Spirograph/",
+   "url": "https://eng-amer-karim.pages.dev/Spirograph/",
    "description": "A rosette of overlapping coloured petals drawn in a ring around an empty centre, still once it is drawn.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Split Circle Logo Animation",
-   "url": "https://eng-amer-karim.vercel.app/Split-Circle-Logo/",
+   "url": "https://eng-amer-karim.pages.dev/Split-Circle-Logo/",
    "description": "A circle split into purple and orange halves by a white band inside a glowing ring, with SPLIT below it, filling in colour as the page loads.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Spring Mass Oscillator",
-   "url": "https://eng-amer-karim.vercel.app/Spring-Mass-Oscillator/",
+   "url": "https://eng-amer-karim.pages.dev/Spring-Mass-Oscillator/",
    "description": "A zigzag spring holding a red block that bobs up and down, with a cyan line tracing the motion beside it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Stacked Cards Hover",
-   "url": "https://eng-amer-karim.vercel.app/Stacked-Cards-Hover/",
+   "url": "https://eng-amer-karim.pages.dev/Stacked-Cards-Hover/",
    "description": "Three cards stacked on top of each other that fan out into a row when the pointer moves over them.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Standing Waves on a String",
-   "url": "https://eng-amer-karim.vercel.app/Standing-Waves/",
+   "url": "https://eng-amer-karim.pages.dev/Standing-Waves/",
    "description": "Sliders for harmonic, length, tension and density redraw a vibrating string and update its wavelength, frequency, node and antinode readouts.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Star Rating",
-   "url": "https://eng-amer-karim.vercel.app/Star-Rating-Click/",
+   "url": "https://eng-amer-karim.pages.dev/Star-Rating-Click/",
    "description": "Click a star to rate and read the label that comes back.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Starfield Warp",
-   "url": "https://eng-amer-karim.vercel.app/Starfield-Warp/",
+   "url": "https://eng-amer-karim.pages.dev/Starfield-Warp/",
    "description": "White streaks race outward from the centre of a black screen like stars at warp speed.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Starry Night Swing",
-   "url": "https://eng-amer-karim.vercel.app/Starry-Night-Swing/",
+   "url": "https://eng-amer-karim.pages.dev/Starry-Night-Swing/",
    "description": "A wooden swing hanging from a branch in a night sky, swaying gently while glowing fireflies drift around it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Statistics Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Statistics-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Statistics-Calculator/",
    "description": "Paste a list of numbers and read the mean, median, mode, range, quartiles, variance, standard deviation and outliers, with a histogram and a box plot.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Step Sequencer Drum Machine",
-   "url": "https://eng-amer-karim.vercel.app/Step-Sequencer-Drum-Machine/",
+   "url": "https://eng-amer-karim.pages.dev/Step-Sequencer-Drum-Machine/",
    "description": "A 16 step grid for kick, snare, hi-hat and clap with tempo and swing sliders, cells that toggle on click, and a playhead that runs when you press Play.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sticky Notes",
-   "url": "https://eng-amer-karim.vercel.app/Sticky-Notes/",
+   "url": "https://eng-amer-karim.pages.dev/Sticky-Notes/",
    "description": "A wall of sticky notes with a New note button and an x to remove each one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Stopwatch",
-   "url": "https://eng-amer-karim.vercel.app/Stopwatch/",
+   "url": "https://eng-amer-karim.pages.dev/Stopwatch/",
    "description": "Start, lap and reset a stopwatch that counts in hundredths of a second.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Stopwatch and Lap Timer",
-   "url": "https://eng-amer-karim.vercel.app/Stopwatch-Lap-Timer/",
+   "url": "https://eng-amer-karim.pages.dev/Stopwatch-Lap-Timer/",
    "description": "Start, lap and reset a stopwatch that lists every lap with its split and total time.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Stroop Color Test",
-   "url": "https://eng-amer-karim.vercel.app/Stroop-Color-Test/",
+   "url": "https://eng-amer-karim.pages.dev/Stroop-Color-Test/",
    "description": "A colour word appears in a different ink colour, and clicking the button that matches the ink scores a point.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sudoku Solver and Generator",
-   "url": "https://eng-amer-karim.vercel.app/Sudoku-Solver/",
+   "url": "https://eng-amer-karim.pages.dev/Sudoku-Solver/",
    "description": "Generate or enter a Sudoku puzzle and solve it by backtracking, which reports whether the solution is unique.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sunrise Garden Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Sunrise-Garden-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Sunrise-Garden-Hearts/",
    "description": "A yellow sun rising over a green field of pink hearts on long stems.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sunrise and Sunset Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Sunrise-Sunset-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Sunrise-Sunset-Calculator/",
    "description": "Enter a place and a date and read sunrise, solar noon, sunset and the day length.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sunset Sea",
-   "url": "https://eng-amer-karim.vercel.app/Sunset-Sea/",
+   "url": "https://eng-amer-karim.pages.dev/Sunset-Sea/",
    "description": "A low sun sets over the sea and lays a golden path of light across the water.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Super Mario CSS",
-   "url": "https://eng-amer-karim.vercel.app/Super-Mario-CSS/",
+   "url": "https://eng-amer-karim.pages.dev/Super-Mario-CSS/",
    "description": "A small Mario-style platformer with coins, score and lives above a level of ? blocks and goombas; the start button begins play.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Swan Heart Lake",
-   "url": "https://eng-amer-karim.vercel.app/Swan-Heart-Lake/",
+   "url": "https://eng-amer-karim.pages.dev/Swan-Heart-Lake/",
    "description": "A white swan",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Swing Christmas Tree",
-   "url": "https://eng-amer-karim.vercel.app/Swing-Christmas-Tree/",
+   "url": "https://eng-amer-karim.pages.dev/Swing-Christmas-Tree/",
    "description": "A Christmas tree built from strings of coloured lights with a yellow star on top, swaying when dragged.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Sun Moon Pill Switch",
-   "url": "https://eng-amer-karim.vercel.app/Switch-Pill-Icons/",
+   "url": "https://eng-amer-karim.pages.dev/Switch-Pill-Icons/",
    "description": "A pill toggle with sun and moon icons whose knob slides to the other side when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tabs Underline",
-   "url": "https://eng-amer-karim.vercel.app/Tabs-Underline/",
+   "url": "https://eng-amer-karim.pages.dev/Tabs-Underline/",
    "description": "Three tabs, Overview, Specs and Reviews, with an underline that moves to the chosen tab and swaps the panel text.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Digital Tasbih Counter",
-   "url": "https://eng-amer-karim.vercel.app/Tasbih-Counter/",
+   "url": "https://eng-amer-karim.pages.dev/Tasbih-Counter/",
    "description": "Tap to count dhikr against a target, with a round counter, a lifetime total and an undo.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Teal Neon Butterfly",
-   "url": "https://eng-amer-karim.vercel.app/Teal-Neon-Butterfly/",
+   "url": "https://eng-amer-karim.pages.dev/Teal-Neon-Butterfly/",
    "description": "A teal glowing butterfly drawn in neon lines on black, with faint dotted trails drifting around it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Temperature Converter",
-   "url": "https://eng-amer-karim.vercel.app/Temperature-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Temperature-Converter/",
    "description": "Enter a Celsius temperature and read it in Fahrenheit and kelvin.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tetris Lite",
-   "url": "https://eng-amer-karim.vercel.app/Tetris-Lite/",
+   "url": "https://eng-amer-karim.pages.dev/Tetris-Lite/",
    "description": "A tall board with falling coloured blocks and a Lines counter above it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Text Diff Checker",
-   "url": "https://eng-amer-karim.vercel.app/Text-Diff-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/Text-Diff-Checker/",
    "description": "Paste two versions of a text and read a line-by-line diff, with the added, removed and unchanged lines counted.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Animation",
-   "url": "https://eng-amer-karim.vercel.app/Text-Heart/",
+   "url": "https://eng-amer-karim.pages.dev/Text-Heart/",
    "description": "A heart made of many overlapping I love you words on black, drawn again each time you click.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Text Readability Analyzer",
-   "url": "https://eng-amer-karim.vercel.app/Text-Readability-Analyzer/",
+   "url": "https://eng-amer-karim.pages.dev/Text-Readability-Analyzer/",
    "description": "Paste text and read the word, sentence and syllable counts, the Flesch reading ease, the grade level and the most frequent words.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tic Tac Toe",
-   "url": "https://eng-amer-karim.vercel.app/Tic-Tac-Toe-AI/",
+   "url": "https://eng-amer-karim.pages.dev/Tic-Tac-Toe-AI/",
    "description": "A three by three board where you play X against the computer",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tic Tac Toe Unbeatable AI with Variants",
-   "url": "https://eng-amer-karim.vercel.app/Tic-Tac-Toe-Minimax-Plus/",
+   "url": "https://eng-amer-karim.pages.dev/Tic-Tac-Toe-Minimax-Plus/",
    "description": "Tic tac toe against a minimax AI with board size and difficulty menus, a new game button, a scoreboard and a count of positions the AI searched.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tile Gallery",
-   "url": "https://eng-amer-karim.vercel.app/Tile-Gallery/",
+   "url": "https://eng-amer-karim.pages.dev/Tile-Gallery/",
    "description": "Eight numbered gradient tiles in a four by two grid on a dark page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tilt Card",
-   "url": "https://eng-amer-karim.vercel.app/Tilt-Card/",
+   "url": "https://eng-amer-karim.pages.dev/Tilt-Card/",
    "description": "A gradient card that tilts in 3D towards the pointer.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Time Zone Clock",
-   "url": "https://eng-amer-karim.vercel.app/Time-Zone-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Time-Zone-Clock/",
    "description": "A card listing the current time in Cairo, London, New York, Tokyo and Sydney, ticking every second.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Timed Card Opening",
-   "url": "https://eng-amer-karim.vercel.app/Timed-Card-Slider/",
+   "url": "https://eng-amer-karim.pages.dev/Timed-Card-Slider/",
    "description": "A hero card that switches to the next destination every few seconds, with a country label, city, one-line note and three upcoming cards.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tip Calculator",
-   "url": "https://eng-amer-karim.vercel.app/Tip-Calculator/",
+   "url": "https://eng-amer-karim.pages.dev/Tip-Calculator/",
    "description": "Enter the bill, the tip percentage and the number of people and read the total and the share each person pays.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Acid Base Titration Curve",
-   "url": "https://eng-amer-karim.vercel.app/Titration-Curve/",
+   "url": "https://eng-amer-karim.pages.dev/Titration-Curve/",
    "description": "A titration simulator where you pick an acid and drag the base slider to watch the pH curve, equivalence point and suggested indicator update.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "To-Do List",
-   "url": "https://eng-amer-karim.vercel.app/To-Do-App/",
+   "url": "https://eng-amer-karim.pages.dev/To-Do-App/",
    "description": "Add tasks to a list, each with an x to remove it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Toggle Switches",
-   "url": "https://eng-amer-karim.vercel.app/Toggle-Switches/",
+   "url": "https://eng-amer-karim.pages.dev/Toggle-Switches/",
    "description": "Four glowing pill switches in green, blue, red and yellow that slide on and off when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Theme Switch Cards",
-   "url": "https://eng-amer-karim.vercel.app/Toggle-Theme-Cards/",
+   "url": "https://eng-amer-karim.pages.dev/Toggle-Theme-Cards/",
    "description": "A card with three colour dots that recolour it smoothly when you pick one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tone and Frequency Generator",
-   "url": "https://eng-amer-karim.vercel.app/Tone-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Tone-Generator/",
    "description": "A pure tone generator with a waveform menu, note picker, frequency and volume sliders, a live waveform canvas, play and stop, and a frequency sweep.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tower Stack",
-   "url": "https://eng-amer-karim.vercel.app/Tower-Stack/",
+   "url": "https://eng-amer-karim.pages.dev/Tower-Stack/",
    "description": "A stacking game on a gradient sky where each click drops a block on the tower and the counter above keeps score.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tower of Hanoi Solver",
-   "url": "https://eng-amer-karim.vercel.app/Tower-of-Hanoi/",
+   "url": "https://eng-amer-karim.pages.dev/Tower-of-Hanoi/",
    "description": "Choose 2 to 10 disks and watch the optimal solution play out, with the move count against the minimum of 2^n - 1.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Truth Table Generator",
-   "url": "https://eng-amer-karim.vercel.app/Truth-Table-Generator/",
+   "url": "https://eng-amer-karim.pages.dev/Truth-Table-Generator/",
    "description": "Type a boolean expression using variables A to F.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tube Clock",
-   "url": "https://eng-amer-karim.vercel.app/Tube-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Tube-Clock/",
    "description": "A glowing glass tube clock stacking the hours, minutes and seconds, which you click to switch off and on.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Tulip Field",
-   "url": "https://eng-amer-karim.vercel.app/Tulip-Field/",
+   "url": "https://eng-amer-karim.pages.dev/Tulip-Field/",
    "description": "Red, pink and orange tulips scattered across a green field under a pale blue sky.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Twin Flames",
-   "url": "https://eng-amer-karim.vercel.app/Twin-Flames/",
+   "url": "https://eng-amer-karim.pages.dev/Twin-Flames/",
    "description": "Two flame-shaped plumes flickering above a thin pale line on a dark brown page.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Typewriter Hero",
-   "url": "https://eng-amer-karim.vercel.app/Typewriter-Hero/",
+   "url": "https://eng-amer-karim.pages.dev/Typewriter-Hero/",
    "description": "A headline that types itself out character by character and restarts when you click.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Typing Headline",
-   "url": "https://eng-amer-karim.vercel.app/Typing-Cursor-Headline/",
+   "url": "https://eng-amer-karim.pages.dev/Typing-Cursor-Headline/",
    "description": "A single headline word that types, erases and swaps to the next word with a blinking cursor.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Typing Test",
-   "url": "https://eng-amer-karim.vercel.app/Typing-Test/",
+   "url": "https://eng-amer-karim.pages.dev/Typing-Test/",
    "description": "Type the sentence shown and read the words per minute.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ulam Prime Spiral",
-   "url": "https://eng-amer-karim.vercel.app/Ulam-Spiral/",
+   "url": "https://eng-amer-karim.pages.dev/Ulam-Spiral/",
    "description": "A square spiral of numbers with the primes marked, a grid size slider, start number, display mode and live prime and twin prime counts.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Unit Converter",
-   "url": "https://eng-amer-karim.vercel.app/Unit-Converter/",
+   "url": "https://eng-amer-karim.pages.dev/Unit-Converter/",
    "description": "Convert a value between metres, kilometres, miles, feet and inches.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Unit Converter",
-   "url": "https://eng-amer-karim.vercel.app/Unit-Converter-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Unit-Converter-Lab/",
    "description": "Convert between length, mass, area, volume, speed, time, data and temperature units, with two-way fields and a swap button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Love Wheel Spinner",
-   "url": "https://eng-amer-karim.vercel.app/Valentine-Wheel-Spinner/",
+   "url": "https://eng-amer-karim.pages.dev/Valentine-Wheel-Spinner/",
    "description": "A colour wheel of eight activities that spins to a stop at a fixed pointer when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Venom Button",
-   "url": "https://eng-amer-karim.vercel.app/Venom-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Venom-Button/",
    "description": "A black pill button with gooey black strands that stretch toward the pointer as it moves nearby.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Vinyl Heart Player",
-   "url": "https://eng-amer-karim.vercel.app/Vinyl-Heart-Player/",
+   "url": "https://eng-amer-karim.pages.dev/Vinyl-Heart-Player/",
    "description": "A vinyl record player with a play and pause button and a record that spins while it plays.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Voronoi Cells",
-   "url": "https://eng-amer-karim.vercel.app/Voronoi-Cells-Live/",
+   "url": "https://eng-amer-karim.pages.dev/Voronoi-Cells-Live/",
    "description": "A full-screen mosaic of coloured polygonal cells that keeps drifting and recolouring.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Colour Contrast Checker (WCAG)",
-   "url": "https://eng-amer-karim.vercel.app/WCAG-Contrast-Checker/",
+   "url": "https://eng-amer-karim.pages.dev/WCAG-Contrast-Checker/",
    "description": "Pick a text and a background colour and read the contrast ratio with the AA and AAA pass or fail at normal and large text.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Water Drop Hearts",
-   "url": "https://eng-amer-karim.vercel.app/Water-Drop-Hearts/",
+   "url": "https://eng-amer-karim.pages.dev/Water-Drop-Hearts/",
    "description": "A large heart outline drawn in thin lines on deep blue, with a small pink heart hanging beneath it, moving gently.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Water Wave",
-   "url": "https://eng-amer-karim.vercel.app/Water-Wave/",
+   "url": "https://eng-amer-karim.pages.dev/Water-Wave/",
    "description": "Layered blue wave bands rolling across a dark blue gradient.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Wave Interference",
-   "url": "https://eng-amer-karim.vercel.app/Wave-Interference/",
+   "url": "https://eng-amer-karim.pages.dev/Wave-Interference/",
    "description": "A full-screen blue interference pattern of overlapping ripples that keeps shifting.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Weather Card",
-   "url": "https://eng-amer-karim.vercel.app/Weather-Card/",
+   "url": "https://eng-amer-karim.pages.dev/Weather-Card/",
    "description": "A weather card with the current temperature and a five-day forecast.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Website to Your Love",
-   "url": "https://eng-amer-karim.vercel.app/Website-For-Love/",
+   "url": "https://eng-amer-karim.pages.dev/Website-For-Love/",
    "description": "A small love site behind a secret code prompt, with Love Letter, Music, Notes and Gallery sections.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Wedding Invite Layout",
-   "url": "https://eng-amer-karim.vercel.app/Wedding-Invite-Layout/",
+   "url": "https://eng-amer-karim.pages.dev/Wedding-Invite-Layout/",
    "description": "A save the date invitation card with placeholder names, a dotted date and a venue line.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Wedding Rings Orbit",
-   "url": "https://eng-amer-karim.vercel.app/Wedding-Rings-Orbit/",
+   "url": "https://eng-amer-karim.pages.dev/Wedding-Rings-Orbit/",
    "description": "Two glowing gold and pink rings orbiting each other on a dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Weekly Timetable Planner",
-   "url": "https://eng-amer-karim.vercel.app/Weekly-Timetable-Planner/",
+   "url": "https://eng-amer-karim.pages.dev/Weekly-Timetable-Planner/",
    "description": "A weekly timetable builder: add a subject with a day, start and end time and a colour, and see it on a seven day grid with hours per week.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Whack A Mole",
-   "url": "https://eng-amer-karim.vercel.app/Whack-A-Mole/",
+   "url": "https://eng-amer-karim.pages.dev/Whack-A-Mole/",
    "description": "A three by three grid of holes on a green field where moles pop up and the score counts the ones you hit.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Word Counter",
-   "url": "https://eng-amer-karim.vercel.app/Word-Counter/",
+   "url": "https://eng-amer-karim.pages.dev/Word-Counter/",
    "description": "Paste text and read the word, character and sentence counts.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Word Guess Game",
-   "url": "https://eng-amer-karim.vercel.app/Word-Guess-Game/",
+   "url": "https://eng-amer-karim.pages.dev/Word-Guess-Game/",
    "description": "A five letter word guessing game with an on-screen keyboard, green and yellow hints, six tries and saved stats.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Word Scramble",
-   "url": "https://eng-amer-karim.vercel.app/Word-Scramble/",
+   "url": "https://eng-amer-karim.pages.dev/Word-Scramble/",
    "description": "Scrambled letters you tap in order to build the word, with a Next button for a new one.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "World Clock and Meeting Planner",
-   "url": "https://eng-amer-karim.vercel.app/World-Clock-Meeting-Planner/",
+   "url": "https://eng-amer-karim.pages.dev/World-Clock-Meeting-Planner/",
    "description": "See the current time in a dozen cities at once, add more, and read a bar showing where their working hours overlap.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "ELECTROCHEMISTRY LAB — galvanic cells and electrolysis in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Electrochemistry-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Electrochemistry-Lab/",
    "description": "A 3D electrochemistry lab: a galvanic cell with Nernst voltage, electrolysis with Faraday mass, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CIRCUIT LAB — Ohm&#x27;s law, series and parallel in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Circuit-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Circuit-Lab/",
    "description": "A 3D electric circuit lab: series and parallel resistors with electrons flowing, Ohm",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "MOLECULE — real molecular geometry in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Molecular-Geometry/",
+   "url": "https://eng-amer-karim.pages.dev/Molecular-Geometry/",
    "description": "Six real molecules built from measured bond lengths and angles: water, methane, ammonia, carbon dioxide, benzene and sulfur hexafluoride. Ball and stick in 3D, with every bond angle computed from the coordinates....",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "FRACTAL — 3D fractals, dimension and solver",
-   "url": "https://eng-amer-karim.vercel.app/Fractal-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Fractal-Explorer/",
    "description": "A 3D fractal explorer: 150,000 points forming Sierpinski, Menger and IFS structures you can orbit, morph and inspect. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Amer Karim | Kasper Template",
-   "url": "https://eng-amer-karim.vercel.app/Kasper-Template/",
+   "url": "https://eng-amer-karim.pages.dev/Kasper-Template/",
    "description": "Kasper template rebuilt by Amer Karim: a responsive one-page agency site built with HTML, CSS and JavaScript.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Amer Karim | Minimal Agency",
-   "url": "https://eng-amer-karim.vercel.app/Leon-Template/",
+   "url": "https://eng-amer-karim.pages.dev/Leon-Template/",
    "description": "Leon-style minimal agency template rebuilt by Amer Karim with plain HTML, CSS and JavaScript.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Amer Karim | Quiz App",
-   "url": "https://eng-amer-karim.vercel.app/Quiz-App/",
+   "url": "https://eng-amer-karim.pages.dev/Quiz-App/",
    "description": "A timed HTML quiz built by Amer Karim with plain HTML, CSS and JavaScript: nine questions, a countdown per question, instant scoring and a best-score record.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Orbit — Solar System Explorer",
-   "url": "https://eng-amer-karim.vercel.app/Orbit-Solar-System/",
+   "url": "https://eng-amer-karim.pages.dev/Orbit-Solar-System/",
    "description": "An interactive solar system explorer with real orbital periods, planet data and a hand-built canvas renderer. Built by Amer Karim with HTML, CSS and JavaScript.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "AMER KARIM — Personal Digital Ecosystem",
-   "url": "https://eng-amer-karim.vercel.app/AMER-KARIM/",
+   "url": "https://eng-amer-karim.pages.dev/AMER-KARIM/",
    "description": "Engineering, artificial intelligence, projects, 3D experiences and a digital library in one system. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "ATOM — hydrogen orbitals in 3D, energy levels and solver",
-   "url": "https://eng-amer-karim.vercel.app/Atom-Orbitals/",
+   "url": "https://eng-amer-karim.pages.dev/Atom-Orbitals/",
    "description": "Hydrogen electron orbitals rendered as point clouds sampled from the real wavefunctions: 1s, 2s, 2p, 3s, 3p, 3d and 4f. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "WAVE — Chladni figures, plate frequency and solver",
-   "url": "https://eng-amer-karim.vercel.app/Chladni-Plate/",
+   "url": "https://eng-amer-karim.pages.dev/Chladni-Plate/",
    "description": "A 3D Chladni plate: sand grains migrate to the nodal lines of a real standing-wave solution as you change the mode. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "GRAVITY — N-body sandbox, Newton gravity lab and solver",
-   "url": "https://eng-amer-karim.vercel.app/Gravity-Sandbox/",
+   "url": "https://eng-amer-karim.pages.dev/Gravity-Sandbox/",
    "description": "A 3D gravity sandbox: real N-body integration with a figure-eight three-body orbit, binary stars, a disk galaxy and collisions. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "TESSERACT — n-cubes, 4D counts and solver",
-   "url": "https://eng-amer-karim.vercel.app/Tesseract-4D/",
+   "url": "https://eng-amer-karim.pages.dev/Tesseract-4D/",
    "description": "A 4D polytope viewer: tesseract, 5-cell and 16-cell rotated in four dimensions and projected into 3D, with live control of each rotation plane. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "KNOT — torus knots, genus, crossings and solver",
-   "url": "https://eng-amer-karim.vercel.app/Knot-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/Knot-Explorer/",
    "description": "A 3D torus-knot explorer: change the winding numbers and watch a real tube geometry rebuild, with curvature colouring and a length readout. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "TERRAIN — procedural landscapes in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Procedural-Terrain/",
+   "url": "https://eng-amer-karim.pages.dev/Procedural-Terrain/",
    "description": "A 3D procedural landscape generator: value-noise fBm heightfields with ridged mountains, sea level, erosion-style colouring and a fly-through camera. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "MURMURATION — flocking in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Murmuration/",
+   "url": "https://eng-amer-karim.pages.dev/Murmuration/",
    "description": "A 3D flocking simulation: hundreds of birds steering by separation, alignment and cohesion inside a spatial hash grid, with a hawk you can place and a live order-parameter readout. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "HELIX — DNA in 3D",
-   "url": "https://eng-amer-karim.vercel.app/DNA-Helix/",
+   "url": "https://eng-amer-karim.pages.dev/DNA-Helix/",
    "description": "A DNA double helix you can unwind: real B-DNA geometry (10.5 base pairs per turn, 3.4 A rise, 10 A radius), base pairs coloured by type, a replication fork you can open, and the sequence read out letter by letter....",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CHAOS — the double pendulum",
-   "url": "https://eng-amer-karim.vercel.app/Double-Pendulum/",
+   "url": "https://eng-amer-karim.pages.dev/Double-Pendulum/",
    "description": "A double pendulum integrated live, nine times over, from starting angles a thousandth of a radian apart. Watch the copies agree, then disagree completely. Real equations of motion, energy readout, 3D trails. Built by...",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "DRAPE — cloth simulation in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Cloth-Simulation/",
+   "url": "https://eng-amer-karim.pages.dev/Cloth-Simulation/",
    "description": "A cloth simulation you can grab, pin, blow on and tear: verlet particles, structural, shear and bend constraints, wind gusts, a sphere to drape it over, and live stretch and tear readouts. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "LABYRINTH — a 3D maze you can solve",
-   "url": "https://eng-amer-karim.vercel.app/Maze-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Maze-3D/",
    "description": "A perfect maze generated in the browser and built in 3D: recursive backtracking, instanced walls, a breadth-first solve drawn as a glowing path, and a camera you can walk through it. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "CLOCK — a 3D escapement you can wind",
-   "url": "https://eng-amer-karim.vercel.app/Clock-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Clock-3D/",
    "description": "A working clock movement in 3D: a five-wheel gear train, a Graham deadbeat escapement and a pendulum, built to real tooth ratios so the minute hand turns once an hour. Wind it, watch it tick. Three.js and WebGL by...",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "ORRERY — the solar system, orbits and planets you can enter",
-   "url": "https://eng-amer-karim.vercel.app/Orrery-3D/",
+   "url": "https://eng-amer-karim.pages.dev/Orrery-3D/",
    "description": "An educational 3D orrery: enter each planet, visit Egypt on Earth (Nile, pyramids, Mount Catherine), try Kepler",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "KEPLER LAB: the three laws of planetary motion, simulator and solver",
-   "url": "https://eng-amer-karim.vercel.app/Kepler-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Kepler-Lab/",
    "description": "Interactive Kepler lab: ellipse and focus, equal areas in equal times, T² = a³, a step-by-step solver and simulations. Built with HTML, CSS and JavaScript by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "ACID LAB — virtual titration, pH and solver",
-   "url": "https://eng-amer-karim.vercel.app/Acid-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Acid-Lab/",
    "description": "A 3D virtual chemistry lab: titrate an acid with sodium hydroxide, watch the indicator change colour, read the pH and the titration curve, with two solved problems and a step-by-step solver. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "BODY LAB — skeleton, organs and body numbers",
-   "url": "https://eng-amer-karim.vercel.app/Body-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Body-Lab/",
    "description": "A 3D human body lab: male and female skeleton with organs, click any part to learn it, two solved physiology problems, a step-by-step solver and a heartbeat and breathing simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "MAGNET LAB — magnetic effects of electric current in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Magnet-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Magnet-Lab/",
    "description": "A 3D lab on the magnetic effects of current: solenoid field lines from the Biot-Savart law, the force on a current-carrying rod, two solved problems, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "INDUCTION LAB — Faraday, Lenz and motional emf in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Induction-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Induction-Lab/",
    "description": "A 3D electromagnetic induction lab: a magnet moving through a coil and a rod on rails, Faraday",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "AC LAB — RLC circuits, reactance and resonance in 3D",
-   "url": "https://eng-amer-karim.vercel.app/AC-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/AC-Lab/",
    "description": "A 3D alternating current lab: a series R-L-C circuit with a rotating phasor diagram, live voltage and current waves, a resonance curve, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "PHOTOELECTRIC LAB — photons, electrons and matter waves in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Photoelectric-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Photoelectric-Lab/",
    "description": "A 3D photoelectric effect and matter wave lab: photons knocking electrons out of a metal, Einstein",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "SPECTRA LAB — hydrogen levels and spectral lines in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Spectra-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Spectra-Lab/",
    "description": "A 3D hydrogen atom lab in the Bohr model: electron jumps between levels, the photon emitted, the Lyman, Balmer and Paschen series, the Rydberg formula, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "LASER LAB — population inversion, cavity and beam in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Laser-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Laser-Lab/",
    "description": "A 3D laser lab: pumped atoms, stimulated emission, the mirror cavity, the beam spreading with distance, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "ELECTRONICS LAB — diode, transistor and logic gates in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Electronics-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Electronics-Lab/",
    "description": "A 3D electronics lab: a PN junction diode with moving charge carriers, a transistor amplifier and switch, logic gates with truth tables, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "EQUILIBRIUM LAB — chemical equilibrium and kinetics in 3D",
-   "url": "https://eng-amer-karim.vercel.app/Equilibrium-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Equilibrium-Lab/",
    "description": "A 3D chemical equilibrium lab: molecules reacting to equilibrium, Kc and the reaction quotient, Le Chatelier shifts, dissociation, a step-by-step solver and a simulation. Built by Amer Karim.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "WORLD EXPLORER — a 3D globe of every region",
-   "url": "https://eng-amer-karim.vercel.app/World-Explorer/",
+   "url": "https://eng-amer-karim.pages.dev/World-Explorer/",
    "description": "A 3D world explorer: spin the globe, click any country, colour by region, population, output per person or density, measure great-circle distances, with a step-by-step solver. Data from Natural Earth. Built by Amer...",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "DevDeck - AI dev tool index by AMER KARIM",
-   "url": "https://eng-amer-karim.vercel.app/DevDeck/",
+   "url": "https://eng-amer-karim.pages.dev/DevDeck/",
    "description": "DevDeck: a working index of AI developer tools that live inside Slack. Search, filter, compare and plan a stack.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Morphing Particles To Text",
-   "url": "https://eng-amer-karim.vercel.app/Particle-Text-Morph/",
+   "url": "https://eng-amer-karim.pages.dev/Particle-Text-Morph/",
    "description": "A drifting sphere of tiny white particles on black, with a text box and a Create button under it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Neon Heart",
-   "url": "https://eng-amer-karim.vercel.app/Neon-Heart/",
+   "url": "https://eng-amer-karim.pages.dev/Neon-Heart/",
    "description": "A glowing neon heart traced by a bright pen point that leaves a spirograph trail, on a starry dark background.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flower Animation",
-   "url": "https://eng-amer-karim.vercel.app/Flower-Animation/",
+   "url": "https://eng-amer-karim.pages.dev/Flower-Animation/",
    "description": "A flower built from thousands of pink particles on black, with small sparks drifting around it.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Will you be my Valentine?",
-   "url": "https://eng-amer-karim.vercel.app/Valentine-Yes-No/",
+   "url": "https://eng-amer-karim.pages.dev/Valentine-Yes-No/",
    "description": "A will you be my Valentine card whose No button changes its answer when clicked.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Radium Analog Clock",
-   "url": "https://eng-amer-karim.vercel.app/Radium-Analog-Clock/",
+   "url": "https://eng-amer-karim.pages.dev/Radium-Analog-Clock/",
    "description": "A glowing analog clock with cyan tick marks and hands, a digital time readout and a light mode toggle.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Star Pattern in Python",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Star-Pattern/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Star-Pattern/",
    "description": "A Python heart pattern you run line by line: press Step to watch the six by seven grid fill while the matching logic line is explained.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Fourier Sketch",
-   "url": "https://eng-amer-karim.vercel.app/Fourier-Sketch/",
+   "url": "https://eng-amer-karim.pages.dev/Fourier-Sketch/",
    "description": "Draw a shape and a chain of spinning circles redraws it, with a circles slider, speed, preset shapes and a clear button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Flow Field Studio",
-   "url": "https://eng-amer-karim.vercel.app/Flow-Field-Studio/",
+   "url": "https://eng-amer-karim.pages.dev/Flow-Field-Studio/",
    "description": "Thousands of particles ride a flow field you can bend with the pointer, with particle count, flow, swirl and pointer force sliders and colour palettes.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Ripple Tank",
-   "url": "https://eng-amer-karim.vercel.app/Ripple-Tank/",
+   "url": "https://eng-amer-karim.pages.dev/Ripple-Tank/",
    "description": "Two wave sources make green and magenta interference bands, with wavelength and wave speed sliders and presets for a double slit and a ring of five.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "3D Effects Studio",
-   "url": "https://eng-amer-karim.vercel.app/Effects-3D-Studio/",
+   "url": "https://eng-amer-karim.pages.dev/Effects-3D-Studio/",
    "description": "A particle studio that morphs between galaxy, cube, sphere, torus and heart shapes, with particle count, size, spin and hue sliders and a settings readout.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Glass Studio",
-   "url": "https://eng-amer-karim.vercel.app/Glass-Studio/",
+   "url": "https://eng-amer-karim.pages.dev/Glass-Studio/",
    "description": "A glassmorphism generator with blur, opacity, radius and saturation sliders, a tint colour, a draggable glass card and a copy CSS button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Loader Lab",
-   "url": "https://eng-amer-karim.vercel.app/Loader-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Loader-Lab/",
    "description": "Twelve pure CSS loaders with colour, size and speed controls, where clicking a loader copies its CSS.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Bezier Easing Lab",
-   "url": "https://eng-amer-karim.vercel.app/Bezier-Easing-Lab/",
+   "url": "https://eng-amer-karim.pages.dev/Bezier-Easing-Lab/",
    "description": "A cubic bezier easing visualiser with presets, a draggable curve and a bouncing ball compared against linear.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Heart Rain",
-   "url": "https://eng-amer-karim.vercel.app/Heart-Rain-Original/",
+   "url": "https://eng-amer-karim.pages.dev/Heart-Rain-Original/",
    "description": "Type a name, press Show and it fills the screen in glowing letters with hearts raining down.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Login Form Animation",
-   "url": "https://eng-amer-karim.vercel.app/Login-Form-Animation/",
+   "url": "https://eng-amer-karim.pages.dev/Login-Form-Animation/",
    "description": "An animated login card with a flat drawn character, email and password fields and a Replay button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Liquid Button",
-   "url": "https://eng-amer-karim.vercel.app/Liquid-Button/",
+   "url": "https://eng-amer-karim.pages.dev/Liquid-Button/",
    "description": "A liquid styled button with a light and dark theme and five colour choices.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Scorpion Cursor",
-   "url": "https://eng-amer-karim.vercel.app/Scorpion-Cursor/",
+   "url": "https://eng-amer-karim.pages.dev/Scorpion-Cursor/",
    "description": "A white line drawn scorpion that crawls after the pointer on black, with a click to drop food.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Animated Login Form",
-   "url": "https://eng-amer-karim.vercel.app/Animated-Login-Form/",
+   "url": "https://eng-amer-karim.pages.dev/Animated-Login-Form/",
    "description": "An animated sign up card with a flat drawn character, name, email and password fields and a Replay button.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Glowing Flower Animation",
-   "url": "https://eng-amer-karim.vercel.app/Glowing-Flower/",
+   "url": "https://eng-amer-karim.pages.dev/Glowing-Flower/",
    "description": "Click the ground on a starry dark field to plant glowing flowers that grow where you tap.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Eng. Amer Karim | بشمهندس عامر كريم | الموقع الشخصي",
-   "url": "https://eng-amer-karim.vercel.app/",
+   "url": "https://eng-amer-karim.pages.dev/",
    "description": "الموقع الشخصي الرسمي لبشمهندس عامر كريم (Eng Amer Karim) من مصر: أنا وناسي وعالمي، ومعاهم 500 مشروع كامل شغال، ألعاب وتجارب علمية وأدوات.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Physics &amp; Maths Problem Solver",
-   "url": "https://eng-amer-karim.vercel.app/solver.html",
+   "url": "https://eng-amer-karim.pages.dev/solver.html",
    "description": "منصة حل مسائل لمنهج ثالثة ثانوي: تدخل المعطيات، تطلع القانون والتعويض والناتج بالوحدات، مع رسم بياني للناتج. فيزياء ورياضيات.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Coding Lab",
-   "url": "https://eng-amer-karim.vercel.app/coding-lab/",
+   "url": "https://eng-amer-karim.pages.dev/coding-lab/",
    "description": "فهرس معمل البرمجة: كل أدوات المعمل في صفحة واحدة، وكل أداة بلينكها المباشر.",
-   "hosted_on": "eng-amer-karim.vercel.app"
+   "hosted_on": "eng-amer-karim.pages.dev"
   },
   {
    "name": "Eng. Amer Karim — تطبيق الشهادات والمشاريع",

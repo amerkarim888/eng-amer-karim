@@ -2,7 +2,7 @@
 
 الموقع الشخصي لبشمهندس عامر كريم، ومعاه 500 مشروع شغال، كلهم بيتقدموا من نفس الدومين.
 
-- الموقع: https://eng-amer-karim.vercel.app/
+- الموقع: https://eng-amer-karim.pages.dev/
 - نسخة احتياطية: https://amerkarim114-hab.github.io/Codewithayansh-Rebuilds/
 
 ## الهيكل

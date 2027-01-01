@@ -12,7 +12,7 @@
 
 | الدومين | CSP | HSTS | X-Frame-Options | XCTO | Referrer-Policy | Permissions-Policy | COOP |
 |---|---|---|---|---|---|---|---|
-| eng-amer-karim.vercel.app | مفعّل (enforce) | ✅ | SAMEORIGIN | ✅ | ✅ | ✅ | ✅ |
+| eng-amer-karim.pages.dev | مفعّل (enforce) | ✅ | SAMEORIGIN | ✅ | ✅ | ✅ | ✅ |
 | amer-dafaa-100.vercel.app | مفعّل (enforce) | ✅ | SAMEORIGIN | ✅ | ✅ | ✅ | ✅ |
 | senior-2027-team.vercel.app | مفعّل (enforce) | ✅ | SAMEORIGIN | ✅ | ✅ | ✅ | ✅ |
 | ak-mcp-hub.vercel.app | مفعّل (enforce) | ✅ | SAMEORIGIN | ✅ | ✅ | ✅ | ✅ |
@@ -55,7 +55,7 @@ Last updated 19 December 2026. Every value below was read from real response hea
 
 | Domain | CSP | HSTS | X-Frame-Options | XCTO | Referrer-Policy | Permissions-Policy | COOP |
 |---|---|---|---|---|---|---|---|
-| eng-amer-karim.vercel.app | enforced | yes | SAMEORIGIN | yes | yes | yes | yes |
+| eng-amer-karim.pages.dev | enforced | yes | SAMEORIGIN | yes | yes | yes | yes |
 | amer-dafaa-100.vercel.app | enforced | yes | SAMEORIGIN | yes | yes | yes | yes |
 | senior-2027-team.vercel.app | enforced | yes | SAMEORIGIN | yes | yes | yes | yes |
 | ak-mcp-hub.vercel.app | enforced | yes | SAMEORIGIN | yes | yes | yes | yes |

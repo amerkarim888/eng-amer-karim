@@ -6,4 +6,4 @@ Disallow: /pass/
 Disallow: /set-password/
 Disallow: /api/
 
-Sitemap: https://eng-amer-karim.vercel.app/sitemap.xml
+Sitemap: https://eng-amer-karim.pages.dev/sitemap.xml

@@ -1,7 +1,7 @@
 'use strict';
 // Amer Bot backend. The API key lives only in the Vercel env var GROQ_API_KEY.
 const SITE = require('./_site.json');
-const ALLOWED = ['https://eng-amer-karim.vercel.app', 'https://amerkarim114-hab.github.io'];
+const ALLOWED = ['https://eng-amer-karim.pages.dev', 'https://amerkarim114-hab.github.io'];
 const MODELS = [process.env.GROQ_MODEL, 'llama-3.3-70b-versatile', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'llama-3.1-8b-instant', 'qwen/qwen3-32b'].filter(Boolean);
 const dead = new Map(); // model -> time until which to skip it
 

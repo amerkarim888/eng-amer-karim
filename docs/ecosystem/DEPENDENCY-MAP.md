@@ -1,7 +1,7 @@
 # Dependency map
 
 ```
-eng-amer-karim.vercel.app  (hub, Vercel, built from Codewithayansh-Rebuilds)
+eng-amer-karim.pages.dev  (hub, Vercel, built from Codewithayansh-Rebuilds)
  |- reads eco/ecosystem.json  -> cards in the Ecosystem section
  |- embeds ~500 small projects from the same repo (same domain)
  |- private archive pages -> encrypted, opened with a passphrase

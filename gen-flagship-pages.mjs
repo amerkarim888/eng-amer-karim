@@ -4,14 +4,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const BASE = 'https://eng-amer-karim.vercel.app';
+const BASE = 'https://eng-amer-karim.pages.dev';
 const TODAY = '2026-12-08';
 const PROJECTS = [
  {
   "slug": "hub",
   "name": "الموقع الشخصي الكامل (The Hub)",
-  "live": "https://eng-amer-karim.vercel.app/",
-  "frame": "https://eng-amer-karim.vercel.app/",
+  "live": "https://eng-amer-karim.pages.dev/",
+  "frame": "https://eng-amer-karim.pages.dev/",
   "cat": "نظام كامل",
   "stack": "HTML ثابت + CSS + JavaScript، PWA (manifest + service worker)، مستضاف على Vercel، الكود على GitHub.",
   "what": "الموقع الشخصي الرسمي لبشمهندس عامر كريم: بيت واحد على النت فيه أنا وناسي وعالمي، وجوّاه 500 مشروع ويب شغال بيفتحوا ويشتغلوا من نفس الدومين، مش لينكات برّه. عربي RTL بوضع داكن وفاتح، وفيه قسم شهادات بمصادرها الرسمية، وأرشيف محادثات، وصفحة كتاباتي.",
@@ -21,8 +21,8 @@ const PROJECTS = [
  {
   "slug": "solver",
   "name": "حلّال مسائل الفيزياء والرياضيات",
-  "live": "https://eng-amer-karim.vercel.app/solver.html",
-  "frame": "https://eng-amer-karim.vercel.app/solver.html",
+  "live": "https://eng-amer-karim.pages.dev/solver.html",
+  "frame": "https://eng-amer-karim.pages.dev/solver.html",
   "cat": "أداة تعليمية",
   "stack": "HTML + CSS + JavaScript، رسم بياني على canvas، من غير أي مكتبات خارجية.",
   "what": "تدخل معطيات المسألة، فيطلعلك القانون المستخدم والتعويض والناتج النهائي بالوحدات، ومعاهم رسم بياني للنتيجة.",
@@ -32,8 +32,8 @@ const PROJECTS = [
  {
   "slug": "coding-lab",
   "name": "معمل البرمجة",
-  "live": "https://eng-amer-karim.vercel.app/coding-lab/",
-  "frame": "https://eng-amer-karim.vercel.app/coding-lab/",
+  "live": "https://eng-amer-karim.pages.dev/coding-lab/",
+  "frame": "https://eng-amer-karim.pages.dev/coding-lab/",
   "cat": "معمل مشاريع",
   "stack": "HTML + CSS + JavaScript، صفحات ثابتة على نفس الدومين.",
   "what": "معمل فيه مشاريع برمجة صغيرة شغالة، بيتزود على دفعات، وكل مشروع بيفتح ويشتغل من غير أي إعداد.",
