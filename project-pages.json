@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:12:01.701Z",
+ "updated": "2027-01-01T19:17:26.773Z",
  "total": 1266,
  "needs": 767,
  "done": [
@@ -135,14 +135,7 @@
   "Amer-Karim-Continued-Fractions",
   "Amer-Karim-Coordinate-Geometry",
   "Amer-Karim-Coordinate-Geometry-Calculator",
-  "Amer-Karim-Critical-Angle-and-TIR"
- ],
- "left": [
-  "Amer-Karim-Blendshape-Studio",
-  "Amer-Karim-Expression-Sampler",
-  "Amer-Karim-Head-Lab",
-  "Amer-Karim-Identity-Sampler",
-  "Amer-Karim-Photo-to-Head",
+  "Amer-Karim-Critical-Angle-and-TIR",
   "Amer-Karim-Cron-Explainer",
   "Amer-Karim-Cumulative-Frequency-and-Ogive",
   "Amer-Karim-Cutting-Speed-and-Feed",
@@ -223,7 +216,14 @@
   "Amer-Karim-Illumination-and-Lighting",
   "Amer-Karim-Implicit-Differentiation",
   "Amer-Karim-Impulse-and-Force-Time",
-  "Amer-Karim-Inequalities-Solver",
+  "Amer-Karim-Inequalities-Solver"
+ ],
+ "left": [
+  "Amer-Karim-Blendshape-Studio",
+  "Amer-Karim-Expression-Sampler",
+  "Amer-Karim-Head-Lab",
+  "Amer-Karim-Identity-Sampler",
+  "Amer-Karim-Photo-to-Head",
   "Amer-Karim-Integration-and-Areas",
   "Amer-Karim-Integration-by-Parts",
   "Amer-Karim-Integration-by-Substitution",
