@@ -1,51 +1,21 @@
 # صفحات المشاريع — Project pages manifest
 
-آخر تحديث: 2027-01-01 19:17 UTC
+آخر تحديث: 2027-01-01 19:22 UTC
 
 - إجمالي المشاريع في القائمة: **1266**
 - مشاريع لينكها كان بره الموقع (محتاجة صفحة): **767**
-- صفحات خلصت واتنشرت: **214**
-- فاضل: **553**
+- صفحات خلصت واتنشرت: **244**
+- فاضل: **523**
 
 الوصف في كل صفحة مأخوذ من مصدر المشروع نفسه (README أو وصف الريبو أو نص الصفحة)، والصورة من تشغيل المشروع.
-توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 116 · readme: 82 · html_desc: 9 · page_title: 1 · html_p: 6
+توزيع مصادر الوصف للصفحات اللي خلصت: repo_desc: 134 · readme: 93 · html_desc: 9 · page_title: 1 · html_p: 7
 
-## المتبقي (553)
+## المتبقي (523)
 - Amer Karim Blendshape Studio — `https://amerkarim2.github.io/Amer-Karim-Blendshape-Studio/`
 - Amer Karim Expression Sampler — `https://amerkarim2.github.io/Amer-Karim-Expression-Sampler/`
 - Amer Karim Head Lab — `https://amerkarim2.github.io/Amer-Karim-Head-Lab/`
 - Amer Karim Identity Sampler — `https://amerkarim2.github.io/Amer-Karim-Identity-Sampler/`
 - Amer Karim Photo to Head — `https://amerkarim2.github.io/Amer-Karim-Photo-to-Head/`
-- Amer-Karim-Integration-and-Areas — `https://amerkarim09.github.io/Amer-Karim-Integration-and-Areas/`
-- Amer-Karim-Integration-by-Parts — `https://amerkarim09.github.io/Amer-Karim-Integration-by-Parts/`
-- Amer-Karim-Integration-by-Substitution — `https://amerkarim2.github.io/Amer-Karim-Integration-by-Substitution/`
-- Amer-Karim-Integrator — `https://amerkarim114-hab.github.io/Amer-Karim-Integrator/`
-- Amer-Karim-Internal-Resistance — `https://amerkarim996.github.io/Amer-Karim-Internal-Resistance/`
-- Amer-Karim-Inverse-and-Composite-Functions — `https://amerkarim2.github.io/Amer-Karim-Inverse-and-Composite-Functions/`
-- Amer-Karim-Ion-Tests — `https://amerkarim996.github.io/Amer-Karim-Ion-Tests/`
-- Amer-Karim-Ionic-Formula-Writer — `https://amerkarimhm.github.io/Amer-Karim-Ionic-Formula-Writer/`
-- Amer-Karim-ISBN-Check-Digit — `https://amerkarim8.github.io/Amer-Karim-ISBN-Check-Digit/`
-- Amer-Karim-Isotopes-and-Atomic-Structure — `https://amerkarimhamdy.github.io/Amer-Karim-Isotopes-and-Atomic-Structure/`
-- Amer-Karim-Kepler-Solver — `https://amerkarim114-hab.github.io/Amer-Karim-Kepler-Solver/`
-- Amer-Karim-Key-and-Keyway — `https://amerkarim2.github.io/Amer-Karim-Key-and-Keyway/`
-- Amer-Karim-Kinetic-Theory-of-Gases — `https://amerkarimhamdy.github.io/Amer-Karim-Kinetic-Theory-of-Gases/`
-- Amer-Karim-Kirchhoffs-Laws-and-Networks — `https://amerkarim8.github.io/Amer-Karim-Kirchhoffs-Laws-and-Networks/`
-- Amer-Karim-Lab-Data-Analyzer — `https://amerkarim114-hab.github.io/Amer-Karim-Lab-Data-Analyzer/`
-- Amer-Karim-Lab-Graph-Plotter — `https://amerkarim114-hab.github.io/Amer-Karim-Lab-Graph-Plotter/`
-- Amer-Karim-Laser-and-Stimulated-Emission — `https://amerkarim2.github.io/Amer-Karim-Laser-and-Stimulated-Emission/`
-- Amer-Karim-Last-Rain — `https://amerkarim114-hab.github.io/Amer-Karim-Last-Rain/`
-- Amer-Karim-Latent-Heat — `https://amerkarim09.github.io/Amer-Karim-Latent-Heat/`
-- Amer-Karim-Lattice-Point-Area — `https://amerkarim8.github.io/Amer-Karim-Lattice-Point-Area/`
-- Amer-Karim-Light-Portrait — `https://amerkarim114-hab.github.io/Amer-Karim-Light-Portrait/`
-- Amer-Karim-Limits-and-Asymptotes — `https://amerkarim2.github.io/Amer-Karim-Limits-and-Asymptotes/`
-- Amer-Karim-Limits-and-Fits — `https://amerkarim996.github.io/Amer-Karim-Limits-and-Fits/`
-- Amer-Karim-Linear-and-Quadratic-Simultaneous — `https://amerkarimhamdy.github.io/Amer-Karim-Linear-and-Quadratic-Simultaneous/`
-- Amer-Karim-Linear-Programming-Solver — `https://amerkarim09.github.io/Amer-Karim-Linear-Programming-Solver/`
-- Amer-Karim-Linear-System-Solver — `https://amerkarim114-hab.github.io/Amer-Karim-Linear-System-Solver/`
-- Amer-Karim-Loci-and-Constructions — `https://amerkarim996.github.io/Amer-Karim-Loci-and-Constructions/`
-- Amer-Karim-Logarithm-Exponential-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/`
-- Amer-Karim-Logic-Gates — `https://amerkarimhm.github.io/Amer-Karim-Logic-Gates/`
-- Amer-Karim-Magnetism-and-Induction — `https://amerkarimhm.github.io/Amer-Karim-Magnetism-and-Induction/`
 - Amer-Karim-Magnetism-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Magnetism-Calculator/`
 - Amer-Karim-Matrix-Calculator — `https://amerkarim114-hab.github.io/Amer-Karim-Matrix-Calculator/`
 - Amer-Karim-Matrix-Transformations — `https://amerkarimhamdy.github.io/Amer-Karim-Matrix-Transformations/`
@@ -787,36 +757,36 @@
 | 217 | Amer-Karim-Implicit-Differentiation | أدوات | [صفحة](/projects/Amer-Karim-Implicit-Differentiation/) | خلص |
 | 218 | Amer-Karim-Impulse-and-Force-Time | أدوات | [صفحة](/projects/Amer-Karim-Impulse-and-Force-Time/) | خلص |
 | 219 | Amer-Karim-Inequalities-Solver | أدوات | [صفحة](/projects/Amer-Karim-Inequalities-Solver/) | خلص |
-| 220 | Amer-Karim-Integration-and-Areas | أدوات | — | فاضل |
-| 221 | Amer-Karim-Integration-by-Parts | أدوات | — | فاضل |
-| 222 | Amer-Karim-Integration-by-Substitution | خوارزميات | — | فاضل |
-| 223 | Amer-Karim-Integrator | أدوات | — | فاضل |
-| 224 | Amer-Karim-Internal-Resistance | أدوات | — | فاضل |
-| 225 | Amer-Karim-Inverse-and-Composite-Functions | أدوات | — | فاضل |
-| 226 | Amer-Karim-Ion-Tests | أدوات | — | فاضل |
-| 227 | Amer-Karim-Ionic-Formula-Writer | واجهات | — | فاضل |
-| 228 | Amer-Karim-ISBN-Check-Digit | أدوات | — | فاضل |
-| 229 | Amer-Karim-Isotopes-and-Atomic-Structure | علوم ومحاكاة | — | فاضل |
-| 230 | Amer-Karim-Kepler-Solver | علوم ومحاكاة | — | فاضل |
-| 231 | Amer-Karim-Key-and-Keyway | أدوات | — | فاضل |
-| 232 | Amer-Karim-Kinetic-Theory-of-Gases | أدوات | — | فاضل |
-| 233 | Amer-Karim-Kirchhoffs-Laws-and-Networks | أدوات | — | فاضل |
-| 234 | Amer-Karim-Lab-Data-Analyzer | أدوات | — | فاضل |
-| 235 | Amer-Karim-Lab-Graph-Plotter | خوارزميات | — | فاضل |
-| 236 | Amer-Karim-Laser-and-Stimulated-Emission | علوم ومحاكاة | — | فاضل |
-| 237 | Amer-Karim-Last-Rain | فن وحركة | — | فاضل |
-| 238 | Amer-Karim-Latent-Heat | علوم ومحاكاة | — | فاضل |
-| 239 | Amer-Karim-Lattice-Point-Area | أدوات | — | فاضل |
-| 240 | Amer-Karim-Light-Portrait | أدوات | — | فاضل |
-| 241 | Amer-Karim-Limits-and-Asymptotes | أدوات | — | فاضل |
-| 242 | Amer-Karim-Limits-and-Fits | أدوات | — | فاضل |
-| 243 | Amer-Karim-Linear-and-Quadratic-Simultaneous | أدوات | — | فاضل |
-| 244 | Amer-Karim-Linear-Programming-Solver | أدوات | — | فاضل |
-| 245 | Amer-Karim-Linear-System-Solver | أدوات | — | فاضل |
-| 246 | Amer-Karim-Loci-and-Constructions | أدوات | — | فاضل |
-| 247 | Amer-Karim-Logarithm-Exponential-Calculator | أدوات | — | فاضل |
-| 248 | Amer-Karim-Logic-Gates | أدوات | — | فاضل |
-| 249 | Amer-Karim-Magnetism-and-Induction | علوم ومحاكاة | — | فاضل |
+| 220 | Amer-Karim-Integration-and-Areas | أدوات | [صفحة](/projects/Amer-Karim-Integration-and-Areas/) | خلص |
+| 221 | Amer-Karim-Integration-by-Parts | أدوات | [صفحة](/projects/Amer-Karim-Integration-by-Parts/) | خلص |
+| 222 | Amer-Karim-Integration-by-Substitution | خوارزميات | [صفحة](/projects/Amer-Karim-Integration-by-Substitution/) | خلص |
+| 223 | Amer-Karim-Integrator | أدوات | [صفحة](/projects/Amer-Karim-Integrator/) | خلص |
+| 224 | Amer-Karim-Internal-Resistance | أدوات | [صفحة](/projects/Amer-Karim-Internal-Resistance/) | خلص |
+| 225 | Amer-Karim-Inverse-and-Composite-Functions | أدوات | [صفحة](/projects/Amer-Karim-Inverse-and-Composite-Functions/) | خلص |
+| 226 | Amer-Karim-Ion-Tests | أدوات | [صفحة](/projects/Amer-Karim-Ion-Tests/) | خلص |
+| 227 | Amer-Karim-Ionic-Formula-Writer | واجهات | [صفحة](/projects/Amer-Karim-Ionic-Formula-Writer/) | خلص |
+| 228 | Amer-Karim-ISBN-Check-Digit | أدوات | [صفحة](/projects/Amer-Karim-ISBN-Check-Digit/) | خلص |
+| 229 | Amer-Karim-Isotopes-and-Atomic-Structure | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Isotopes-and-Atomic-Structure/) | خلص |
+| 230 | Amer-Karim-Kepler-Solver | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Kepler-Solver/) | خلص |
+| 231 | Amer-Karim-Key-and-Keyway | أدوات | [صفحة](/projects/Amer-Karim-Key-and-Keyway/) | خلص |
+| 232 | Amer-Karim-Kinetic-Theory-of-Gases | أدوات | [صفحة](/projects/Amer-Karim-Kinetic-Theory-of-Gases/) | خلص |
+| 233 | Amer-Karim-Kirchhoffs-Laws-and-Networks | أدوات | [صفحة](/projects/Amer-Karim-Kirchhoffs-Laws-and-Networks/) | خلص |
+| 234 | Amer-Karim-Lab-Data-Analyzer | أدوات | [صفحة](/projects/Amer-Karim-Lab-Data-Analyzer/) | خلص |
+| 235 | Amer-Karim-Lab-Graph-Plotter | خوارزميات | [صفحة](/projects/Amer-Karim-Lab-Graph-Plotter/) | خلص |
+| 236 | Amer-Karim-Laser-and-Stimulated-Emission | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Laser-and-Stimulated-Emission/) | خلص |
+| 237 | Amer-Karim-Last-Rain | فن وحركة | [صفحة](/projects/Amer-Karim-Last-Rain/) | خلص |
+| 238 | Amer-Karim-Latent-Heat | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Latent-Heat/) | خلص |
+| 239 | Amer-Karim-Lattice-Point-Area | أدوات | [صفحة](/projects/Amer-Karim-Lattice-Point-Area/) | خلص |
+| 240 | Amer-Karim-Light-Portrait | أدوات | [صفحة](/projects/Amer-Karim-Light-Portrait/) | خلص |
+| 241 | Amer-Karim-Limits-and-Asymptotes | أدوات | [صفحة](/projects/Amer-Karim-Limits-and-Asymptotes/) | خلص |
+| 242 | Amer-Karim-Limits-and-Fits | أدوات | [صفحة](/projects/Amer-Karim-Limits-and-Fits/) | خلص |
+| 243 | Amer-Karim-Linear-and-Quadratic-Simultaneous | أدوات | [صفحة](/projects/Amer-Karim-Linear-and-Quadratic-Simultaneous/) | خلص |
+| 244 | Amer-Karim-Linear-Programming-Solver | أدوات | [صفحة](/projects/Amer-Karim-Linear-Programming-Solver/) | خلص |
+| 245 | Amer-Karim-Linear-System-Solver | أدوات | [صفحة](/projects/Amer-Karim-Linear-System-Solver/) | خلص |
+| 246 | Amer-Karim-Loci-and-Constructions | أدوات | [صفحة](/projects/Amer-Karim-Loci-and-Constructions/) | خلص |
+| 247 | Amer-Karim-Logarithm-Exponential-Calculator | أدوات | [صفحة](/projects/Amer-Karim-Logarithm-Exponential-Calculator/) | خلص |
+| 248 | Amer-Karim-Logic-Gates | أدوات | [صفحة](/projects/Amer-Karim-Logic-Gates/) | خلص |
+| 249 | Amer-Karim-Magnetism-and-Induction | علوم ومحاكاة | [صفحة](/projects/Amer-Karim-Magnetism-and-Induction/) | خلص |
 | 250 | Amer-Karim-Magnetism-Calculator | علوم ومحاكاة | — | فاضل |
 | 251 | Amer-Karim-Matrix-Calculator | علوم ومحاكاة | — | فاضل |
 | 252 | Amer-Karim-Matrix-Transformations | علوم ومحاكاة | — | فاضل |

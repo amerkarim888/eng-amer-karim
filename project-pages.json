@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:17:26.773Z",
+ "updated": "2027-01-01T19:22:33.454Z",
  "total": 1266,
  "needs": 767,
  "done": [
@@ -216,14 +216,7 @@
   "Amer-Karim-Illumination-and-Lighting",
   "Amer-Karim-Implicit-Differentiation",
   "Amer-Karim-Impulse-and-Force-Time",
-  "Amer-Karim-Inequalities-Solver"
- ],
- "left": [
-  "Amer-Karim-Blendshape-Studio",
-  "Amer-Karim-Expression-Sampler",
-  "Amer-Karim-Head-Lab",
-  "Amer-Karim-Identity-Sampler",
-  "Amer-Karim-Photo-to-Head",
+  "Amer-Karim-Inequalities-Solver",
   "Amer-Karim-Integration-and-Areas",
   "Amer-Karim-Integration-by-Parts",
   "Amer-Karim-Integration-by-Substitution",
@@ -253,7 +246,14 @@
   "Amer-Karim-Loci-and-Constructions",
   "Amer-Karim-Logarithm-Exponential-Calculator",
   "Amer-Karim-Logic-Gates",
-  "Amer-Karim-Magnetism-and-Induction",
+  "Amer-Karim-Magnetism-and-Induction"
+ ],
+ "left": [
+  "Amer-Karim-Blendshape-Studio",
+  "Amer-Karim-Expression-Sampler",
+  "Amer-Karim-Head-Lab",
+  "Amer-Karim-Identity-Sampler",
+  "Amer-Karim-Photo-to-Head",
   "Amer-Karim-Magnetism-Calculator",
   "Amer-Karim-Matrix-Calculator",
   "Amer-Karim-Matrix-Transformations",
