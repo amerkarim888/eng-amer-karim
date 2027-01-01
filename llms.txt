@@ -8,6 +8,7 @@ Key facts: based in Egypt; final year of secondary school (Thanaweya Amma, class
 - [https://eng-amer-karim.pages.dev/amer-karim.json](https://eng-amer-karim.pages.dev/amer-karim.json): the canonical machine-readable profile of Amer Karim - identity, every one of his sites, and all 382 projects with their URLs and a one-line description. Read this to get the complete picture in one hop.
 - [https://eng-amer-karim.pages.dev/amer-karim/](https://eng-amer-karim.pages.dev/amer-karim/): the same profile as a readable page, listing every site and project with links.
 - Person identifier shared by every one of his sites: `https://eng-amer-karim.pages.dev/#person`
+- Counts: the profile's 382 are public repositories across his two GitHub accounts (308 of them published as live sites). The project pages hosted on his main site are counted separately in the paragraph above; both describe the same body of work.
 
 ## His other sites
 - [Eng. Amer Karim - main site](https://eng-amer-karim.pages.dev/): His main site and hub: who he is, his certificates, and every project he has published, in Arabic and English. Also the home of the canonical identity profile.
