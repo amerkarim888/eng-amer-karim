@@ -49,16 +49,8 @@ function verseRow(a,b){var d=document.createElement('div');d.className='lt-b';va
 fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.poems||!d.poems.length)return;
   var TURN=/^(لَ|لكن|وإذا|إذا|حتى|فَ|وَلَ)/;
-  var ROM=/يا |أيا |أنت|حبيب|فؤاد|قلب|حبّ|الحب|هوى|الهوى|شوق|وجد|غرام|عشق|كِ|كَ|لها|بها|وجه|عين/;
-  function score(v){return (ROM.test(v[0])?2:0)+(ROM.test(v[1])?2:0)}
-  function bestWindow(vs,w){
-    if(vs.length<=w)return vs.slice();
-    var best=0,bi=0;
-    for(var i=0;i+w<=vs.length;i++){var t=0;for(var j=i;j<i+w;j++)t+=score(vs[j]);if(t>best){best=t;bi=i}}
-    return vs.slice(bi,bi+w);
-  }
   function splitPassages(p){
-    var vs=bestWindow(p.verses, p.verses.length>24?14:Math.min(p.verses.length,10));
+    var vs=(p.passage&&p.passage.length?p.passage:p.verses).slice(0,14);
     var out=[],cur=[];
     vs.forEach(function(v){if(cur.length>=4||(cur.length>=3&&TURN.test(v[0]))){out.push(cur);cur=[]}cur.push(v)});
     if(cur.length)out.push(cur);
