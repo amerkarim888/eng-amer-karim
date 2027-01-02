@@ -51,11 +51,13 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
   d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)}).forEach(function(p){
     var a=document.createElement('article');a.className='wr-post wr-cls-card';
     var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='من الشعر';a.appendChild(tag);
-    var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.poet;a.appendChild(h);
+    var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.label||p.poet;a.appendChild(h);
     var meta=document.createElement('p');meta.className='wr-cls-meta';
+    if(p.label){var nb=document.createElement('b');nb.textContent=p.poet;meta.appendChild(nb)}
     var parts=[];if(p.real&&p.real!==p.poet){parts.push(p.real)}
     if(p.beloved){parts.push('· '+p.beloved)}
-    meta.textContent=parts.join(' ');a.appendChild(meta);
+    if(parts.length){var sp=document.createElement('span');sp.textContent=(p.label?' · ':'')+parts.join(' ');meta.appendChild(sp)}
+    a.appendChild(meta);
     var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
     p.excerpt.forEach(function(v){ex.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex);
