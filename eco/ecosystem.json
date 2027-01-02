@@ -1,8 +1,161 @@
 {
- "snapshotDate": "2026-12-02",
+ "snapshotDate": "2027-01-02",
  "count": 81,
  "note": "Every deployUrl verified live (HTTP 200) on 2026-12-02. Repos without a live demo have repoUrl only.",
  "projects": [
+  {
+   "repo": "البوابة",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-gateway",
+   "deployUrl": "https://amerkarim888.github.io/amer-gateway/",
+   "note": "بوابة تجمع كل المواقع في بحث واحد"
+  },
+  {
+   "repo": "أثر",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/athar",
+   "deployUrl": "https://amerkarim888.github.io/athar/",
+   "note": "صدقة جارية: مصحف وأذكار"
+  },
+  {
+   "repo": "قلب",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-poems",
+   "deployUrl": "https://amerkarim888.github.io/amer-poems/",
+   "note": "قلب: رومانسي وشعري"
+  },
+  {
+   "repo": "حساب",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-eng",
+   "deployUrl": "https://amerkarim888.github.io/amer-eng/",
+   "note": "حساب: حاسبات هندسية وتنفيذية"
+  },
+  {
+   "repo": "مشاهد",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-scenes",
+   "deployUrl": "https://amerkarim888.github.io/amer-scenes/",
+   "note": "مشاهد ليلية وتجارب"
+  },
+  {
+   "repo": "دراسة",
+   "category": "Educational lab",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-study",
+   "deployUrl": "https://amerkarim888.github.io/amer-study/",
+   "note": "دراسة: أدوات المنهج والمراجعة"
+  },
+  {
+   "repo": "معامل",
+   "category": "Educational lab",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-labs",
+   "deployUrl": "https://amerkarim888.github.io/amer-labs/",
+   "note": "معامل تفاعلية ثلاثية الأبعاد"
+  },
+  {
+   "repo": "أدوات",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-tools",
+   "deployUrl": "https://amerkarim888.github.io/amer-tools/",
+   "note": "أدوات عمل وتطوير"
+  },
+  {
+   "repo": "واجهات",
+   "category": "UI experiment",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-ui",
+   "deployUrl": "https://amerkarim888.github.io/amer-ui/",
+   "note": "واجهات: تجارب تصميم"
+  },
+  {
+   "repo": "ألعاب",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-games",
+   "deployUrl": "https://amerkarim888.github.io/amer-games/",
+   "note": "ألعاب كرتونية"
+  },
+  {
+   "repo": "مكتبة",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-shelf",
+   "deployUrl": "https://amerkarim888.github.io/amer-shelf/",
+   "note": "مكتبة: نسخ الموقع والفهرس"
+  },
+  {
+   "repo": "حديثي",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/hadithi",
+   "deployUrl": "https://amerkarim888.github.io/hadithi/",
+   "note": "حديثي: منصة قراءة الحديث النبوي"
+  },
+  {
+   "repo": "مداد",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/medad",
+   "deployUrl": "https://amerkarim888.github.io/medad/",
+   "note": "مداد"
+  },
+  {
+   "repo": "مسار",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/masar",
+   "deployUrl": "https://amerkarim888.github.io/masar/",
+   "note": "مسار"
+  },
+  {
+   "repo": "استوديو",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-studio",
+   "deployUrl": "https://amerkarim888.github.io/amer-studio/",
+   "note": "استوديو"
+  },
+  {
+   "repo": "مسار مايكروسوفت",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-microsoft-track",
+   "deployUrl": "https://amerkarim888.github.io/amer-microsoft-track/",
+   "note": "مسار مايكروسوفت: الفرص الرسمية"
+  },
+  {
+   "repo": "القراءة",
+   "category": "Hub / portfolio / tool",
+   "lifecycle": "live",
+   "confidence": "High",
+   "repoUrl": "https://github.com/amerkarim888/amer-reading",
+   "deployUrl": "https://amerkarim888.github.io/amer-reading/",
+   "note": "القراءة"
+  },
   {
    "repo": "AC-Lab",
    "category": "Educational lab",
