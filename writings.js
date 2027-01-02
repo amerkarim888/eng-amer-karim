@@ -62,7 +62,7 @@ render();
 /* romantic collection: load, then publish the tab count and prepend the cards */
 fetch('writings/romantic.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.poems||!d.poems.length)return;
-  rom=d.poems;
+  rom=d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)});
   var tab=document.querySelector('#wr-filter .btn[data-f="lovep"]');
   if(tab){var b=tab.querySelector('b');if(b)b.textContent=rom.length;tab.hidden=false}
   var total=document.getElementById('wr-total');
