@@ -49,12 +49,20 @@ function verseRow(a,b){var d=document.createElement('div');d.className='lt-b';va
 fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.poems||!d.poems.length)return;
   var TURN=/^(لَ|لكن|وإذا|إذا|حتى|فَ|وَلَ)/;
+  var ROM=/يا |أيا |أنت|حبيب|فؤاد|قلب|حبّ|الحب|هوى|الهوى|شوق|وجد|غرام|عشق|كِ|كَ|لها|بها|وجه|عين/;
+  function score(v){return (ROM.test(v[0])?2:0)+(ROM.test(v[1])?2:0)}
+  function bestWindow(vs,w){
+    if(vs.length<=w)return vs.slice();
+    var best=0,bi=0;
+    for(var i=0;i+w<=vs.length;i++){var t=0;for(var j=i;j<i+w;j++)t+=score(vs[j]);if(t>best){best=t;bi=i}}
+    return vs.slice(bi,bi+w);
+  }
   function splitPassages(p){
-    var vs=(p.verses.length>10?p.verses.slice(2):p.verses.slice()).slice(0,20);
+    var vs=bestWindow(p.verses, p.verses.length>24?14:Math.min(p.verses.length,10));
     var out=[],cur=[];
-    vs.forEach(function(v){if(cur.length>=4||(cur.length>=2&&TURN.test(v[0]))){out.push(cur);cur=[]}cur.push(v)});
+    vs.forEach(function(v){if(cur.length>=4||(cur.length>=3&&TURN.test(v[0]))){out.push(cur);cur=[]}cur.push(v)});
     if(cur.length)out.push(cur);
-    return out.slice(0,5);
+    return out.slice(0,4);
   }
   d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)}).forEach(function(p){
    splitPassages(p).forEach(function(seg,si){
@@ -63,12 +71,8 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     var h=document.createElement('h4');h.className='wr-ptitle';
     var nParts=splitPassages(p).length;
     h.textContent=(p.label||p.poet)+(nParts>1?' — '+(si+1)+' من '+nParts:'');a.appendChild(h);
-    var meta=document.createElement('p');meta.className='wr-cls-meta';
-    if(p.label){var nb=document.createElement('b');nb.textContent=p.poet;meta.appendChild(nb)}
-    var parts=[];if(p.real&&p.real!==p.poet){parts.push(p.real)}
-    if(p.beloved){parts.push('· '+p.beloved)}
-    if(parts.length){var sp=document.createElement('span');sp.textContent=(p.label?' · ':'')+parts.join(' ');meta.appendChild(sp)}
-    a.appendChild(meta);
+    if(p.label){var meta=document.createElement('p');meta.className='wr-cls-meta';
+      var nb=document.createElement('b');nb.textContent=p.poet;meta.appendChild(nb);a.appendChild(meta)}
     var ex2=document.createElement('div');ex2.className='wr-exc wr-exc--verse';
     seg.forEach(function(v){ex2.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex2);
