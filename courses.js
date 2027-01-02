@@ -1,6 +1,6 @@
 (function(){
 var box=document.getElementById('course-list');if(!box)return;
-var STATE={'مكتمل':'c-done','قيد التعلّم':'c-prog','مسجّل':'c-reg'};
+var STATE={'مكتمل':'c-done','كورس متعدّي':'c-done','قيد التعلّم':'c-prog','مسجّل':'c-reg'};
 fetch('courses/courses.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.courses||!d.courses.length)return;
   d.courses.forEach(function(c){
