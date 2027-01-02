@@ -30,6 +30,111 @@
    "note": "(النجاح ٦٧٪)",
    "img": "assets/campus-il-hebrew-a-2027-01-02.webp",
    "progress": "٩٣٪"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Intro to Generative AI",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Intro to LLMs",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Intro to Image Generation",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Workspace Foundations",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Gmail",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Google Docs",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Google Slides",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Google Sheets",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "Gemini in Google Meet",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: Content Generation",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: Prompting like a Pro",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: TL;DR",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: Personalization",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: Poke Holes",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Google Skills",
+   "title": "AI Boost Bite: Image-to-Sheets",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
   }
  ]
 }
