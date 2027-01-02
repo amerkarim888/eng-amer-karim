@@ -70,3 +70,32 @@ fetch('writings/romantic.json',{cache:'no-cache'}).then(function(r){return r.ok?
   render();
 }).catch(function(){});
 })();
+
+/* classical collection: real poems, attributed, strongest first */
+(function(){
+var box=document.getElementById('cls-list');if(!box)return;
+function verseRow(a,b){var d=document.createElement('div');d.className='lt-b';var x=document.createElement('span');x.textContent=a;var y=document.createElement('span');y.textContent=b;d.appendChild(x);d.appendChild(y);return d}
+fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+  if(!d||!d.poems||!d.poems.length)return;
+  d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)}).forEach(function(p){
+    var a=document.createElement('article');a.className='wr-post wr-cls-card';
+    var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='من الشعر';a.appendChild(tag);
+    var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.poet;a.appendChild(h);
+    var meta=document.createElement('p');meta.className='wr-cls-meta';
+    var parts=[];parts.push(p.real);
+    if(p.beloved){parts.push('· '+p.beloved)}
+    meta.textContent=parts.join(' ')+' · ';
+    var src=document.createElement('a');src.href=p.sourceUrl;src.target='_blank';src.rel='noopener noreferrer';src.textContent='المصدر: '+p.source;
+    meta.appendChild(src);a.appendChild(meta);
+    var ex=document.createElement('div');ex.className='wr-exc';
+    p.excerpt.forEach(function(v){var s=document.createElement('span');s.textContent=v[0]+' ... '+v[1];ex.appendChild(s)});
+    a.appendChild(ex);
+    var det=document.createElement('details');det.className='wr-full';
+    var sm=document.createElement('summary');sm.textContent='القصيدة كاملة ('+p.verseCount+' بيت)';det.appendChild(sm);
+    var full=document.createElement('div');full.className='wr-exc wr-exc--full';
+    p.verses.forEach(function(v){full.appendChild(verseRow(v[0],v[1]))});
+    det.appendChild(full);a.appendChild(det);
+    box.appendChild(a);
+  });
+}).catch(function(){});
+})();
