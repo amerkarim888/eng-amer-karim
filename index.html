@@ -204,7 +204,7 @@ body::before{background-image:none}
 <li><b>41</b><span>شهادة، 21 منهم بملف PDF موثق</span></li>
 <li><b>16</b><span>وسام وشارة</span></li>
 <li><b>13</b><span>جهة إصدار للشهادات: Cisco وIBM SkillsBuild وMicrosoft وClassPoint وDigiteach وأمان وإنجاز وسوبر مسلم ومايكروسوفت القليوبية وAutodesk وKAITECH وSaylor وKenzy Series</span></li>
-<li><b>170</b><span>كتابة قصيرة في قسم «كتاباتي»، وفوقهم الكتابات القديمة</span></li>
+<li><b id="wr-total" data-base="170">170</b><span>كتابة قصيرة وقصيدة في قسم «كتاباتي»، وفوقهم الكتابات القديمة</span></li>
 <li><b>10</b><span>محادثات موثقة</span></li>
 <li><b>12</b><span>بوابة في عالم NURVERSE ثلاثي الأبعاد</span></li>
 <li><b>9</b><span>وثائق هندسية للمشروع</span></li>
@@ -711,10 +711,12 @@ body::before{background-image:none}
 .wr-feat-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
 .wr-feat-links .btn{padding:8px 16px;font-size:14px}
 .wr-feat-verse{margin:18px auto 0;max-width:560px;color:var(--tx)}.wr-feat-verse .lt-b{color:inherit}.wr-feat-dots{color:var(--gold);letter-spacing:8px;margin:2px 0 6px;font-size:18px;line-height:1}@media(max-width:760px){.wr-feat-verse .lt-b{font-size:17px;gap:2px 8px}}
+#wr-filter .btn[hidden]{display:none}.wr-ptitle{margin:0 0 10px;font-family:'Amiri',serif;font-size:22px;color:var(--gold);font-weight:700}.wr-exc{display:flex;flex-direction:column;gap:6px;margin:0 0 4px}.wr-exc span{line-height:2;font-size:17.5px}.wr-full{margin-top:10px;border-top:1px solid var(--ln);padding-top:10px}.wr-full summary{cursor:pointer;color:var(--gold);font-weight:700;font-size:14.5px;list-style:none}.wr-full summary::-webkit-details-marker{display:none}.wr-full summary::before{content:"+ ";font-weight:800}.wr-full[open] summary::before{content:"− "}.wr-exc--full{margin-top:10px;gap:4px}.wr-exc--full span{font-size:17px;color:var(--mut)}@media(max-width:760px){.wr-ptitle{font-size:20px}.wr-exc span{font-size:16.5px}.wr-exc--full span{font-size:16px}}
 @media(max-width:760px){.wr-feat{margin:16px 0 22px;padding:20px 16px 18px}.wr-feat h3{font-size:clamp(26px,8vw,34px)}.wr-feat-sub{font-size:15.5px}.wr-feat-links .btn{padding:7px 13px;font-size:13.5px}}
 </style>
 <article class="wr-feat" id="feat-poem" aria-labelledby="feat-h"><span class="wr-feat-badge">قصيدة مميزة</span><h3 id="feat-h">«لا تصحبن الأحمق»</h3><p class="wr-feat-sub">من أرجوزة ابن مشرف في التحذير من صحبة الأحمق. دي أقوى أبياتها، والقصيدة كاملة تحت في «ناس وجعتني».</p><div class="wr-feat-verse"><div class="lt-b"><span>لا تصحبن الأحمقا</span><span>المائق الشمقمقا</span></div><div class="lt-b"><span>إن اصطحاب المائق</span><span>من أعظم البوائق</span></div><div class="wr-feat-dots">…</div><div class="lt-b"><span>يحب جهلا فعله</span><span>وأن تكون مثله</span></div><div class="lt-b"><span>يستحسن القبيحا</span><span>ويبغض النصيحا</span></div><div class="wr-feat-dots">…</div><div class="lt-b"><span>وأهلك الخليلا</span><span>بفعله الجميلا</span></div><div class="wr-feat-dots">…</div><div class="lt-b"><span>ولكن لم أطق</span><span>قط علاج الأحمق</span></div></div><div class="wr-feat-links"><a class="btn sm pri" href="#la-tashabn-ahmaq" data-feat="1">اقرأ القصيدة كاملة ←</a></div></article>
 <div class="chips" id="wr-filter" role="tablist" aria-label="تصنيفات الكتابات">
+<button type="button" class="btn" data-f="lovep" aria-selected="false" hidden>قصائد حب <b>0</b></button>
 <button type="button" class="btn on" data-f="all" aria-selected="true">الكل <b>170</b></button>
 <button type="button" class="btn" data-f="hide" aria-selected="false">اللي بداريه <b>23</b></button>
 <button type="button" class="btn" data-f="hurt" aria-selected="false">ناس وجعتني <b>22</b></button>
@@ -725,6 +727,7 @@ body::before{background-image:none}
 <button type="button" class="btn" data-f="life" aria-selected="false">الدنيا <b>30</b></button>
 </div>
 <div class="wr-feed" id="wr-feed" aria-live="polite">
+<div id="rom-list"></div>
 <article class="wr-post" data-g="hide"><span class="wr-tag">اللي بداريه</span><p>فِـ حاجات وجعتني وسڪت مش علشان مِ فارقه ، بس علشان تعبت اشرح وتعبت اوضح ، الناس شايفه الضحڪه بس ، مِ شايفه الوجع اللِ غيرني وسڪتني ، جوايا ڪلام ڪتير مڪتوم ، وجع لو اتقال يمڪن يوجع اللِ بيسمعه اڪتر مني.</p></article>
 <article class="wr-post" data-g="hide"><span class="wr-tag">اللي بداريه</span><p>محدش شايف الحقيقه غيري ، محدش شايفني وانا بقعد بليل مع نفسي ببقي عامل ازاي ، محدش شايف ڪميه الضغوطات والتعب النفسي اللِ جوايا غيري ، محدش عارف انا جوايا ڪميه ضغوطات و تعب و حزن قد اي غيري ، محدش بيشوفني غير بضحك و بهزر بس ، ولا حد فاهم حاجه ولا حد هيفهم انا بمر بِـ اي غيري ڪل يوم اقول لنفسي هتعدي ، بس الحقيقه ان فِـ حاجات جوايا بتتراڪم و بتسيب وجع مش بيبان لحد و يمڪن اصعب حاجه انك تبقي بتتڪلم و تضحك عادي و فجأه تسڪت عشان جواك الف حاجه مش عارف تقولها .</p></article>
 <article class="wr-post" data-g="hide"><span class="wr-tag">اللي بداريه</span><p>وإن سـألـوك عـن الـڪتـمـان فَـ قُـل لّـهـم مِثل غَـريـق أخـرس يـلـوح بـيـده لـرجُل أعـمـى .!!</p></article>
