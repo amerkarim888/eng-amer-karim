@@ -46,7 +46,6 @@ render();
 (function(){
 var box=document.getElementById('cls-list');if(!box)return;
 function verseRow(a,b){var d=document.createElement('div');d.className='lt-b';var x=document.createElement('span');x.textContent=a;var y=document.createElement('span');y.textContent=b;d.appendChild(x);d.appendChild(y);return d}
-var store={};
 fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.poems||!d.poems.length)return;
   d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)}).forEach(function(p){
@@ -62,45 +61,11 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
     p.excerpt.forEach(function(v){ex.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex);
-    var btn=document.createElement('button');btn.type='button';btn.className='wr-story-btn';
-    btn.setAttribute('data-story',p.id);btn.textContent='اقرأ القصيدة ('+p.verseCount+' بيت)';a.appendChild(btn);
-    store[p.id]=p;
+    var pass=p.passage||p.verses.slice(p.verses.length>10?2:0, (p.verses.length>10?10:p.verses.length));
+    var ex2=document.createElement('div');ex2.className='wr-exc wr-exc--verse';
+    pass.slice(0,8).forEach(function(v){ex2.appendChild(verseRow(v[0],v[1]))});
+    a.appendChild(ex2);
     box.appendChild(a);
   });
 }).catch(function(){});
-/* story reader */
-var ov=document.createElement('div');ov.className='wr-story';ov.hidden=true;
-ov.innerHTML='<div class="wr-story-panel" role="dialog" aria-modal="true" aria-label="القصيدة"><div class="wr-story-bar"><i></i></div><button type="button" class="wr-story-x" aria-label="إغلاق">×</button><div class="wr-story-body"></div><div class="wr-story-foot"><button type="button" class="wr-story-prev">السابق</button><span class="wr-story-count"></span><button type="button" class="wr-story-next">التالي</button></div></div>';
-document.body.appendChild(ov);
-var segList=[],segI=0,panel=ov.querySelector('.wr-story-panel'),body=ov.querySelector('.wr-story-body'),
-    bar=ov.querySelector('.wr-story-bar i'),cnt=ov.querySelector('.wr-story-count'),
-    prevB=ov.querySelector('.wr-story-prev'),nextB=ov.querySelector('.wr-story-next');
-var TURN=/^(لَ|لكن|وإذا|إذا|حتى|فَ|وَلَ)/;
-function makeSegs(vs){var out=[],cur=[];vs.forEach(function(v){
-  if(cur.length>=6||(cur.length>=3&&TURN.test(v[0]))){out.push(cur);cur=[]}
-  cur.push(v)});if(cur.length)out.push(cur);return out}
-function drawSeg(){
-  body.innerHTML='';
-  var box=document.createElement('div');box.className='wr-exc wr-exc--verse';
-  segList[segI].forEach(function(v){box.appendChild(verseRow(v[0],v[1]))});
-  body.appendChild(box);
-  bar.style.width=((segI+1)/segList.length*100)+'%';
-  cnt.textContent=(segI+1)+' / '+segList.length;
-  prevB.disabled=segI===0;nextB.textContent=segI===segList.length-1?'تمّت القصيدة':'التالي';
-}
-function openStory(id){var p=store[id];if(!p)return;segList=makeSegs(p.verses);segI=0;ov.hidden=false;
-  document.body.style.overflow='hidden';drawSeg();panel.scrollTop=0}
-function closeStory(){ov.hidden=true;document.body.style.overflow=''}
-function step(d){var n=segI+d;if(n<0)return;if(n>=segList.length){closeStory();return}segI=n;drawSeg();panel.scrollTop=0}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-story]');if(b){openStory(b.getAttribute('data-story'))}});
-ov.querySelector('.wr-story-x').addEventListener('click',closeStory);
-nextB.addEventListener('click',function(){step(1)});
-prevB.addEventListener('click',function(){step(-1)});
-body.addEventListener('click',function(){step(1)});
-document.addEventListener('keydown',function(e){if(ov.hidden)return;
-  if(e.key==='Escape')closeStory();else if(e.key==='ArrowLeft')step(1);else if(e.key==='ArrowRight')step(-1)});
-var tx=null;
-ov.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
-ov.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
-  if(dx<-40)step(1);else if(dx>40)step(-1)},{passive:true});
 })();
