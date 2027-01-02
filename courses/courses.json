@@ -24,10 +24,11 @@
   },
   {
    "provider": "Campus IL",
-   "title": "لغة عبريّة + مستوى أ",
+   "title": "עברית مستوى أ",
    "lang": "عبري",
    "state": "مكتمل",
-   "note": "كورس مكتمل — ٩٣٪ · النجاح ٦٧٪"
+   "note": "كورس مكتمل · ٩٣٪",
+   "img": "assets/campus-il-hebrew-a-2027-01-02.webp"
   }
  ]
 }
