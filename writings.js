@@ -1,12 +1,40 @@
 (function(){
 var feed=document.getElementById('wr-feed');if(!feed)return;
-var posts=[].slice.call(feed.querySelectorAll('.wr-post'));
+var list=document.getElementById('rom-list');
 var btns=[].slice.call(document.querySelectorAll('#wr-filter .btn'));
 var more=document.getElementById('wr-more'),none=document.getElementById('wr-none');
 var STEP=20,active='all',shown=STEP;
+var rom=[],romBuilt=0;
+
+function posts(){return [].slice.call(feed.querySelectorAll('.wr-post'))}
+function match(p){return active==='all'||p.getAttribute('data-g')===active}
+
+function verseBox(lines,cls){
+  var d=document.createElement('div');d.className='wr-exc'+(cls?' '+cls:'');
+  lines.forEach(function(l){var s=document.createElement('span');s.textContent=l;d.appendChild(s)});
+  return d;
+}
+function card(p){
+  var a=document.createElement('article');
+  a.className='wr-post';a.setAttribute('data-g','lovep');a.id='rp-'+p.id;
+  var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='قصائد حب';a.appendChild(tag);
+  if(p.title){var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.title;a.appendChild(h)}
+  a.appendChild(verseBox(p.excerpt));
+  var det=document.createElement('details');det.className='wr-full';
+  var sm=document.createElement('summary');sm.textContent='القصيدة كاملة';det.appendChild(sm);
+  det.appendChild(verseBox(p.lines,'wr-exc--full'));
+  a.appendChild(det);
+  return a;
+}
+function build(n){
+  if(!list)return;
+  while(romBuilt<n&&romBuilt<rom.length){list.appendChild(card(rom[romBuilt++]));}
+}
 function render(){
-  var pool=posts.filter(function(p){return active==='all'||p.getAttribute('data-g')===active});
-  posts.forEach(function(p){p.hidden=true});
+  if(active==='all'||active==='lovep')build(shown);
+  var all=posts();
+  var pool=all.filter(match);
+  all.forEach(function(p){p.hidden=true});
   pool.slice(0,shown).forEach(function(p){p.hidden=false});
   if(more){var rest=pool.length-shown;more.hidden=rest<=0;more.textContent='عرض المزيد'+(rest>0?' ('+rest+')':'')}
   if(none)none.hidden=pool.length>0;
@@ -28,5 +56,17 @@ feats.forEach(function(a){a.addEventListener('click',function(e){
   var t=target&&document.querySelector(target);
   if(t)t.scrollIntoView({block:'start'});
 })});
+
 render();
+
+/* romantic collection: load, then publish the tab count and prepend the cards */
+fetch('writings/romantic.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+  if(!d||!d.poems||!d.poems.length)return;
+  rom=d.poems;
+  var tab=document.querySelector('#wr-filter .btn[data-f="lovep"]');
+  if(tab){var b=tab.querySelector('b');if(b)b.textContent=rom.length;tab.hidden=false}
+  var total=document.getElementById('wr-total');
+  if(total){var base=parseInt(total.getAttribute('data-base')||total.textContent,10)||0;total.textContent=base+rom.length}
+  render();
+}).catch(function(){});
 })();
