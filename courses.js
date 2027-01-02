@@ -14,6 +14,7 @@ fetch('courses/courses.json',{cache:'no-cache'}).then(function(r){return r.ok?r.
     if(c.lang){var l=document.createElement('span');l.className='pill';l.textContent=c.lang;meta.appendChild(l)}
     if(c.date){var dt=document.createElement('span');dt.className='pill';dt.textContent=c.date;meta.appendChild(dt)}
     if(c.cert){var a=document.createElement('a');a.className='btn pri';a.href=c.cert;a.target='_blank';a.rel='noopener';a.textContent='الشهادة';meta.appendChild(a)}
+    if(c.note){var nt=document.createElement('div');nt.className='course-note';nt.textContent=c.note;row.appendChild(nt)}
     row.appendChild(meta);
     box.appendChild(row);
   });
