@@ -1,0 +1,32 @@
+{
+ "updated": "2027-01-02",
+ "courses": [
+  {
+   "provider": "إدراك",
+   "title": "تحليل البيانات باستخدام الاكسل",
+   "lang": "عربي",
+   "state": "مكتمل",
+   "date": "2027-01-02",
+   "cert": "certs/edraak-excel-data-analysis.pdf"
+  },
+  {
+   "provider": "Microsoft Learn",
+   "title": "بدء استخدام تحليلات بيانات Microsoft",
+   "lang": "",
+   "state": "قيد التعلّم"
+  },
+  {
+   "provider": "IBM SkillsBuild",
+   "title": "Data Analytics Certificate",
+   "lang": "إنجليزي",
+   "state": "مسجّل",
+   "progress": "٠٪"
+  },
+  {
+   "provider": "Campus IL",
+   "title": "لغة عبريّة + مستوى أ",
+   "lang": "عبري",
+   "state": "قيد التعلّم"
+  }
+ ]
+}
