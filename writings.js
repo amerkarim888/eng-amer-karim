@@ -82,11 +82,9 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='من الشعر';a.appendChild(tag);
     var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.poet;a.appendChild(h);
     var meta=document.createElement('p');meta.className='wr-cls-meta';
-    var parts=[];parts.push(p.real);
+    var parts=[];if(p.real){parts.push(p.real)}
     if(p.beloved){parts.push('· '+p.beloved)}
-    meta.textContent=parts.join(' ')+' · ';
-    var src=document.createElement('a');src.href=p.sourceUrl;src.target='_blank';src.rel='noopener noreferrer';src.textContent='المصدر: '+p.source;
-    meta.appendChild(src);a.appendChild(meta);
+    meta.textContent=parts.join(' ');a.appendChild(meta);
     var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
     p.excerpt.forEach(function(v){ex.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex);
