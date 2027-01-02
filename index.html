@@ -703,7 +703,16 @@ body::before{background-image:none}
  #writing .chips{gap:8px;margin:14px 0 22px}
  #writing .chips .btn{padding:7px 13px;font-size:14px}
 }
+.wr-feat{position:relative;max-width:760px;margin:22px auto 26px;padding:26px 24px 22px;border-radius:calc(var(--r) + 6px);border:1px solid var(--gold);background:linear-gradient(135deg,var(--card),var(--bordeaux));box-shadow:0 18px 46px rgba(255,92,110,.16);text-align:center}
+.wr-feat::before{content:"";position:absolute;inset:6px;border:1px solid rgba(255,92,110,.35);border-radius:calc(var(--r) + 2px);pointer-events:none}
+.wr-feat-badge{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.4px;color:#fff;background:var(--grad);border-radius:999px;padding:4px 14px}
+.wr-feat h3{margin:14px 0 0;font-family:'Amiri',serif;font-size:clamp(30px,5vw,46px);line-height:1.3;color:var(--gold)}
+.wr-feat-sub{margin:12px auto 0;max-width:560px;color:var(--tx);font-size:16.5px;line-height:1.9}
+.wr-feat-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.wr-feat-links .btn{padding:8px 16px;font-size:14px}
+@media(max-width:760px){.wr-feat{margin:16px 0 22px;padding:20px 16px 18px}.wr-feat h3{font-size:clamp(26px,8vw,34px)}.wr-feat-sub{font-size:15.5px}.wr-feat-links .btn{padding:7px 13px;font-size:13.5px}}
 </style>
+<article class="wr-feat" id="feat-poem" aria-labelledby="feat-h"><span class="wr-feat-badge">قصيدة مميزة</span><h3 id="feat-h">«لا تصحبن الأحمق»</h3><p class="wr-feat-sub">أرجوزة على بحر الرجز في التحذير من صحبة الأحمق، وأشهر نسبتها لابن مشرف، بأربع روايات كاملة زي ما هي في مصادرها.</p><div class="wr-feat-links"><a class="btn sm pri" href="#la-tashabn-ahmaq" data-feat="1">اقرأ القصيدة كاملة ←</a><a class="btn sm" href="#v1" data-feat="1">نسخة ١</a><a class="btn sm" href="#v2" data-feat="1">نسخة ٢</a><a class="btn sm" href="#v3" data-feat="1">نسخة ٣</a><a class="btn sm" href="#v4" data-feat="1">نسخة ٤</a></div></article>
 <div class="chips" id="wr-filter" role="tablist" aria-label="تصنيفات الكتابات">
 <button type="button" class="btn on" data-f="all" aria-selected="true">الكل <b>170</b></button>
 <button type="button" class="btn" data-f="hide" aria-selected="false">اللي بداريه <b>23</b></button>
@@ -762,7 +771,7 @@ body::before{background-image:none}
 <article class="wr wr-d poem poem--glass wr-post" data-g="hurt" id="la-tashabn-ahmaq"><span class="wr-tag">ناس وجعتني</span>
 <h3>«لا تصحبن الأحمق»</h3>
 <p class="lt-sub">أرجوزة على بحر الرجز في التحذير من صحبة الأحمق، وأشهر نسبتها لابن مشرف (أحمد بن علي بن مشرف) في منظومته «نغمة الأغاني في عشرة الإخوان»، في فصل «التحذير من صحبة الأحمق». القصيدة اتداولت بروايات مختلفة، ودي أربع روايات كاملة، كل واحدة منقولة زي ما هي في مصدرها من غير تصحيح ولا تعديل.</p>
-<h4 class="lt-v">نسخة ١ <span class="wr-t">رواية «المائق الشمقمقا»</span></h4>
+<h4 class="lt-v" id="v1">نسخة ١ <span class="wr-t">رواية «المائق الشمقمقا»</span></h4>
 <div class="lt-b"><span>لا تصحبن الأحمقا</span><span>المائق الشمقمقا</span></div>
 <div class="lt-b"><span>عدو سوء عاقل</span><span>ولا صديق جاهل</span></div>
 <div class="lt-b"><span>إن اصطحاب المائق</span><span>من أعظم البوائق</span></div>
@@ -804,7 +813,7 @@ body::before{background-image:none}
 <div class="lt-b"><span>عالجت كل أكمه</span><span>وأبرص مشوه</span></div>
 <div class="lt-b"><span>ولكن لم أطق</span><span>قط علاج الأحمق</span></div>
 <p class="lt-src">المصدر: مقال جريدة البلاد البحرينية (العدد 453، 11 أبريل 2010) منشور على <a href="https://alarab.ahlamontada.com/t28521-%D9%84%D8%A7-%D8%AA%D8%B5%D8%AD%D8%A8%D9%86-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B4%D9%85%D9%82%D9%85%D9%82%D8%A7" target="_blank" rel="noopener">منتدى العرب</a>، ونفس الرواية في <a href="https://ar.islamway.net/nasheed/1209" target="_blank" rel="noopener">تسجيل طريق الإسلام</a> (2005).</p>
-<h4 class="lt-v">نسخة ٢ <span class="wr-t">رواية «أمائن الشمقمق»</span></h4>
+<h4 class="lt-v" id="v2">نسخة ٢ <span class="wr-t">رواية «أمائن الشمقمق»</span></h4>
 <div class="lt-b"><span>لا تصحبن الأحمق</span><span>أمائن الشمقمق</span></div>
 <div class="lt-b"><span>عدو سوء عاقل</span><span>ولا صديق جاهل</span></div>
 <div class="lt-b"><span>إن اصطحاب المائق</span><span>من أعظم البوائق</span></div>
@@ -847,7 +856,7 @@ body::before{background-image:none}
 <div class="lt-b"><span>ولكن لم أطق</span><span>قط علاج الأحمق</span></div>
 <div class="lt-b"><span>فلا تصحبن الأحمق</span><span>أمائن الشمقمق</span></div>
 <p class="lt-src">المصدر: أرشيف منتدى الفصيح في <a href="https://al-maktaba.org/book/31862/14038" target="_blank" rel="noopener">المكتبة الشاملة</a> (8 فبراير 2008).</p>
-<h4 class="lt-v">نسخة ٣ <span class="wr-t">رواية «أمائن الشمقمق» بقراءات تانية</span></h4>
+<h4 class="lt-v" id="v3">نسخة ٣ <span class="wr-t">رواية «أمائن الشمقمق» بقراءات تانية</span></h4>
 <div class="lt-b"><span>لا تصحبن الأحمق</span><span>أمائن الشمقمق</span></div>
 <div class="lt-b"><span>عدو سوء عاقل</span><span>ولا صديق جاهل</span></div>
 <div class="lt-b"><span>إن اصطحاب المائق</span><span>من أعظم البوائق</span></div>
@@ -889,7 +898,7 @@ body::before{background-image:none}
 <div class="lt-b"><span>عالجت كل أكمه</span><span>وأبرص مشوه</span></div>
 <div class="lt-b"><span>ولكن لم أطق</span><span>قط علاج الأحمق</span></div>
 <p class="lt-src">المصدر: <a href="https://www.satfrequencies.com/invest/%D9%84%D8%A7-%D8%AA%D8%B5%D8%AD%D8%A8%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D9%82/" target="_blank" rel="noopener">satfrequencies.com</a> (27 أكتوبر 2014).</p>
-<h4 class="lt-v">نسخة ٤ <span class="wr-t">رواية فيها زيادة</span></h4>
+<h4 class="lt-v" id="v4">نسخة ٤ <span class="wr-t">رواية فيها زيادة</span></h4>
 <div class="lt-b"><span>لا تصحبن الأحمقا</span><span>المائق الشمقمقا</span></div>
 <div class="lt-b"><span>عدو سوء عاقل</span><span>ولا صديق جاهل</span></div>
 <div class="lt-b"><span>إن اصطحاب المائق</span><span>من أعظم البوائق</span></div>
