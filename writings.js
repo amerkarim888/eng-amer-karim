@@ -50,6 +50,7 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
   if(!d||!d.poems||!d.poems.length)return;
   var TURN=/^(لَ|لكن|وإذا|إذا|حتى|فَ|وَلَ)/;
   function splitPassages(p){
+    if(p.own)return [null];
     var vs=(p.passage&&p.passage.length?p.passage:p.verses).slice(0,14);
     var out=[],cur=[];
     vs.forEach(function(v){if(cur.length>=4||(cur.length>=3&&TURN.test(v[0]))){out.push(cur);cur=[]}cur.push(v)});
@@ -64,6 +65,7 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     if(p.label){var h=document.createElement('h4');h.className='wr-ptitle';
       h.textContent=p.label+(nParts>1?' — '+(si+1)+' من '+nParts:'');a.appendChild(h)}
 
+    if(p.own){var po=document.createElement('p');po.className='wr-own';po.textContent=p.own;a.appendChild(po);box.appendChild(a);return}
     var ex2=document.createElement('div');ex2.className='wr-exc wr-exc--verse';
     seg.forEach(function(v){ex2.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex2);
