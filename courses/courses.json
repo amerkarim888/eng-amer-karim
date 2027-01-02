@@ -212,6 +212,34 @@
    "lang": "إنجليزي",
    "state": "مكتمل",
    "date": "2027-01-02"
+  },
+  {
+   "provider": "Kaggle",
+   "title": "Intro to SQL",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "FutureLearn",
+   "title": "Study UK: Prepare to Study and Live in the UK",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Cisco Networking Academy",
+   "title": "IT Customer Support Basics",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
+  },
+  {
+   "provider": "Cisco Networking Academy",
+   "title": "Cyber Threat Management",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02"
   }
  ]
 }
