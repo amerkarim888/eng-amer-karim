@@ -2,6 +2,14 @@
  "updated": "2027-01-02",
  "courses": [
   {
+   "provider": "IBM Cognitive Class",
+   "title": "Data Science 101 (DS0101EN)",
+   "lang": "إنجليزي",
+   "state": "مكتمل",
+   "date": "2027-01-02",
+   "cert": "https://courses.cognitiveclass.ai/certificates/2e2fb227b3e94ce4b86f287afd9295ad"
+  },
+  {
    "provider": "إدراك",
    "title": "تحليل البيانات باستخدام الاكسل",
    "lang": "عربي",
