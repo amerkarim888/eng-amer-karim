@@ -48,24 +48,32 @@ var box=document.getElementById('cls-list');if(!box)return;
 function verseRow(a,b){var d=document.createElement('div');d.className='lt-b';var x=document.createElement('span');x.textContent=a;var y=document.createElement('span');y.textContent=b;d.appendChild(x);d.appendChild(y);return d}
 fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.poems||!d.poems.length)return;
+  var TURN=/^(لَ|لكن|وإذا|إذا|حتى|فَ|وَلَ)/;
+  function splitPassages(p){
+    var vs=(p.verses.length>10?p.verses.slice(2):p.verses.slice()).slice(0,20);
+    var out=[],cur=[];
+    vs.forEach(function(v){if(cur.length>=4||(cur.length>=2&&TURN.test(v[0]))){out.push(cur);cur=[]}cur.push(v)});
+    if(cur.length)out.push(cur);
+    return out.slice(0,5);
+  }
   d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)}).forEach(function(p){
+   splitPassages(p).forEach(function(seg,si){
     var a=document.createElement('article');a.className='wr-post wr-cls-card';
     var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='من الشعر';a.appendChild(tag);
-    var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.label||p.poet;a.appendChild(h);
+    var h=document.createElement('h4');h.className='wr-ptitle';
+    var nParts=splitPassages(p).length;
+    h.textContent=(p.label||p.poet)+(nParts>1?' — '+(si+1)+' من '+nParts:'');a.appendChild(h);
     var meta=document.createElement('p');meta.className='wr-cls-meta';
     if(p.label){var nb=document.createElement('b');nb.textContent=p.poet;meta.appendChild(nb)}
     var parts=[];if(p.real&&p.real!==p.poet){parts.push(p.real)}
     if(p.beloved){parts.push('· '+p.beloved)}
     if(parts.length){var sp=document.createElement('span');sp.textContent=(p.label?' · ':'')+parts.join(' ');meta.appendChild(sp)}
     a.appendChild(meta);
-    var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
-    p.excerpt.forEach(function(v){ex.appendChild(verseRow(v[0],v[1]))});
-    a.appendChild(ex);
-    var pass=p.passage||p.verses.slice(p.verses.length>10?2:0, (p.verses.length>10?10:p.verses.length));
     var ex2=document.createElement('div');ex2.className='wr-exc wr-exc--verse';
-    pass.slice(0,8).forEach(function(v){ex2.appendChild(verseRow(v[0],v[1]))});
+    seg.forEach(function(v){ex2.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex2);
     box.appendChild(a);
+   });
   });
 }).catch(function(){});
 })();
