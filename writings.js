@@ -87,8 +87,8 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     meta.textContent=parts.join(' ')+' · ';
     var src=document.createElement('a');src.href=p.sourceUrl;src.target='_blank';src.rel='noopener noreferrer';src.textContent='المصدر: '+p.source;
     meta.appendChild(src);a.appendChild(meta);
-    var ex=document.createElement('div');ex.className='wr-exc';
-    p.excerpt.forEach(function(v){var s=document.createElement('span');s.textContent=v[0]+' ... '+v[1];ex.appendChild(s)});
+    var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
+    p.excerpt.forEach(function(v){ex.appendChild(verseRow(v[0],v[1]))});
     a.appendChild(ex);
     var det=document.createElement('details');det.className='wr-full';
     var sm=document.createElement('summary');sm.textContent='القصيدة كاملة ('+p.verseCount+' بيت)';det.appendChild(sm);
