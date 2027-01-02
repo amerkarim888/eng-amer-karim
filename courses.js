@@ -10,6 +10,7 @@ fetch('courses/courses.json',{cache:'no-cache'}).then(function(r){return r.ok?r.
     var st=document.createElement('span');st.className='course-state '+(STATE[c.state]||'');st.textContent=c.state+(c.progress?' · '+c.progress:'');top.appendChild(st);
     row.appendChild(top);
     var t=document.createElement('h3');t.className='course-title';t.textContent=c.title;row.appendChild(t);
+    if(c.img){var fig=document.createElement('a');fig.className='course-img';fig.href=c.img;fig.target='_blank';fig.rel='noopener';var im=document.createElement('img');im.src=c.img;im.alt=c.provider+' — '+c.title;im.loading='lazy';im.decoding='async';fig.appendChild(im);row.appendChild(fig)}
     var meta=document.createElement('div');meta.className='course-meta';
     if(c.lang){var l=document.createElement('span');l.className='pill';l.textContent=c.lang;meta.appendChild(l)}
     if(c.date){var dt=document.createElement('span');dt.className='pill';dt.textContent=c.date;meta.appendChild(dt)}
