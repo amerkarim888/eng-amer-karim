@@ -1,10 +1,8 @@
 (function(){
 var feed=document.getElementById('wr-feed');if(!feed)return;
-var list=document.getElementById('rom-list');
 var btns=[].slice.call(document.querySelectorAll('#wr-filter .btn'));
 var more=document.getElementById('wr-more'),none=document.getElementById('wr-none');
 var STEP=20,active='all',shown=STEP;
-var rom=[],romBuilt=0;
 
 function posts(){return [].slice.call(feed.querySelectorAll('.wr-post'))}
 function match(p){return active==='all'||p.getAttribute('data-g')===active}
@@ -14,24 +12,7 @@ function verseBox(lines,cls){
   lines.forEach(function(l){var s=document.createElement('span');s.textContent=l;d.appendChild(s)});
   return d;
 }
-function card(p){
-  var a=document.createElement('article');
-  a.className='wr-post';a.setAttribute('data-g','lovep');a.id='rp-'+p.id;
-  var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='قصائد حب';a.appendChild(tag);
-  if(p.title){var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.title;a.appendChild(h)}
-  a.appendChild(verseBox(p.excerpt));
-  var det=document.createElement('details');det.className='wr-full';
-  var sm=document.createElement('summary');sm.textContent='القصيدة كاملة';det.appendChild(sm);
-  det.appendChild(verseBox(p.lines,'wr-exc--full'));
-  a.appendChild(det);
-  return a;
-}
-function build(n){
-  if(!list)return;
-  while(romBuilt<n&&romBuilt<rom.length){list.appendChild(card(rom[romBuilt++]));}
-}
 function render(){
-  if(active==='all'||active==='lovep')build(shown);
   var all=posts();
   var pool=all.filter(match);
   all.forEach(function(p){p.hidden=true});
@@ -59,16 +40,6 @@ feats.forEach(function(a){a.addEventListener('click',function(e){
 
 render();
 
-/* romantic collection: load, then publish the tab count and prepend the cards */
-fetch('writings/romantic.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
-  if(!d||!d.poems||!d.poems.length)return;
-  rom=d.poems.slice().sort(function(a,b){return (b.impact||0)-(a.impact||0)});
-  var tab=document.querySelector('#wr-filter .btn[data-f="lovep"]');
-  if(tab){var b=tab.querySelector('b');if(b)b.textContent=rom.length;tab.hidden=false}
-  var total=document.getElementById('wr-total');
-  if(total){var base=parseInt(total.getAttribute('data-base')||total.textContent,10)||0;total.textContent=base+rom.length}
-  render();
-}).catch(function(){});
 })();
 
 /* classical collection: real poems, attributed, strongest first */
@@ -82,7 +53,7 @@ fetch('writings/classics.json',{cache:'no-cache'}).then(function(r){return r.ok?
     var tag=document.createElement('span');tag.className='wr-tag';tag.textContent='من الشعر';a.appendChild(tag);
     var h=document.createElement('h4');h.className='wr-ptitle';h.textContent=p.poet;a.appendChild(h);
     var meta=document.createElement('p');meta.className='wr-cls-meta';
-    var parts=[];if(p.real){parts.push(p.real)}
+    var parts=[];if(p.real&&p.real!==p.poet){parts.push(p.real)}
     if(p.beloved){parts.push('· '+p.beloved)}
     meta.textContent=parts.join(' ');a.appendChild(meta);
     var ex=document.createElement('div');ex.className='wr-exc wr-exc--verse';
