@@ -17,5 +17,16 @@ btns.forEach(function(b){b.addEventListener('click',function(){
   render();
 })});
 if(more)more.addEventListener('click',function(){shown+=STEP*2;render()});
+
+var feats=[].slice.call(document.querySelectorAll('[data-feat]'));
+feats.forEach(function(a){a.addEventListener('click',function(e){
+  var target=a.getAttribute('href');
+  e.preventDefault();
+  active='hurt';shown=999;
+  btns.forEach(function(x){var on=x.getAttribute('data-f')==='hurt';x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false')});
+  render();
+  var t=target&&document.querySelector(target);
+  if(t)t.scrollIntoView({block:'start'});
+})});
 render();
 })();
